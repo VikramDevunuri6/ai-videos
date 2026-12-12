@@ -1,0 +1,11 @@
+[
+  { "id": "hook", "text": "Two blocks. One wall. How many times do they collide?", "pauseAfter": 0.5 },
+  { "id": "setup", "text": "Small block, mass one, at rest. Big block slides in.", "pauseAfter": 0.3 },
+  { "id": "one", "text": "Same mass? Three collisions. Fine. Normal.", "pauseAfter": 0.8 },
+  { "id": "hundred", "text": "A hundred times heavier. Thirty-one.", "pauseAfter": 1.3 },
+  { "id": "hmm", "text": "Thirty-one. Huh. Oddly specific.", "pauseAfter": 0.4 },
+  { "id": "tenk", "text": "Ten thousand times heavier. Three hundred and fourteen.", "pauseAfter": 1.5 },
+  { "id": "suspicious", "text": "Three. Thirty-one. Three fourteen. No. No way.", "pauseAfter": 0.5 },
+  { "id": "reveal", "text": "The blocks are counting pi. And nobody asked them to.", "pauseAfter": 0.6 },
+  { "id": "punch", "text": "Somewhere, a circle is filing a copyright claim.", "pauseAfter": 0.3 }
+]

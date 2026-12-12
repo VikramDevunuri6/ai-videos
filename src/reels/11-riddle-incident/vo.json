@@ -1,0 +1,330 @@
+{
+  "voice": "kokoro:am_michael",
+  "speed": 1.0,
+  "duration": 24.432,
+  "lines": [
+    {
+      "id": "l01_mia",
+      "text": "What has a neck, but no head?",
+      "start": 1.8,
+      "end": 3.356,
+      "words": [
+        {
+          "w": "What",
+          "start": 1.8,
+          "end": 1.964
+        },
+        {
+          "w": "has",
+          "start": 1.964,
+          "end": 2.176
+        },
+        {
+          "w": "a",
+          "start": 2.176,
+          "end": 2.264
+        },
+        {
+          "w": "neck,",
+          "start": 2.264,
+          "end": 2.577
+        },
+        {
+          "w": "but",
+          "start": 2.577,
+          "end": 2.714
+        },
+        {
+          "w": "no",
+          "start": 2.714,
+          "end": 2.939
+        },
+        {
+          "w": "head?",
+          "start": 2.939,
+          "end": 3.356
+        }
+      ]
+    },
+    {
+      "id": "l02_pat",
+      "text": "That's a report, not a riddle.",
+      "start": 3.956,
+      "end": 5.76,
+      "words": [
+        {
+          "w": "That's",
+          "start": 3.956,
+          "end": 4.205
+        },
+        {
+          "w": "a",
+          "start": 4.205,
+          "end": 4.268
+        },
+        {
+          "w": "report,",
+          "start": 4.268,
+          "end": 4.893
+        },
+        {
+          "w": "not",
+          "start": 4.893,
+          "end": 5.143
+        },
+        {
+          "w": "a",
+          "start": 5.143,
+          "end": 5.255
+        },
+        {
+          "w": "riddle.",
+          "start": 5.255,
+          "end": 5.76
+        }
+      ]
+    },
+    {
+      "id": "l03_mia",
+      "text": "A bottle.",
+      "start": 6.36,
+      "end": 7.028,
+      "words": [
+        {
+          "w": "A",
+          "start": 6.424,
+          "end": 6.511
+        },
+        {
+          "w": "bottle.",
+          "start": 6.511,
+          "end": 7.028
+        }
+      ]
+    },
+    {
+      "id": "l04_pat",
+      "text": "Where is the bottle.",
+      "start": 7.628,
+      "end": 8.843,
+      "words": [
+        {
+          "w": "Where",
+          "start": 7.628,
+          "end": 7.91
+        },
+        {
+          "w": "is",
+          "start": 7.91,
+          "end": 8.148
+        },
+        {
+          "w": "the",
+          "start": 8.148,
+          "end": 8.285
+        },
+        {
+          "w": "bottle.",
+          "start": 8.285,
+          "end": 8.843
+        }
+      ]
+    },
+    {
+      "id": "l05_mia",
+      "text": "It's a riddle.",
+      "start": 9.443,
+      "end": 10.261,
+      "words": [
+        {
+          "w": "It's",
+          "start": 9.443,
+          "end": 9.63
+        },
+        {
+          "w": "a",
+          "start": 9.63,
+          "end": 9.743
+        },
+        {
+          "w": "riddle.",
+          "start": 9.743,
+          "end": 10.261
+        }
+      ]
+    },
+    {
+      "id": "l06_pat",
+      "text": "Where is the head.",
+      "start": 10.861,
+      "end": 12.015,
+      "words": [
+        {
+          "w": "Where",
+          "start": 10.872,
+          "end": 11.134
+        },
+        {
+          "w": "is",
+          "start": 11.134,
+          "end": 11.372
+        },
+        {
+          "w": "the",
+          "start": 11.372,
+          "end": 11.534
+        },
+        {
+          "w": "head.",
+          "start": 11.534,
+          "end": 12.015
+        }
+      ]
+    },
+    {
+      "id": "l07_mia",
+      "text": "There is no head.",
+      "start": 12.615,
+      "end": 13.649,
+      "words": [
+        {
+          "w": "There",
+          "start": 12.615,
+          "end": 12.801
+        },
+        {
+          "w": "is",
+          "start": 12.801,
+          "end": 12.964
+        },
+        {
+          "w": "no",
+          "start": 12.964,
+          "end": 13.226
+        },
+        {
+          "w": "head.",
+          "start": 13.226,
+          "end": 13.649
+        }
+      ]
+    },
+    {
+      "id": "l08_pat",
+      "text": "Then we have a situation.",
+      "start": 14.549,
+      "end": 16.325,
+      "words": [
+        {
+          "w": "Then",
+          "start": 14.556,
+          "end": 14.781
+        },
+        {
+          "w": "we",
+          "start": 14.781,
+          "end": 14.931
+        },
+        {
+          "w": "have",
+          "start": 14.931,
+          "end": 15.144
+        },
+        {
+          "w": "a",
+          "start": 15.144,
+          "end": 15.244
+        },
+        {
+          "w": "situation.",
+          "start": 15.244,
+          "end": 16.325
+        }
+      ]
+    },
+    {
+      "id": "l09_pat",
+      "text": "Dispatch. Headless neck. Bottle involved.",
+      "start": 17.225,
+      "end": 19.675,
+      "words": [
+        {
+          "w": "Dispatch.",
+          "start": 17.225,
+          "end": 17.74
+        },
+        {
+          "w": "Headless",
+          "start": 17.74,
+          "end": 18.203
+        },
+        {
+          "w": "neck.",
+          "start": 18.203,
+          "end": 18.603
+        },
+        {
+          "w": "Bottle",
+          "start": 18.603,
+          "end": 18.99
+        },
+        {
+          "w": "involved.",
+          "start": 18.99,
+          "end": 19.675
+        }
+      ]
+    },
+    {
+      "id": "l10_mia",
+      "text": "I'm eight.",
+      "start": 20.575,
+      "end": 21.176,
+      "words": [
+        {
+          "w": "I'm",
+          "start": 20.575,
+          "end": 20.746
+        },
+        {
+          "w": "eight.",
+          "start": 20.746,
+          "end": 21.176
+        }
+      ]
+    },
+    {
+      "id": "l11_pat",
+      "text": "Noted. Stay with the bottle.",
+      "start": 21.976,
+      "end": 23.632,
+      "words": [
+        {
+          "w": "Noted.",
+          "start": 21.988,
+          "end": 22.451
+        },
+        {
+          "w": "Stay",
+          "start": 22.451,
+          "end": 22.813
+        },
+        {
+          "w": "with",
+          "start": 22.813,
+          "end": 22.951
+        },
+        {
+          "w": "the",
+          "start": 22.951,
+          "end": 23.063
+        },
+        {
+          "w": "bottle.",
+          "start": 23.063,
+          "end": 23.632
+        }
+      ]
+    }
+  ]
+}

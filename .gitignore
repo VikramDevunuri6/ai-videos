@@ -1,0 +1,8 @@
+node_modules
+out
+output
+.vo-tmp
+.venv
+.DS_Store
+kitchen-designer
+referral-drafts-batch8.md

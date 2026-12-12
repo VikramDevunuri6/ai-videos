@@ -1,0 +1,82 @@
+[
+  {
+    "id": "l01_unit",
+    "who": "UNIT",
+    "voice": "bm_lewis",
+    "speed": 0.88,
+    "text": "What has thirteen hearts, but no organs?",
+    "pauseAfter": 0.6
+  },
+  {
+    "id": "l02_lin",
+    "who": "LIN",
+    "voice": "bf_emma",
+    "speed": 1.0,
+    "text": "That's a cardiac emergency.",
+    "pauseAfter": 0.6
+  },
+  {
+    "id": "l03_unit",
+    "who": "UNIT",
+    "voice": "bm_lewis",
+    "speed": 0.88,
+    "text": "A deck of cards.",
+    "pauseAfter": 0.6
+  },
+  {
+    "id": "l04_lin",
+    "who": "LIN",
+    "voice": "bf_emma",
+    "speed": 1.0,
+    "text": "Thirteen hearts. Pulse?",
+    "pauseAfter": 0.6
+  },
+  {
+    "id": "l05_unit",
+    "who": "UNIT",
+    "voice": "bm_lewis",
+    "speed": 0.88,
+    "text": "Cards have no pulse.",
+    "pauseAfter": 0.6
+  },
+  {
+    "id": "l06_lin",
+    "who": "LIN",
+    "voice": "bf_emma",
+    "speed": 1.0,
+    "text": "Then they're dead.",
+    "pauseAfter": 0.7
+  },
+  {
+    "id": "l07_unit",
+    "who": "UNIT",
+    "voice": "bm_lewis",
+    "speed": 0.88,
+    "text": "They are cards.",
+    "pauseAfter": 0.7
+  },
+  {
+    "id": "l08_lin",
+    "who": "LIN",
+    "voice": "bf_emma",
+    "speed": 1.0,
+    "text": "Time of death: now.",
+    "pauseAfter": 1.0
+  },
+  {
+    "id": "l09_unit",
+    "who": "UNIT",
+    "voice": "bm_lewis",
+    "speed": 0.88,
+    "text": "The riddle is a deck of cards.",
+    "pauseAfter": 0.6
+  },
+  {
+    "id": "l10_lin",
+    "who": "LIN",
+    "voice": "bf_emma",
+    "speed": 1.0,
+    "text": "Was. Was a deck of cards.",
+    "pauseAfter": 0.5
+  }
+]

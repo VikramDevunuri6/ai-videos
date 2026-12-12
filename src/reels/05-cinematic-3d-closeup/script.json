@@ -1,0 +1,11 @@
+[
+  { "id": "hook", "text": "How does a touchscreen know where your finger is?", "pauseAfter": 0.6 },
+  { "id": "glass", "text": "Under the glass sits a grid of invisible electrodes.", "pauseAfter": 0.5 },
+  { "id": "field", "text": "Each one holds a tiny electric field, humming away.", "pauseAfter": 0.5 },
+  { "id": "finger", "text": "Your finger is mostly water, so it steals a little of that charge.", "pauseAfter": 0.5 },
+  { "id": "lock", "text": "The rows and columns that lose the most point straight at you. Locked.", "pauseAfter": 0.7 },
+  { "id": "glove", "text": "Which is why a glove gets ignored. No water, no charge, no touch.", "pauseAfter": 0.6 },
+  { "id": "wet", "text": "A wet finger does the opposite. Suddenly you have a dozen fingertips.", "pauseAfter": 0.6 },
+  { "id": "cat", "text": "And a cat's paw? Five fingers. Instantly. No training required.", "pauseAfter": 0.7 },
+  { "id": "punch", "text": "So your phone has never felt your touch. It just knows you're a walking bag of salt water.", "pauseAfter": 0.3 }
+]

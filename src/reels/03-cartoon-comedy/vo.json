@@ -1,0 +1,276 @@
+{
+  "voice": "kokoro:am_michael",
+  "speed": 1.0,
+  "duration": 18.891,
+  "lines": [
+    {
+      "id": "hook",
+      "text": "Dad, I need a new phone. Mine is ancient.",
+      "start": 0.25,
+      "end": 2.165,
+      "words": [
+        {
+          "w": "Dad,",
+          "start": 0.25,
+          "end": 0.431
+        },
+        {
+          "w": "I",
+          "start": 0.431,
+          "end": 0.506
+        },
+        {
+          "w": "need",
+          "start": 0.506,
+          "end": 0.656
+        },
+        {
+          "w": "a",
+          "start": 0.656,
+          "end": 0.718
+        },
+        {
+          "w": "new",
+          "start": 0.718,
+          "end": 0.906
+        },
+        {
+          "w": "phone.",
+          "start": 0.906,
+          "end": 1.268
+        },
+        {
+          "w": "Mine",
+          "start": 1.268,
+          "end": 1.506
+        },
+        {
+          "w": "is",
+          "start": 1.506,
+          "end": 1.618
+        },
+        {
+          "w": "ancient.",
+          "start": 1.618,
+          "end": 2.165
+        }
+      ]
+    },
+    {
+      "id": "drawer",
+      "text": "Ancient? Hold on.",
+      "start": 2.665,
+      "end": 3.782,
+      "words": [
+        {
+          "w": "Ancient?",
+          "start": 2.665,
+          "end": 3.149
+        },
+        {
+          "w": "Hold",
+          "start": 3.149,
+          "end": 3.424
+        },
+        {
+          "w": "on.",
+          "start": 3.424,
+          "end": 3.782
+        }
+      ]
+    },
+    {
+      "id": "brick",
+      "text": "Two thousand nine. Eleven percent battery. Still works.",
+      "start": 4.681,
+      "end": 8.203,
+      "words": [
+        {
+          "w": "Two",
+          "start": 4.681,
+          "end": 4.831
+        },
+        {
+          "w": "thousand",
+          "start": 4.831,
+          "end": 5.269
+        },
+        {
+          "w": "nine.",
+          "start": 5.269,
+          "end": 6.056
+        },
+        {
+          "w": "Eleven",
+          "start": 6.056,
+          "end": 6.494
+        },
+        {
+          "w": "percent",
+          "start": 6.494,
+          "end": 6.894
+        },
+        {
+          "w": "battery.",
+          "start": 6.894,
+          "end": 7.431
+        },
+        {
+          "w": "Still",
+          "start": 7.431,
+          "end": 7.744
+        },
+        {
+          "w": "works.",
+          "start": 7.744,
+          "end": 8.203
+        }
+      ]
+    },
+    {
+      "id": "drop",
+      "text": "Watch this.",
+      "start": 8.703,
+      "end": 9.452,
+      "words": [
+        {
+          "w": "Watch",
+          "start": 8.724,
+          "end": 9.024
+        },
+        {
+          "w": "this.",
+          "start": 9.024,
+          "end": 9.452
+        }
+      ]
+    },
+    {
+      "id": "fine",
+      "text": "Not a scratch.",
+      "start": 10.352,
+      "end": 11.238,
+      "words": [
+        {
+          "w": "Not",
+          "start": 10.36,
+          "end": 10.522
+        },
+        {
+          "w": "a",
+          "start": 10.522,
+          "end": 10.597
+        },
+        {
+          "w": "scratch.",
+          "start": 10.597,
+          "end": 11.238
+        }
+      ]
+    },
+    {
+      "id": "sneeze",
+      "text": "Ah... ah... ACHOO!",
+      "start": 11.738,
+      "end": 13.004,
+      "words": [
+        {
+          "w": "Ah...",
+          "start": 11.738,
+          "end": 11.871
+        },
+        {
+          "w": "ah...",
+          "start": 11.871,
+          "end": 12.071
+        },
+        {
+          "w": "ACHOO!",
+          "start": 12.071,
+          "end": 13.004
+        }
+      ]
+    },
+    {
+      "id": "price",
+      "text": "Eleven hundred dollars. Bless you.",
+      "start": 13.704,
+      "end": 15.806,
+      "words": [
+        {
+          "w": "Eleven",
+          "start": 13.704,
+          "end": 14.061
+        },
+        {
+          "w": "hundred",
+          "start": 14.061,
+          "end": 14.436
+        },
+        {
+          "w": "dollars.",
+          "start": 14.436,
+          "end": 15.199
+        },
+        {
+          "w": "Bless",
+          "start": 15.199,
+          "end": 15.574
+        },
+        {
+          "w": "you.",
+          "start": 15.574,
+          "end": 15.806
+        }
+      ]
+    },
+    {
+      "id": "mom",
+      "text": "Both of you. Dinner. And bring the brick.",
+      "start": 16.406,
+      "end": 18.191,
+      "words": [
+        {
+          "w": "Both",
+          "start": 16.406,
+          "end": 16.604
+        },
+        {
+          "w": "of",
+          "start": 16.604,
+          "end": 16.691
+        },
+        {
+          "w": "you.",
+          "start": 16.691,
+          "end": 17.016
+        },
+        {
+          "w": "Dinner.",
+          "start": 17.016,
+          "end": 17.404
+        },
+        {
+          "w": "And",
+          "start": 17.404,
+          "end": 17.541
+        },
+        {
+          "w": "bring",
+          "start": 17.541,
+          "end": 17.704
+        },
+        {
+          "w": "the",
+          "start": 17.704,
+          "end": 17.791
+        },
+        {
+          "w": "brick.",
+          "start": 17.791,
+          "end": 18.191
+        }
+      ]
+    }
+  ]
+}

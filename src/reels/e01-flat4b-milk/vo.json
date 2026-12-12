@@ -1,0 +1,1867 @@
+{
+  "voice": "kokoro:am_adam",
+  "speed": 1.0,
+  "duration": 131.358,
+  "lines": [
+    {
+      "id": "l01_rohan",
+      "text": "Someone drank my milk. Nobody leaves this flat.",
+      "start": 1.8,
+      "end": 4.458,
+      "words": [
+        {
+          "w": "Someone",
+          "start": 1.801,
+          "end": 2.076
+        },
+        {
+          "w": "drank",
+          "start": 2.076,
+          "end": 2.376
+        },
+        {
+          "w": "my",
+          "start": 2.376,
+          "end": 2.551
+        },
+        {
+          "w": "milk.",
+          "start": 2.551,
+          "end": 3.113
+        },
+        {
+          "w": "Nobody",
+          "start": 3.113,
+          "end": 3.476
+        },
+        {
+          "w": "leaves",
+          "start": 3.476,
+          "end": 3.826
+        },
+        {
+          "w": "this",
+          "start": 3.826,
+          "end": 4.038
+        },
+        {
+          "w": "flat.",
+          "start": 4.038,
+          "end": 4.458
+        }
+      ]
+    },
+    {
+      "id": "l02_tia",
+      "text": "Was it the one with your name on it?",
+      "start": 5.158,
+      "end": 6.855,
+      "words": [
+        {
+          "w": "Was",
+          "start": 5.158,
+          "end": 5.35
+        },
+        {
+          "w": "it",
+          "start": 5.35,
+          "end": 5.5
+        },
+        {
+          "w": "the",
+          "start": 5.5,
+          "end": 5.625
+        },
+        {
+          "w": "one",
+          "start": 5.625,
+          "end": 5.85
+        },
+        {
+          "w": "with",
+          "start": 5.85,
+          "end": 6.025
+        },
+        {
+          "w": "your",
+          "start": 6.025,
+          "end": 6.15
+        },
+        {
+          "w": "name",
+          "start": 6.15,
+          "end": 6.425
+        },
+        {
+          "w": "on",
+          "start": 6.425,
+          "end": 6.6
+        },
+        {
+          "w": "it?",
+          "start": 6.6,
+          "end": 6.855
+        }
+      ]
+    },
+    {
+      "id": "l03_rohan",
+      "text": "It had my name on it four times.",
+      "start": 7.255,
+      "end": 8.99,
+      "words": [
+        {
+          "w": "It",
+          "start": 7.255,
+          "end": 7.307
+        },
+        {
+          "w": "had",
+          "start": 7.307,
+          "end": 7.47
+        },
+        {
+          "w": "my",
+          "start": 7.47,
+          "end": 7.632
+        },
+        {
+          "w": "name",
+          "start": 7.632,
+          "end": 7.87
+        },
+        {
+          "w": "on",
+          "start": 7.87,
+          "end": 7.995
+        },
+        {
+          "w": "it",
+          "start": 7.995,
+          "end": 8.145
+        },
+        {
+          "w": "four",
+          "start": 8.145,
+          "end": 8.432
+        },
+        {
+          "w": "times.",
+          "start": 8.432,
+          "end": 8.99
+        }
+      ]
+    },
+    {
+      "id": "l04_priya",
+      "text": "Three. One of them was mine.",
+      "start": 9.49,
+      "end": 10.964,
+      "words": [
+        {
+          "w": "Three.",
+          "start": 9.523,
+          "end": 9.898
+        },
+        {
+          "w": "One",
+          "start": 9.898,
+          "end": 10.035
+        },
+        {
+          "w": "of",
+          "start": 10.035,
+          "end": 10.11
+        },
+        {
+          "w": "them",
+          "start": 10.11,
+          "end": 10.298
+        },
+        {
+          "w": "was",
+          "start": 10.298,
+          "end": 10.473
+        },
+        {
+          "w": "mine.",
+          "start": 10.473,
+          "end": 10.964
+        }
+      ]
+    },
+    {
+      "id": "l05_rohan",
+      "text": "You wrote your name on my milk?",
+      "start": 11.464,
+      "end": 12.778,
+      "words": [
+        {
+          "w": "You",
+          "start": 11.464,
+          "end": 11.522
+        },
+        {
+          "w": "wrote",
+          "start": 11.522,
+          "end": 11.734
+        },
+        {
+          "w": "your",
+          "start": 11.734,
+          "end": 11.847
+        },
+        {
+          "w": "name",
+          "start": 11.847,
+          "end": 12.084
+        },
+        {
+          "w": "on",
+          "start": 12.084,
+          "end": 12.209
+        },
+        {
+          "w": "my",
+          "start": 12.209,
+          "end": 12.372
+        },
+        {
+          "w": "milk?",
+          "start": 12.372,
+          "end": 12.778
+        }
+      ]
+    },
+    {
+      "id": "l06_priya",
+      "text": "I wrote: not Rohan's.",
+      "start": 13.178,
+      "end": 14.558,
+      "words": [
+        {
+          "w": "I",
+          "start": 13.19,
+          "end": 13.34
+        },
+        {
+          "w": "wrote:",
+          "start": 13.34,
+          "end": 13.653
+        },
+        {
+          "w": "not",
+          "start": 13.653,
+          "end": 13.84
+        },
+        {
+          "w": "Rohan's.",
+          "start": 13.84,
+          "end": 14.558
+        }
+      ]
+    },
+    {
+      "id": "l07_rohan",
+      "text": "Fine. Spreadsheet. Milk incident, version one.",
+      "start": 15.458,
+      "end": 18.089,
+      "words": [
+        {
+          "w": "Fine.",
+          "start": 15.458,
+          "end": 15.774
+        },
+        {
+          "w": "Spreadsheet.",
+          "start": 15.774,
+          "end": 16.611
+        },
+        {
+          "w": "Milk",
+          "start": 16.611,
+          "end": 16.874
+        },
+        {
+          "w": "incident,",
+          "start": 16.874,
+          "end": 17.349
+        },
+        {
+          "w": "version",
+          "start": 17.349,
+          "end": 17.699
+        },
+        {
+          "w": "one.",
+          "start": 17.699,
+          "end": 18.089
+        }
+      ]
+    },
+    {
+      "id": "l08_rohan",
+      "text": "Timeline. Last seen eleven p.m. Full.",
+      "start": 18.589,
+      "end": 21.036,
+      "words": [
+        {
+          "w": "Timeline.",
+          "start": 18.589,
+          "end": 19.228
+        },
+        {
+          "w": "Last",
+          "start": 19.228,
+          "end": 19.59
+        },
+        {
+          "w": "seen",
+          "start": 19.59,
+          "end": 19.951
+        },
+        {
+          "w": "eleven",
+          "start": 19.951,
+          "end": 20.452
+        },
+        {
+          "w": "p.m.",
+          "start": 20.452,
+          "end": 20.674
+        },
+        {
+          "w": "Full.",
+          "start": 20.674,
+          "end": 21.036
+        }
+      ]
+    },
+    {
+      "id": "l09_max",
+      "text": "I was asleep.",
+      "start": 21.536,
+      "end": 22.351,
+      "words": [
+        {
+          "w": "I",
+          "start": 21.536,
+          "end": 21.598
+        },
+        {
+          "w": "was",
+          "start": 21.598,
+          "end": 21.735
+        },
+        {
+          "w": "asleep.",
+          "start": 21.735,
+          "end": 22.351
+        }
+      ]
+    },
+    {
+      "id": "l10_rohan",
+      "text": "You're asleep now.",
+      "start": 22.751,
+      "end": 23.717,
+      "words": [
+        {
+          "w": "You're",
+          "start": 22.751,
+          "end": 22.887
+        },
+        {
+          "w": "asleep",
+          "start": 22.887,
+          "end": 23.312
+        },
+        {
+          "w": "now.",
+          "start": 23.312,
+          "end": 23.717
+        }
+      ]
+    },
+    {
+      "id": "l11_max",
+      "text": "Exactly. Consistent.",
+      "start": 24.117,
+      "end": 25.387,
+      "words": [
+        {
+          "w": "Exactly.",
+          "start": 24.117,
+          "end": 24.616
+        },
+        {
+          "w": "Consistent.",
+          "start": 24.616,
+          "end": 25.387
+        }
+      ]
+    },
+    {
+      "id": "l12_tia",
+      "text": "I was live-streaming. Four people saw me not drink milk.",
+      "start": 26.187,
+      "end": 29.087,
+      "words": [
+        {
+          "w": "I",
+          "start": 26.187,
+          "end": 26.278
+        },
+        {
+          "w": "was",
+          "start": 26.278,
+          "end": 26.453
+        },
+        {
+          "w": "live-streaming.",
+          "start": 26.453,
+          "end": 27.365
+        },
+        {
+          "w": "Four",
+          "start": 27.365,
+          "end": 27.603
+        },
+        {
+          "w": "people",
+          "start": 27.603,
+          "end": 27.928
+        },
+        {
+          "w": "saw",
+          "start": 27.928,
+          "end": 28.14
+        },
+        {
+          "w": "me",
+          "start": 28.14,
+          "end": 28.24
+        },
+        {
+          "w": "not",
+          "start": 28.24,
+          "end": 28.428
+        },
+        {
+          "w": "drink",
+          "start": 28.428,
+          "end": 28.703
+        },
+        {
+          "w": "milk.",
+          "start": 28.703,
+          "end": 29.087
+        }
+      ]
+    },
+    {
+      "id": "l13_priya",
+      "text": "Four people watched you not drink milk?",
+      "start": 29.587,
+      "end": 31.504,
+      "words": [
+        {
+          "w": "Four",
+          "start": 29.617,
+          "end": 29.842
+        },
+        {
+          "w": "people",
+          "start": 29.842,
+          "end": 30.217
+        },
+        {
+          "w": "watched",
+          "start": 30.217,
+          "end": 30.48
+        },
+        {
+          "w": "you",
+          "start": 30.48,
+          "end": 30.58
+        },
+        {
+          "w": "not",
+          "start": 30.58,
+          "end": 30.767
+        },
+        {
+          "w": "drink",
+          "start": 30.767,
+          "end": 31.042
+        },
+        {
+          "w": "milk?",
+          "start": 31.042,
+          "end": 31.504
+        }
+      ]
+    },
+    {
+      "id": "l14_tia",
+      "text": "It was a slow night.",
+      "start": 31.904,
+      "end": 33.061,
+      "words": [
+        {
+          "w": "It",
+          "start": 31.904,
+          "end": 31.96
+        },
+        {
+          "w": "was",
+          "start": 31.96,
+          "end": 32.123
+        },
+        {
+          "w": "a",
+          "start": 32.123,
+          "end": 32.26
+        },
+        {
+          "w": "slow",
+          "start": 32.26,
+          "end": 32.623
+        },
+        {
+          "w": "night.",
+          "start": 32.623,
+          "end": 33.061
+        }
+      ]
+    },
+    {
+      "id": "l15_rohan",
+      "text": "Jarvo. Who opened the fridge last night?",
+      "start": 33.961,
+      "end": 35.871,
+      "words": [
+        {
+          "w": "Jarvo.",
+          "start": 33.961,
+          "end": 34.386
+        },
+        {
+          "w": "Who",
+          "start": 34.386,
+          "end": 34.536
+        },
+        {
+          "w": "opened",
+          "start": 34.536,
+          "end": 34.798
+        },
+        {
+          "w": "the",
+          "start": 34.798,
+          "end": 34.898
+        },
+        {
+          "w": "fridge",
+          "start": 34.898,
+          "end": 35.211
+        },
+        {
+          "w": "last",
+          "start": 35.211,
+          "end": 35.511
+        },
+        {
+          "w": "night?",
+          "start": 35.511,
+          "end": 35.871
+        }
+      ]
+    },
+    {
+      "id": "l16_jarvo",
+      "text": "Did you say: order fridge? Ordering fridge.",
+      "start": 36.471,
+      "end": 39.362,
+      "words": [
+        {
+          "w": "Did",
+          "start": 36.471,
+          "end": 36.576
+        },
+        {
+          "w": "you",
+          "start": 36.576,
+          "end": 36.714
+        },
+        {
+          "w": "say:",
+          "start": 36.714,
+          "end": 37.226
+        },
+        {
+          "w": "order",
+          "start": 37.226,
+          "end": 37.526
+        },
+        {
+          "w": "fridge?",
+          "start": 37.526,
+          "end": 38.314
+        },
+        {
+          "w": "Ordering",
+          "start": 38.314,
+          "end": 38.839
+        },
+        {
+          "w": "fridge.",
+          "start": 38.839,
+          "end": 39.362
+        }
+      ]
+    },
+    {
+      "id": "l17_rohan",
+      "text": "No! Jarvo, no!",
+      "start": 39.762,
+      "end": 40.738,
+      "words": [
+        {
+          "w": "No!",
+          "start": 39.762,
+          "end": 39.963
+        },
+        {
+          "w": "Jarvo,",
+          "start": 39.963,
+          "end": 40.363
+        },
+        {
+          "w": "no!",
+          "start": 40.363,
+          "end": 40.738
+        }
+      ]
+    },
+    {
+      "id": "l18_jarvo",
+      "text": "Fridge ordered. Arriving in nine minutes.",
+      "start": 41.138,
+      "end": 44.024,
+      "words": [
+        {
+          "w": "Fridge",
+          "start": 41.174,
+          "end": 41.574
+        },
+        {
+          "w": "ordered.",
+          "start": 41.574,
+          "end": 42.399
+        },
+        {
+          "w": "Arriving",
+          "start": 42.399,
+          "end": 42.999
+        },
+        {
+          "w": "in",
+          "start": 42.999,
+          "end": 43.161
+        },
+        {
+          "w": "nine",
+          "start": 43.161,
+          "end": 43.549
+        },
+        {
+          "w": "minutes.",
+          "start": 43.549,
+          "end": 44.024
+        }
+      ]
+    },
+    {
+      "id": "l19_priya",
+      "text": "Adding one fridge to the bill.",
+      "start": 44.624,
+      "end": 46.214,
+      "words": [
+        {
+          "w": "Adding",
+          "start": 44.66,
+          "end": 44.985
+        },
+        {
+          "w": "one",
+          "start": 44.985,
+          "end": 45.223
+        },
+        {
+          "w": "fridge",
+          "start": 45.223,
+          "end": 45.585
+        },
+        {
+          "w": "to",
+          "start": 45.585,
+          "end": 45.673
+        },
+        {
+          "w": "the",
+          "start": 45.673,
+          "end": 45.76
+        },
+        {
+          "w": "bill.",
+          "start": 45.76,
+          "end": 46.214
+        }
+      ]
+    },
+    {
+      "id": "l20_kapoor",
+      "text": "I heard shouting about milk.",
+      "start": 47.114,
+      "end": 48.955,
+      "words": [
+        {
+          "w": "I",
+          "start": 47.126,
+          "end": 47.276
+        },
+        {
+          "w": "heard",
+          "start": 47.276,
+          "end": 47.576
+        },
+        {
+          "w": "shouting",
+          "start": 47.576,
+          "end": 48.026
+        },
+        {
+          "w": "about",
+          "start": 48.026,
+          "end": 48.363
+        },
+        {
+          "w": "milk.",
+          "start": 48.363,
+          "end": 48.955
+        }
+      ]
+    },
+    {
+      "id": "l21_rohan",
+      "text": "Through the wall?",
+      "start": 49.455,
+      "end": 50.3,
+      "words": [
+        {
+          "w": "Through",
+          "start": 49.455,
+          "end": 49.705
+        },
+        {
+          "w": "the",
+          "start": 49.705,
+          "end": 49.843
+        },
+        {
+          "w": "wall?",
+          "start": 49.843,
+          "end": 50.3
+        }
+      ]
+    },
+    {
+      "id": "l22_kapoor",
+      "text": "Through the door, dear. It's open.",
+      "start": 50.6,
+      "end": 52.53,
+      "words": [
+        {
+          "w": "Through",
+          "start": 50.651,
+          "end": 50.851
+        },
+        {
+          "w": "the",
+          "start": 50.851,
+          "end": 50.989
+        },
+        {
+          "w": "door,",
+          "start": 50.989,
+          "end": 51.351
+        },
+        {
+          "w": "dear.",
+          "start": 51.351,
+          "end": 51.664
+        },
+        {
+          "w": "It's",
+          "start": 51.664,
+          "end": 51.876
+        },
+        {
+          "w": "open.",
+          "start": 51.876,
+          "end": 52.53
+        }
+      ]
+    },
+    {
+      "id": "l23_kapoor",
+      "text": "Also. At two a.m., someone in this flat said: the milk is mine now. Very loudly.",
+      "start": 53.23,
+      "end": 57.815,
+      "words": [
+        {
+          "w": "Also.",
+          "start": 53.23,
+          "end": 53.628
+        },
+        {
+          "w": "At",
+          "start": 53.628,
+          "end": 53.828
+        },
+        {
+          "w": "two",
+          "start": 53.828,
+          "end": 54.065
+        },
+        {
+          "w": "a.m.,",
+          "start": 54.065,
+          "end": 54.565
+        },
+        {
+          "w": "someone",
+          "start": 54.565,
+          "end": 54.778
+        },
+        {
+          "w": "in",
+          "start": 54.778,
+          "end": 54.853
+        },
+        {
+          "w": "this",
+          "start": 54.853,
+          "end": 55.04
+        },
+        {
+          "w": "flat",
+          "start": 55.04,
+          "end": 55.34
+        },
+        {
+          "w": "said:",
+          "start": 55.34,
+          "end": 55.715
+        },
+        {
+          "w": "the",
+          "start": 55.715,
+          "end": 55.84
+        },
+        {
+          "w": "milk",
+          "start": 55.84,
+          "end": 56.14
+        },
+        {
+          "w": "is",
+          "start": 56.14,
+          "end": 56.29
+        },
+        {
+          "w": "mine",
+          "start": 56.29,
+          "end": 56.59
+        },
+        {
+          "w": "now.",
+          "start": 56.59,
+          "end": 56.978
+        },
+        {
+          "w": "Very",
+          "start": 56.978,
+          "end": 57.265
+        },
+        {
+          "w": "loudly.",
+          "start": 57.265,
+          "end": 57.815
+        }
+      ]
+    },
+    {
+      "id": "l24_max",
+      "text": "I say many things asleep.",
+      "start": 58.615,
+      "end": 59.876,
+      "words": [
+        {
+          "w": "I",
+          "start": 58.615,
+          "end": 58.69
+        },
+        {
+          "w": "say",
+          "start": 58.69,
+          "end": 58.852
+        },
+        {
+          "w": "many",
+          "start": 58.852,
+          "end": 59.065
+        },
+        {
+          "w": "things",
+          "start": 59.065,
+          "end": 59.302
+        },
+        {
+          "w": "asleep.",
+          "start": 59.302,
+          "end": 59.876
+        }
+      ]
+    },
+    {
+      "id": "l25_kapoor",
+      "text": "Then they said: and the biscuits.",
+      "start": 60.376,
+      "end": 62.254,
+      "words": [
+        {
+          "w": "Then",
+          "start": 60.387,
+          "end": 60.537
+        },
+        {
+          "w": "they",
+          "start": 60.537,
+          "end": 60.724
+        },
+        {
+          "w": "said:",
+          "start": 60.724,
+          "end": 61.137
+        },
+        {
+          "w": "and",
+          "start": 61.137,
+          "end": 61.274
+        },
+        {
+          "w": "the",
+          "start": 61.274,
+          "end": 61.399
+        },
+        {
+          "w": "biscuits.",
+          "start": 61.399,
+          "end": 62.254
+        }
+      ]
+    },
+    {
+      "id": "l26_tia",
+      "text": "My biscuits?",
+      "start": 62.754,
+      "end": 63.67,
+      "words": [
+        {
+          "w": "My",
+          "start": 62.769,
+          "end": 62.981
+        },
+        {
+          "w": "biscuits?",
+          "start": 62.981,
+          "end": 63.67
+        }
+      ]
+    },
+    {
+      "id": "l27_rohan",
+      "text": "Okay. We re-enact the crime. Jarvo, lights.",
+      "start": 64.57,
+      "end": 67.061,
+      "words": [
+        {
+          "w": "Okay.",
+          "start": 64.57,
+          "end": 64.924
+        },
+        {
+          "w": "We",
+          "start": 64.924,
+          "end": 65.037
+        },
+        {
+          "w": "re-enact",
+          "start": 65.037,
+          "end": 65.449
+        },
+        {
+          "w": "the",
+          "start": 65.449,
+          "end": 65.537
+        },
+        {
+          "w": "crime.",
+          "start": 65.537,
+          "end": 66.199
+        },
+        {
+          "w": "Jarvo,",
+          "start": 66.199,
+          "end": 66.612
+        },
+        {
+          "w": "lights.",
+          "start": 66.612,
+          "end": 67.061
+        }
+      ]
+    },
+    {
+      "id": "l28_jarvo",
+      "text": "Did you say: flights? Searching flights to Goa.",
+      "start": 67.561,
+      "end": 70.785,
+      "words": [
+        {
+          "w": "Did",
+          "start": 67.561,
+          "end": 67.668
+        },
+        {
+          "w": "you",
+          "start": 67.668,
+          "end": 67.818
+        },
+        {
+          "w": "say:",
+          "start": 67.818,
+          "end": 68.343
+        },
+        {
+          "w": "flights?",
+          "start": 68.343,
+          "end": 69.218
+        },
+        {
+          "w": "Searching",
+          "start": 69.218,
+          "end": 69.718
+        },
+        {
+          "w": "flights",
+          "start": 69.718,
+          "end": 70.143
+        },
+        {
+          "w": "to",
+          "start": 70.143,
+          "end": 70.268
+        },
+        {
+          "w": "Goa.",
+          "start": 70.268,
+          "end": 70.785
+        }
+      ]
+    },
+    {
+      "id": "l29_rohan",
+      "text": "Lights!",
+      "start": 71.285,
+      "end": 71.786,
+      "words": [
+        {
+          "w": "Lights!",
+          "start": 71.31,
+          "end": 71.786
+        }
+      ]
+    },
+    {
+      "id": "l30_jarvo",
+      "text": "Lights off.",
+      "start": 72.186,
+      "end": 73.086,
+      "words": [
+        {
+          "w": "Lights",
+          "start": 72.259,
+          "end": 72.672
+        },
+        {
+          "w": "off.",
+          "start": 72.672,
+          "end": 73.086
+        }
+      ]
+    },
+    {
+      "id": "l31_max",
+      "text": "Oh, nice.",
+      "start": 74.086,
+      "end": 74.71,
+      "words": [
+        {
+          "w": "Oh,",
+          "start": 74.086,
+          "end": 74.239
+        },
+        {
+          "w": "nice.",
+          "start": 74.239,
+          "end": 74.71
+        }
+      ]
+    },
+    {
+      "id": "l32_tia",
+      "text": "I'm manifesting the milk back.",
+      "start": 75.51,
+      "end": 77.193,
+      "words": [
+        {
+          "w": "I'm",
+          "start": 75.51,
+          "end": 75.76
+        },
+        {
+          "w": "manifesting",
+          "start": 75.76,
+          "end": 76.435
+        },
+        {
+          "w": "the",
+          "start": 76.435,
+          "end": 76.522
+        },
+        {
+          "w": "milk",
+          "start": 76.522,
+          "end": 76.797
+        },
+        {
+          "w": "back.",
+          "start": 76.797,
+          "end": 77.193
+        }
+      ]
+    },
+    {
+      "id": "l33_priya",
+      "text": "Manifest the lights first.",
+      "start": 77.693,
+      "end": 79.243,
+      "words": [
+        {
+          "w": "Manifest",
+          "start": 77.711,
+          "end": 78.248
+        },
+        {
+          "w": "the",
+          "start": 78.248,
+          "end": 78.336
+        },
+        {
+          "w": "lights",
+          "start": 78.336,
+          "end": 78.686
+        },
+        {
+          "w": "first.",
+          "start": 78.686,
+          "end": 79.243
+        }
+      ]
+    },
+    {
+      "id": "l34_jarvo",
+      "text": "Flights booked. Two tickets. Goa.",
+      "start": 79.943,
+      "end": 82.536,
+      "words": [
+        {
+          "w": "Flights",
+          "start": 79.981,
+          "end": 80.369
+        },
+        {
+          "w": "booked.",
+          "start": 80.369,
+          "end": 80.994
+        },
+        {
+          "w": "Two",
+          "start": 80.994,
+          "end": 81.244
+        },
+        {
+          "w": "tickets.",
+          "start": 81.244,
+          "end": 81.969
+        },
+        {
+          "w": "Goa.",
+          "start": 81.969,
+          "end": 82.536
+        }
+      ]
+    },
+    {
+      "id": "l35_priya",
+      "text": "Adding Goa to the bill.",
+      "start": 83.136,
+      "end": 84.532,
+      "words": [
+        {
+          "w": "Adding",
+          "start": 83.173,
+          "end": 83.523
+        },
+        {
+          "w": "Goa",
+          "start": 83.523,
+          "end": 83.873
+        },
+        {
+          "w": "to",
+          "start": 83.873,
+          "end": 83.961
+        },
+        {
+          "w": "the",
+          "start": 83.961,
+          "end": 84.048
+        },
+        {
+          "w": "bill.",
+          "start": 84.048,
+          "end": 84.532
+        }
+      ]
+    },
+    {
+      "id": "l36_rohan",
+      "text": "I just wanted milk.",
+      "start": 85.132,
+      "end": 86.293,
+      "words": [
+        {
+          "w": "I",
+          "start": 85.132,
+          "end": 85.235
+        },
+        {
+          "w": "just",
+          "start": 85.235,
+          "end": 85.485
+        },
+        {
+          "w": "wanted",
+          "start": 85.485,
+          "end": 85.86
+        },
+        {
+          "w": "milk.",
+          "start": 85.86,
+          "end": 86.293
+        }
+      ]
+    },
+    {
+      "id": "l37_batra",
+      "text": "I heard the word fridge. New appliance means new rent.",
+      "start": 87.293,
+      "end": 90.297,
+      "words": [
+        {
+          "w": "I",
+          "start": 87.293,
+          "end": 87.381
+        },
+        {
+          "w": "heard",
+          "start": 87.381,
+          "end": 87.593
+        },
+        {
+          "w": "the",
+          "start": 87.593,
+          "end": 87.681
+        },
+        {
+          "w": "word",
+          "start": 87.681,
+          "end": 87.968
+        },
+        {
+          "w": "fridge.",
+          "start": 87.968,
+          "end": 88.568
+        },
+        {
+          "w": "New",
+          "start": 88.568,
+          "end": 88.781
+        },
+        {
+          "w": "appliance",
+          "start": 88.781,
+          "end": 89.356
+        },
+        {
+          "w": "means",
+          "start": 89.356,
+          "end": 89.668
+        },
+        {
+          "w": "new",
+          "start": 89.668,
+          "end": 89.881
+        },
+        {
+          "w": "rent.",
+          "start": 89.881,
+          "end": 90.297
+        }
+      ]
+    },
+    {
+      "id": "l38_rohan",
+      "text": "We didn't order a\u2014",
+      "start": 90.897,
+      "end": 92.046,
+      "words": [
+        {
+          "w": "We",
+          "start": 90.897,
+          "end": 91.028
+        },
+        {
+          "w": "didn't",
+          "start": 91.028,
+          "end": 91.34
+        },
+        {
+          "w": "order",
+          "start": 91.34,
+          "end": 91.778
+        },
+        {
+          "w": "a\u2014",
+          "start": 91.778,
+          "end": 92.046
+        }
+      ]
+    },
+    {
+      "id": "l39_jarvo",
+      "text": "Did you say: two fridges?",
+      "start": 92.246,
+      "end": 94.016,
+      "words": [
+        {
+          "w": "Did",
+          "start": 92.246,
+          "end": 92.368
+        },
+        {
+          "w": "you",
+          "start": 92.368,
+          "end": 92.543
+        },
+        {
+          "w": "say:",
+          "start": 92.543,
+          "end": 93.18
+        },
+        {
+          "w": "two",
+          "start": 93.18,
+          "end": 93.443
+        },
+        {
+          "w": "fridges?",
+          "start": 93.443,
+          "end": 94.016
+        }
+      ]
+    },
+    {
+      "id": "l40_batra",
+      "text": "Two fridges. Plus one thousand.",
+      "start": 94.416,
+      "end": 96.526,
+      "words": [
+        {
+          "w": "Two",
+          "start": 94.416,
+          "end": 94.637
+        },
+        {
+          "w": "fridges.",
+          "start": 94.637,
+          "end": 95.187
+        },
+        {
+          "w": "Plus",
+          "start": 95.187,
+          "end": 95.499
+        },
+        {
+          "w": "one",
+          "start": 95.499,
+          "end": 95.799
+        },
+        {
+          "w": "thousand.",
+          "start": 95.799,
+          "end": 96.526
+        }
+      ]
+    },
+    {
+      "id": "l41_priya",
+      "text": "Nobody say anything.",
+      "start": 97.126,
+      "end": 98.522,
+      "words": [
+        {
+          "w": "Nobody",
+          "start": 97.143,
+          "end": 97.63
+        },
+        {
+          "w": "say",
+          "start": 97.63,
+          "end": 97.868
+        },
+        {
+          "w": "anything.",
+          "start": 97.868,
+          "end": 98.522
+        }
+      ]
+    },
+    {
+      "id": "l42_jarvo",
+      "text": "Did you say: anything? Ordering anything.",
+      "start": 99.022,
+      "end": 101.742,
+      "words": [
+        {
+          "w": "Did",
+          "start": 99.022,
+          "end": 99.104
+        },
+        {
+          "w": "you",
+          "start": 99.104,
+          "end": 99.254
+        },
+        {
+          "w": "say:",
+          "start": 99.254,
+          "end": 99.792
+        },
+        {
+          "w": "anything?",
+          "start": 99.792,
+          "end": 100.717
+        },
+        {
+          "w": "Ordering",
+          "start": 100.717,
+          "end": 101.204
+        },
+        {
+          "w": "anything.",
+          "start": 101.204,
+          "end": 101.742
+        }
+      ]
+    },
+    {
+      "id": "l43_benny",
+      "text": "Fridge for... Tia.",
+      "start": 102.642,
+      "end": 103.934,
+      "words": [
+        {
+          "w": "Fridge",
+          "start": 102.642,
+          "end": 102.98
+        },
+        {
+          "w": "for...",
+          "start": 102.98,
+          "end": 103.355
+        },
+        {
+          "w": "Tia.",
+          "start": 103.355,
+          "end": 103.934
+        }
+      ]
+    },
+    {
+      "id": "l44_tia",
+      "text": "I didn't order a fridge.",
+      "start": 104.434,
+      "end": 105.776,
+      "words": [
+        {
+          "w": "I",
+          "start": 104.434,
+          "end": 104.547
+        },
+        {
+          "w": "didn't",
+          "start": 104.547,
+          "end": 104.797
+        },
+        {
+          "w": "order",
+          "start": 104.797,
+          "end": 105.109
+        },
+        {
+          "w": "a",
+          "start": 105.109,
+          "end": 105.209
+        },
+        {
+          "w": "fridge.",
+          "start": 105.209,
+          "end": 105.776
+        }
+      ]
+    },
+    {
+      "id": "l45_benny",
+      "text": "It says Tia.",
+      "start": 106.176,
+      "end": 107.291,
+      "words": [
+        {
+          "w": "It",
+          "start": 106.176,
+          "end": 106.311
+        },
+        {
+          "w": "says",
+          "start": 106.311,
+          "end": 106.699
+        },
+        {
+          "w": "Tia.",
+          "start": 106.699,
+          "end": 107.291
+        }
+      ]
+    },
+    {
+      "id": "l46_tia",
+      "text": "Everything says Tia.",
+      "start": 107.691,
+      "end": 108.903,
+      "words": [
+        {
+          "w": "Everything",
+          "start": 107.691,
+          "end": 108.171
+        },
+        {
+          "w": "says",
+          "start": 108.171,
+          "end": 108.446
+        },
+        {
+          "w": "Tia.",
+          "start": 108.446,
+          "end": 108.903
+        }
+      ]
+    },
+    {
+      "id": "l47_benny",
+      "text": "Sign here.",
+      "start": 109.303,
+      "end": 110.128,
+      "words": [
+        {
+          "w": "Sign",
+          "start": 109.326,
+          "end": 109.726
+        },
+        {
+          "w": "here.",
+          "start": 109.726,
+          "end": 110.128
+        }
+      ]
+    },
+    {
+      "id": "l48_rohan",
+      "text": "That's... that's the milk.",
+      "start": 113.328,
+      "end": 114.508,
+      "words": [
+        {
+          "w": "That's...",
+          "start": 113.328,
+          "end": 113.663
+        },
+        {
+          "w": "that's",
+          "start": 113.663,
+          "end": 113.95
+        },
+        {
+          "w": "the",
+          "start": 113.95,
+          "end": 114.075
+        },
+        {
+          "w": "milk.",
+          "start": 114.075,
+          "end": 114.508
+        }
+      ]
+    },
+    {
+      "id": "l49_max",
+      "text": "I'll go to the gym tomorrow.",
+      "start": 115.308,
+      "end": 116.559,
+      "words": [
+        {
+          "w": "I'll",
+          "start": 115.308,
+          "end": 115.379
+        },
+        {
+          "w": "go",
+          "start": 115.379,
+          "end": 115.554
+        },
+        {
+          "w": "to",
+          "start": 115.554,
+          "end": 115.642
+        },
+        {
+          "w": "the",
+          "start": 115.642,
+          "end": 115.729
+        },
+        {
+          "w": "gym",
+          "start": 115.729,
+          "end": 115.979
+        },
+        {
+          "w": "tomorrow.",
+          "start": 115.979,
+          "end": 116.559
+        }
+      ]
+    },
+    {
+      "id": "l50_priya",
+      "text": "Milk: solved. Cost: one fridge.",
+      "start": 117.459,
+      "end": 119.423,
+      "words": [
+        {
+          "w": "Milk:",
+          "start": 117.472,
+          "end": 117.809
+        },
+        {
+          "w": "solved.",
+          "start": 117.809,
+          "end": 118.297
+        },
+        {
+          "w": "Cost:",
+          "start": 118.297,
+          "end": 118.697
+        },
+        {
+          "w": "one",
+          "start": 118.697,
+          "end": 118.922
+        },
+        {
+          "w": "fridge.",
+          "start": 118.922,
+          "end": 119.423
+        }
+      ]
+    },
+    {
+      "id": "l51_kapoor",
+      "text": "I'll tell everyone.",
+      "start": 120.023,
+      "end": 121.419,
+      "words": [
+        {
+          "w": "I'll",
+          "start": 120.048,
+          "end": 120.235
+        },
+        {
+          "w": "tell",
+          "start": 120.235,
+          "end": 120.56
+        },
+        {
+          "w": "everyone.",
+          "start": 120.56,
+          "end": 121.419
+        }
+      ]
+    },
+    {
+      "id": "l52_batra",
+      "text": "Plus two hundred for the drama.",
+      "start": 121.919,
+      "end": 123.795,
+      "words": [
+        {
+          "w": "Plus",
+          "start": 121.919,
+          "end": 122.165
+        },
+        {
+          "w": "two",
+          "start": 122.165,
+          "end": 122.402
+        },
+        {
+          "w": "hundred",
+          "start": 122.402,
+          "end": 122.902
+        },
+        {
+          "w": "for",
+          "start": 122.902,
+          "end": 123.015
+        },
+        {
+          "w": "the",
+          "start": 123.015,
+          "end": 123.14
+        },
+        {
+          "w": "drama.",
+          "start": 123.14,
+          "end": 123.795
+        }
+      ]
+    },
+    {
+      "id": "l53_jarvo",
+      "text": "Did you say: drama? Playing drama.",
+      "start": 124.295,
+      "end": 126.919,
+      "words": [
+        {
+          "w": "Did",
+          "start": 124.295,
+          "end": 124.376
+        },
+        {
+          "w": "you",
+          "start": 124.376,
+          "end": 124.514
+        },
+        {
+          "w": "say:",
+          "start": 124.514,
+          "end": 125.039
+        },
+        {
+          "w": "drama?",
+          "start": 125.039,
+          "end": 125.864
+        },
+        {
+          "w": "Playing",
+          "start": 125.864,
+          "end": 126.364
+        },
+        {
+          "w": "drama.",
+          "start": 126.364,
+          "end": 126.919
+        }
+      ]
+    },
+    {
+      "id": "l54_priya",
+      "text": "I hate it here.",
+      "start": 127.919,
+      "end": 128.945,
+      "words": [
+        {
+          "w": "I",
+          "start": 127.919,
+          "end": 128.068
+        },
+        {
+          "w": "hate",
+          "start": 128.068,
+          "end": 128.368
+        },
+        {
+          "w": "it",
+          "start": 128.368,
+          "end": 128.493
+        },
+        {
+          "w": "here.",
+          "start": 128.493,
+          "end": 128.945
+        }
+      ]
+    },
+    {
+      "id": "l55_tia",
+      "text": "Already posted.",
+      "start": 129.545,
+      "end": 130.558,
+      "words": [
+        {
+          "w": "Already",
+          "start": 129.545,
+          "end": 129.909
+        },
+        {
+          "w": "posted.",
+          "start": 129.909,
+          "end": 130.558
+        }
+      ]
+    }
+  ]
+}

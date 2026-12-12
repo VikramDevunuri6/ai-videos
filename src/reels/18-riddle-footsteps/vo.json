@@ -1,0 +1,300 @@
+{
+  "voice": "kokoro:am_michael",
+  "speed": 1.0,
+  "duration": 27.991,
+  "lines": [
+    {
+      "id": "l01_quill",
+      "text": "The more you take, the more you leave behind. What am I?",
+      "start": 1.8,
+      "end": 5.236,
+      "words": [
+        {
+          "w": "The",
+          "start": 1.8,
+          "end": 1.851
+        },
+        {
+          "w": "more",
+          "start": 1.851,
+          "end": 2.076
+        },
+        {
+          "w": "you",
+          "start": 2.076,
+          "end": 2.263
+        },
+        {
+          "w": "take,",
+          "start": 2.263,
+          "end": 2.826
+        },
+        {
+          "w": "the",
+          "start": 2.826,
+          "end": 2.951
+        },
+        {
+          "w": "more",
+          "start": 2.951,
+          "end": 3.226
+        },
+        {
+          "w": "you",
+          "start": 3.226,
+          "end": 3.351
+        },
+        {
+          "w": "leave",
+          "start": 3.351,
+          "end": 3.626
+        },
+        {
+          "w": "behind.",
+          "start": 3.626,
+          "end": 4.551
+        },
+        {
+          "w": "What",
+          "start": 4.551,
+          "end": 4.726
+        },
+        {
+          "w": "am",
+          "start": 4.726,
+          "end": 4.876
+        },
+        {
+          "w": "I?",
+          "start": 4.876,
+          "end": 5.236
+        }
+      ]
+    },
+    {
+      "id": "l02_unit",
+      "text": "Footsteps.",
+      "start": 5.636,
+      "end": 6.524,
+      "words": [
+        {
+          "w": "Footsteps.",
+          "start": 5.681,
+          "end": 6.524
+        }
+      ]
+    },
+    {
+      "id": "l03_mia",
+      "text": "Footsteps.",
+      "start": 6.724,
+      "end": 7.461,
+      "words": [
+        {
+          "w": "Footsteps.",
+          "start": 6.724,
+          "end": 7.461
+        }
+      ]
+    },
+    {
+      "id": "l04_quill",
+      "text": "Correct. Lecture over.",
+      "start": 7.961,
+      "end": 9.529,
+      "words": [
+        {
+          "w": "Correct.",
+          "start": 7.961,
+          "end": 8.545
+        },
+        {
+          "w": "Lecture",
+          "start": 8.545,
+          "end": 8.97
+        },
+        {
+          "w": "over.",
+          "start": 8.97,
+          "end": 9.529
+        }
+      ]
+    },
+    {
+      "id": "l05_unit",
+      "text": "That took four seconds.",
+      "start": 10.329,
+      "end": 11.765,
+      "words": [
+        {
+          "w": "That",
+          "start": 10.35,
+          "end": 10.6
+        },
+        {
+          "w": "took",
+          "start": 10.6,
+          "end": 10.887
+        },
+        {
+          "w": "four",
+          "start": 10.887,
+          "end": 11.237
+        },
+        {
+          "w": "seconds.",
+          "start": 11.237,
+          "end": 11.765
+        }
+      ]
+    },
+    {
+      "id": "l06_quill",
+      "text": "Yes.",
+      "start": 12.365,
+      "end": 12.988,
+      "words": [
+        {
+          "w": "Yes.",
+          "start": 12.379,
+          "end": 12.988
+        }
+      ]
+    },
+    {
+      "id": "l07_mia",
+      "text": "So what do we do now?",
+      "start": 13.888,
+      "end": 15.172,
+      "words": [
+        {
+          "w": "So",
+          "start": 13.941,
+          "end": 14.228
+        },
+        {
+          "w": "what",
+          "start": 14.228,
+          "end": 14.378
+        },
+        {
+          "w": "do",
+          "start": 14.378,
+          "end": 14.478
+        },
+        {
+          "w": "we",
+          "start": 14.478,
+          "end": 14.616
+        },
+        {
+          "w": "do",
+          "start": 14.616,
+          "end": 14.791
+        },
+        {
+          "w": "now?",
+          "start": 14.791,
+          "end": 15.172
+        }
+      ]
+    },
+    {
+      "id": "l08_quill",
+      "text": "We wait for the video to end.",
+      "start": 15.772,
+      "end": 17.545,
+      "words": [
+        {
+          "w": "We",
+          "start": 15.772,
+          "end": 15.858
+        },
+        {
+          "w": "wait",
+          "start": 15.858,
+          "end": 16.183
+        },
+        {
+          "w": "for",
+          "start": 16.183,
+          "end": 16.296
+        },
+        {
+          "w": "the",
+          "start": 16.296,
+          "end": 16.421
+        },
+        {
+          "w": "video",
+          "start": 16.421,
+          "end": 16.896
+        },
+        {
+          "w": "to",
+          "start": 16.896,
+          "end": 17.071
+        },
+        {
+          "w": "end.",
+          "start": 17.071,
+          "end": 17.545
+        }
+      ]
+    },
+    {
+      "id": "l09_unit",
+      "text": "It has not ended.",
+      "start": 21.545,
+      "end": 22.946,
+      "words": [
+        {
+          "w": "It",
+          "start": 21.545,
+          "end": 21.683
+        },
+        {
+          "w": "has",
+          "start": 21.683,
+          "end": 21.908
+        },
+        {
+          "w": "not",
+          "start": 21.908,
+          "end": 22.395
+        },
+        {
+          "w": "ended.",
+          "start": 22.395,
+          "end": 22.946
+        }
+      ]
+    },
+    {
+      "id": "l10_quill",
+      "text": "No.",
+      "start": 23.746,
+      "end": 24.355,
+      "words": [
+        {
+          "w": "No.",
+          "start": 23.754,
+          "end": 24.355
+        }
+      ]
+    },
+    {
+      "id": "l11_quill",
+      "text": "Footsteps.",
+      "start": 26.355,
+      "end": 27.191,
+      "words": [
+        {
+          "w": "Footsteps.",
+          "start": 26.355,
+          "end": 27.191
+        }
+      ]
+    }
+  ]
+}

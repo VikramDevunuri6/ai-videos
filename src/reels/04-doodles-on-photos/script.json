@@ -1,0 +1,12 @@
+[
+  { "id": "hook", "text": "Meet Doug. Doug has a plan.", "pauseAfter": 0.45 },
+  { "id": "work", "text": "Step one: leave work.", "pauseAfter": 0.4 },
+  { "id": "dream", "text": "Step two: chase the dream.", "pauseAfter": 0.4 },
+  { "id": "look", "text": "Step three: look back down every four seconds.", "pauseAfter": 0.4 },
+  { "id": "business", "text": "Step four: start a business.", "pauseAfter": 0.35 },
+  { "id": "slip", "text": "Step four point five: slip.", "pauseAfter": 0.6 },
+  { "id": "empire", "text": "Step five: build an empire anyway.", "pauseAfter": 0.45 },
+  { "id": "success", "text": "And finally. Success.", "pauseAfter": 0.6 },
+  { "id": "look2", "text": "One last look back down.", "pauseAfter": 0.7 },
+  { "id": "punch", "text": "He left his charger at work.", "pauseAfter": 0.4 }
+]

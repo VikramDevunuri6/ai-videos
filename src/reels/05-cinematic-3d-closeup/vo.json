@@ -1,0 +1,609 @@
+{
+  "voice": "kokoro:bm_fable",
+  "speed": 1.0,
+  "duration": 41.697,
+  "lines": [
+    {
+      "id": "hook",
+      "text": "How does a touchscreen know where your finger is?",
+      "start": 0.25,
+      "end": 3.107,
+      "words": [
+        {
+          "w": "How",
+          "start": 0.269,
+          "end": 0.382
+        },
+        {
+          "w": "does",
+          "start": 0.382,
+          "end": 0.506
+        },
+        {
+          "w": "a",
+          "start": 0.506,
+          "end": 0.569
+        },
+        {
+          "w": "touchscreen",
+          "start": 0.569,
+          "end": 1.169
+        },
+        {
+          "w": "know",
+          "start": 1.169,
+          "end": 1.469
+        },
+        {
+          "w": "where",
+          "start": 1.469,
+          "end": 1.619
+        },
+        {
+          "w": "your",
+          "start": 1.619,
+          "end": 1.806
+        },
+        {
+          "w": "finger",
+          "start": 1.806,
+          "end": 2.181
+        },
+        {
+          "w": "is?",
+          "start": 2.181,
+          "end": 3.107
+        }
+      ]
+    },
+    {
+      "id": "glass",
+      "text": "Under the glass sits a grid of invisible electrodes.",
+      "start": 3.707,
+      "end": 7.271,
+      "words": [
+        {
+          "w": "Under",
+          "start": 3.73,
+          "end": 3.942
+        },
+        {
+          "w": "the",
+          "start": 3.942,
+          "end": 4.029
+        },
+        {
+          "w": "glass",
+          "start": 4.029,
+          "end": 4.58
+        },
+        {
+          "w": "sits",
+          "start": 4.58,
+          "end": 4.905
+        },
+        {
+          "w": "a",
+          "start": 4.905,
+          "end": 5.017
+        },
+        {
+          "w": "grid",
+          "start": 5.017,
+          "end": 5.304
+        },
+        {
+          "w": "of",
+          "start": 5.304,
+          "end": 5.405
+        },
+        {
+          "w": "invisible",
+          "start": 5.405,
+          "end": 5.954
+        },
+        {
+          "w": "electrodes.",
+          "start": 5.954,
+          "end": 7.271
+        }
+      ]
+    },
+    {
+      "id": "field",
+      "text": "Each one holds a tiny electric field, humming away.",
+      "start": 7.771,
+      "end": 11.423,
+      "words": [
+        {
+          "w": "Each",
+          "start": 7.79,
+          "end": 8.04
+        },
+        {
+          "w": "one",
+          "start": 8.04,
+          "end": 8.29
+        },
+        {
+          "w": "holds",
+          "start": 8.29,
+          "end": 8.577
+        },
+        {
+          "w": "a",
+          "start": 8.577,
+          "end": 8.677
+        },
+        {
+          "w": "tiny",
+          "start": 8.677,
+          "end": 9.04
+        },
+        {
+          "w": "electric",
+          "start": 9.04,
+          "end": 9.527
+        },
+        {
+          "w": "field,",
+          "start": 9.527,
+          "end": 10.14
+        },
+        {
+          "w": "humming",
+          "start": 10.14,
+          "end": 10.44
+        },
+        {
+          "w": "away.",
+          "start": 10.44,
+          "end": 11.423
+        }
+      ]
+    },
+    {
+      "id": "finger",
+      "text": "Your finger is mostly water, so it steals a little of that charge.",
+      "start": 11.923,
+      "end": 15.845,
+      "words": [
+        {
+          "w": "Your",
+          "start": 11.942,
+          "end": 12.079
+        },
+        {
+          "w": "finger",
+          "start": 12.079,
+          "end": 12.417
+        },
+        {
+          "w": "is",
+          "start": 12.417,
+          "end": 12.567
+        },
+        {
+          "w": "mostly",
+          "start": 12.567,
+          "end": 12.942
+        },
+        {
+          "w": "water,",
+          "start": 12.942,
+          "end": 13.542
+        },
+        {
+          "w": "so",
+          "start": 13.542,
+          "end": 13.679
+        },
+        {
+          "w": "it",
+          "start": 13.679,
+          "end": 13.767
+        },
+        {
+          "w": "steals",
+          "start": 13.767,
+          "end": 14.104
+        },
+        {
+          "w": "a",
+          "start": 14.104,
+          "end": 14.167
+        },
+        {
+          "w": "little",
+          "start": 14.167,
+          "end": 14.429
+        },
+        {
+          "w": "of",
+          "start": 14.429,
+          "end": 14.517
+        },
+        {
+          "w": "that",
+          "start": 14.517,
+          "end": 14.754
+        },
+        {
+          "w": "charge.",
+          "start": 14.754,
+          "end": 15.845
+        }
+      ]
+    },
+    {
+      "id": "lock",
+      "text": "The rows and columns that lose the most point straight at you. Locked.",
+      "start": 16.345,
+      "end": 20.514,
+      "words": [
+        {
+          "w": "The",
+          "start": 16.345,
+          "end": 16.44
+        },
+        {
+          "w": "rows",
+          "start": 16.44,
+          "end": 16.802
+        },
+        {
+          "w": "and",
+          "start": 16.802,
+          "end": 16.915
+        },
+        {
+          "w": "columns",
+          "start": 16.915,
+          "end": 17.39
+        },
+        {
+          "w": "that",
+          "start": 17.39,
+          "end": 17.515
+        },
+        {
+          "w": "lose",
+          "start": 17.515,
+          "end": 17.777
+        },
+        {
+          "w": "the",
+          "start": 17.777,
+          "end": 17.865
+        },
+        {
+          "w": "most",
+          "start": 17.865,
+          "end": 18.115
+        },
+        {
+          "w": "point",
+          "start": 18.115,
+          "end": 18.39
+        },
+        {
+          "w": "straight",
+          "start": 18.39,
+          "end": 18.69
+        },
+        {
+          "w": "at",
+          "start": 18.69,
+          "end": 18.815
+        },
+        {
+          "w": "you.",
+          "start": 18.815,
+          "end": 19.54
+        },
+        {
+          "w": "Locked.",
+          "start": 19.54,
+          "end": 20.514
+        }
+      ]
+    },
+    {
+      "id": "glove",
+      "text": "Which is why a glove gets ignored. No water, no charge, no touch.",
+      "start": 21.214,
+      "end": 25.431,
+      "words": [
+        {
+          "w": "Which",
+          "start": 21.214,
+          "end": 21.407
+        },
+        {
+          "w": "is",
+          "start": 21.407,
+          "end": 21.557
+        },
+        {
+          "w": "why",
+          "start": 21.557,
+          "end": 21.745
+        },
+        {
+          "w": "a",
+          "start": 21.745,
+          "end": 21.832
+        },
+        {
+          "w": "glove",
+          "start": 21.832,
+          "end": 22.132
+        },
+        {
+          "w": "gets",
+          "start": 22.132,
+          "end": 22.382
+        },
+        {
+          "w": "ignored.",
+          "start": 22.382,
+          "end": 23.169
+        },
+        {
+          "w": "No",
+          "start": 23.169,
+          "end": 23.357
+        },
+        {
+          "w": "water,",
+          "start": 23.357,
+          "end": 23.707
+        },
+        {
+          "w": "no",
+          "start": 23.707,
+          "end": 23.895
+        },
+        {
+          "w": "charge,",
+          "start": 23.895,
+          "end": 24.282
+        },
+        {
+          "w": "no",
+          "start": 24.282,
+          "end": 24.457
+        },
+        {
+          "w": "touch.",
+          "start": 24.457,
+          "end": 25.431
+        }
+      ]
+    },
+    {
+      "id": "wet",
+      "text": "A wet finger does the opposite. Suddenly you have a dozen fingertips.",
+      "start": 26.031,
+      "end": 30.317,
+      "words": [
+        {
+          "w": "A",
+          "start": 26.051,
+          "end": 26.126
+        },
+        {
+          "w": "wet",
+          "start": 26.126,
+          "end": 26.363
+        },
+        {
+          "w": "finger",
+          "start": 26.363,
+          "end": 26.701
+        },
+        {
+          "w": "does",
+          "start": 26.701,
+          "end": 26.863
+        },
+        {
+          "w": "the",
+          "start": 26.863,
+          "end": 26.976
+        },
+        {
+          "w": "opposite.",
+          "start": 26.976,
+          "end": 27.776
+        },
+        {
+          "w": "Suddenly",
+          "start": 27.776,
+          "end": 28.276
+        },
+        {
+          "w": "you",
+          "start": 28.276,
+          "end": 28.401
+        },
+        {
+          "w": "have",
+          "start": 28.401,
+          "end": 28.563
+        },
+        {
+          "w": "a",
+          "start": 28.563,
+          "end": 28.663
+        },
+        {
+          "w": "dozen",
+          "start": 28.663,
+          "end": 29.038
+        },
+        {
+          "w": "fingertips.",
+          "start": 29.038,
+          "end": 30.317
+        }
+      ]
+    },
+    {
+      "id": "cat",
+      "text": "And a cat's paw? Five fingers. Instantly. No training required.",
+      "start": 30.917,
+      "end": 35.257,
+      "words": [
+        {
+          "w": "And",
+          "start": 30.917,
+          "end": 31.025
+        },
+        {
+          "w": "a",
+          "start": 31.025,
+          "end": 31.087
+        },
+        {
+          "w": "cat's",
+          "start": 31.087,
+          "end": 31.412
+        },
+        {
+          "w": "paw?",
+          "start": 31.412,
+          "end": 31.787
+        },
+        {
+          "w": "Five",
+          "start": 31.787,
+          "end": 32.112
+        },
+        {
+          "w": "fingers.",
+          "start": 32.112,
+          "end": 32.712
+        },
+        {
+          "w": "Instantly.",
+          "start": 32.712,
+          "end": 33.575
+        },
+        {
+          "w": "No",
+          "start": 33.575,
+          "end": 33.762
+        },
+        {
+          "w": "training",
+          "start": 33.762,
+          "end": 34.112
+        },
+        {
+          "w": "required.",
+          "start": 34.112,
+          "end": 35.257
+        }
+      ]
+    },
+    {
+      "id": "punch",
+      "text": "So your phone has never felt your touch. It just knows you're a walking bag of salt water.",
+      "start": 35.957,
+      "end": 41.097,
+      "words": [
+        {
+          "w": "So",
+          "start": 35.958,
+          "end": 36.058
+        },
+        {
+          "w": "your",
+          "start": 36.058,
+          "end": 36.27
+        },
+        {
+          "w": "phone",
+          "start": 36.27,
+          "end": 36.608
+        },
+        {
+          "w": "has",
+          "start": 36.608,
+          "end": 36.783
+        },
+        {
+          "w": "never",
+          "start": 36.783,
+          "end": 37.07
+        },
+        {
+          "w": "felt",
+          "start": 37.07,
+          "end": 37.32
+        },
+        {
+          "w": "your",
+          "start": 37.32,
+          "end": 37.495
+        },
+        {
+          "w": "touch.",
+          "start": 37.495,
+          "end": 38.183
+        },
+        {
+          "w": "It",
+          "start": 38.183,
+          "end": 38.308
+        },
+        {
+          "w": "just",
+          "start": 38.308,
+          "end": 38.508
+        },
+        {
+          "w": "knows",
+          "start": 38.508,
+          "end": 38.808
+        },
+        {
+          "w": "you're",
+          "start": 38.808,
+          "end": 38.933
+        },
+        {
+          "w": "a",
+          "start": 38.933,
+          "end": 39.033
+        },
+        {
+          "w": "walking",
+          "start": 39.033,
+          "end": 39.408
+        },
+        {
+          "w": "bag",
+          "start": 39.408,
+          "end": 39.695
+        },
+        {
+          "w": "of",
+          "start": 39.695,
+          "end": 39.808
+        },
+        {
+          "w": "salt",
+          "start": 39.808,
+          "end": 40.108
+        },
+        {
+          "w": "water.",
+          "start": 40.108,
+          "end": 41.097
+        }
+      ]
+    }
+  ]
+}

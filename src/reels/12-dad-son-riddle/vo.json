@@ -1,0 +1,348 @@
+{
+  "voice": "kokoro:am_michael",
+  "speed": 1.0,
+  "duration": 21.761,
+  "lines": [
+    {
+      "id": "riddle",
+      "text": "Riddle. What has four legs in the morning,",
+      "start": 0.25,
+      "end": 2.235,
+      "words": [
+        {
+          "w": "Riddle.",
+          "start": 0.264,
+          "end": 0.714
+        },
+        {
+          "w": "What",
+          "start": 0.714,
+          "end": 0.851
+        },
+        {
+          "w": "has",
+          "start": 0.851,
+          "end": 1.051
+        },
+        {
+          "w": "four",
+          "start": 1.051,
+          "end": 1.339
+        },
+        {
+          "w": "legs",
+          "start": 1.339,
+          "end": 1.626
+        },
+        {
+          "w": "in",
+          "start": 1.626,
+          "end": 1.701
+        },
+        {
+          "w": "the",
+          "start": 1.701,
+          "end": 1.789
+        },
+        {
+          "w": "morning,",
+          "start": 1.789,
+          "end": 2.235
+        }
+      ]
+    },
+    {
+      "id": "table",
+      "text": "A table.",
+      "start": 2.535,
+      "end": 3.145,
+      "words": [
+        {
+          "w": "A",
+          "start": 2.535,
+          "end": 2.562
+        },
+        {
+          "w": "table.",
+          "start": 2.562,
+          "end": 3.145
+        }
+      ]
+    },
+    {
+      "id": "finish",
+      "text": "Let me finish.",
+      "start": 3.745,
+      "end": 4.639,
+      "words": [
+        {
+          "w": "Let",
+          "start": 3.753,
+          "end": 3.915
+        },
+        {
+          "w": "me",
+          "start": 3.915,
+          "end": 4.078
+        },
+        {
+          "w": "finish.",
+          "start": 4.078,
+          "end": 4.639
+        }
+      ]
+    },
+    {
+      "id": "table2",
+      "text": "It's a table.",
+      "start": 5.139,
+      "end": 5.897,
+      "words": [
+        {
+          "w": "It's",
+          "start": 5.139,
+          "end": 5.241
+        },
+        {
+          "w": "a",
+          "start": 5.241,
+          "end": 5.328
+        },
+        {
+          "w": "table.",
+          "start": 5.328,
+          "end": 5.897
+        }
+      ]
+    },
+    {
+      "id": "noon",
+      "text": "Two legs at noon,",
+      "start": 6.697,
+      "end": 7.785,
+      "words": [
+        {
+          "w": "Two",
+          "start": 6.697,
+          "end": 6.878
+        },
+        {
+          "w": "legs",
+          "start": 6.878,
+          "end": 7.178
+        },
+        {
+          "w": "at",
+          "start": 7.178,
+          "end": 7.34
+        },
+        {
+          "w": "noon,",
+          "start": 7.34,
+          "end": 7.785
+        }
+      ]
+    },
+    {
+      "id": "half",
+      "text": "Half a table.",
+      "start": 8.085,
+      "end": 8.85,
+      "words": [
+        {
+          "w": "Half",
+          "start": 8.085,
+          "end": 8.212
+        },
+        {
+          "w": "a",
+          "start": 8.212,
+          "end": 8.275
+        },
+        {
+          "w": "table.",
+          "start": 8.275,
+          "end": 8.85
+        }
+      ]
+    },
+    {
+      "id": "evening",
+      "text": "And three legs in the evening?",
+      "start": 9.65,
+      "end": 11.091,
+      "words": [
+        {
+          "w": "And",
+          "start": 9.65,
+          "end": 9.77
+        },
+        {
+          "w": "three",
+          "start": 9.77,
+          "end": 10.095
+        },
+        {
+          "w": "legs",
+          "start": 10.095,
+          "end": 10.433
+        },
+        {
+          "w": "in",
+          "start": 10.433,
+          "end": 10.508
+        },
+        {
+          "w": "the",
+          "start": 10.508,
+          "end": 10.633
+        },
+        {
+          "w": "evening?",
+          "start": 10.633,
+          "end": 11.091
+        }
+      ]
+    },
+    {
+      "id": "broken",
+      "text": "A broken table.",
+      "start": 11.591,
+      "end": 12.512,
+      "words": [
+        {
+          "w": "A",
+          "start": 11.591,
+          "end": 11.592
+        },
+        {
+          "w": "broken",
+          "start": 11.592,
+          "end": 11.992
+        },
+        {
+          "w": "table.",
+          "start": 11.992,
+          "end": 12.512
+        }
+      ]
+    },
+    {
+      "id": "man",
+      "text": "It's a man.",
+      "start": 13.512,
+      "end": 14.262,
+      "words": [
+        {
+          "w": "It's",
+          "start": 13.512,
+          "end": 13.671
+        },
+        {
+          "w": "a",
+          "start": 13.671,
+          "end": 13.759
+        },
+        {
+          "w": "man.",
+          "start": 13.759,
+          "end": 14.262
+        }
+      ]
+    },
+    {
+      "id": "why",
+      "text": "Why does the man have four legs?",
+      "start": 15.462,
+      "end": 16.84,
+      "words": [
+        {
+          "w": "Why",
+          "start": 15.462,
+          "end": 15.523
+        },
+        {
+          "w": "does",
+          "start": 15.523,
+          "end": 15.648
+        },
+        {
+          "w": "the",
+          "start": 15.648,
+          "end": 15.723
+        },
+        {
+          "w": "man",
+          "start": 15.723,
+          "end": 15.935
+        },
+        {
+          "w": "have",
+          "start": 15.935,
+          "end": 16.135
+        },
+        {
+          "w": "four",
+          "start": 16.135,
+          "end": 16.385
+        },
+        {
+          "w": "legs?",
+          "start": 16.385,
+          "end": 16.84
+        }
+      ]
+    },
+    {
+      "id": "ask",
+      "text": "Go ask your mother.",
+      "start": 18.24,
+      "end": 19.313,
+      "words": [
+        {
+          "w": "Go",
+          "start": 18.245,
+          "end": 18.495
+        },
+        {
+          "w": "ask",
+          "start": 18.495,
+          "end": 18.795
+        },
+        {
+          "w": "your",
+          "start": 18.795,
+          "end": 18.92
+        },
+        {
+          "w": "mother.",
+          "start": 18.92,
+          "end": 19.313
+        }
+      ]
+    },
+    {
+      "id": "mom",
+      "text": "It's a table.",
+      "start": 20.113,
+      "end": 20.961,
+      "words": [
+        {
+          "w": "It's",
+          "start": 20.113,
+          "end": 20.281
+        },
+        {
+          "w": "a",
+          "start": 20.281,
+          "end": 20.381
+        },
+        {
+          "w": "table.",
+          "start": 20.381,
+          "end": 20.961
+        }
+      ]
+    }
+  ]
+}

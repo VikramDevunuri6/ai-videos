@@ -1,0 +1,106 @@
+[
+  {
+    "id": "l01_rose",
+    "who": "ROSE",
+    "voice": "bf_alice",
+    "speed": 0.95,
+    "text": "What has four legs and can't walk?",
+    "pauseAfter": 0.6
+  },
+  {
+    "id": "l02_unit",
+    "who": "UNIT",
+    "voice": "bm_lewis",
+    "speed": 0.88,
+    "text": "Computing.",
+    "pauseAfter": 1.2
+  },
+  {
+    "id": "l03_unit",
+    "who": "UNIT",
+    "voice": "bm_lewis",
+    "speed": 0.88,
+    "text": "Four legs. Zero walking. Result: a table.",
+    "pauseAfter": 0.6
+  },
+  {
+    "id": "l04_rose",
+    "who": "ROSE",
+    "voice": "bf_alice",
+    "speed": 0.95,
+    "text": "A chair, dear.",
+    "pauseAfter": 0.6
+  },
+  {
+    "id": "l05_unit",
+    "who": "UNIT",
+    "voice": "bm_lewis",
+    "speed": 0.88,
+    "text": "A chair has four legs.",
+    "pauseAfter": 0.4
+  },
+  {
+    "id": "l06_rose",
+    "who": "ROSE",
+    "voice": "bf_alice",
+    "speed": 0.95,
+    "text": "Yes.",
+    "pauseAfter": 0.5
+  },
+  {
+    "id": "l07_unit",
+    "who": "UNIT",
+    "voice": "bm_lewis",
+    "speed": 0.88,
+    "text": "A table has four legs.",
+    "pauseAfter": 0.4
+  },
+  {
+    "id": "l08_rose",
+    "who": "ROSE",
+    "voice": "bf_alice",
+    "speed": 0.95,
+    "text": "Yes.",
+    "pauseAfter": 0.5
+  },
+  {
+    "id": "l09_unit",
+    "who": "UNIT",
+    "voice": "bm_lewis",
+    "speed": 0.88,
+    "text": "Then both are correct.",
+    "pauseAfter": 0.6
+  },
+  {
+    "id": "l10_rose",
+    "who": "ROSE",
+    "voice": "bf_alice",
+    "speed": 0.95,
+    "text": "Only the chair.",
+    "pauseAfter": 0.6
+  },
+  {
+    "id": "l11_unit",
+    "who": "UNIT",
+    "voice": "bm_lewis",
+    "speed": 0.88,
+    "text": "Why.",
+    "pauseAfter": 0.8
+  },
+  {
+    "id": "l12_rose",
+    "who": "ROSE",
+    "voice": "bf_alice",
+    "speed": 0.95,
+    "text": "Because I said chair.",
+    "pauseAfter": 0.9
+  },
+  {
+    "id": "l13_unit",
+    "who": "UNIT",
+    "voice": "bm_lewis",
+    "speed": 0.88,
+    "text": "Updating my entire understanding.",
+    "pauseAfter": 0.5
+  }
+]

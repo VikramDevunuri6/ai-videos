@@ -1,0 +1,260 @@
+{
+  "voice": "kokoro:af_heart",
+  "speed": 1.0,
+  "duration": 19.386,
+  "lines": [
+    {
+      "id": "hook",
+      "text": "Same person. Seventeen hours apart.",
+      "start": 0.25,
+      "end": 2.544,
+      "words": [
+        {
+          "w": "Same",
+          "start": 0.26,
+          "end": 0.51
+        },
+        {
+          "w": "person.",
+          "start": 0.51,
+          "end": 1.273
+        },
+        {
+          "w": "Seventeen",
+          "start": 1.273,
+          "end": 1.823
+        },
+        {
+          "w": "hours",
+          "start": 1.823,
+          "end": 2.148
+        },
+        {
+          "w": "apart.",
+          "start": 2.148,
+          "end": 2.544
+        }
+      ]
+    },
+    {
+      "id": "nine",
+      "text": "Nine A.M. me: let's be productive.",
+      "start": 3.144,
+      "end": 5.333,
+      "words": [
+        {
+          "w": "Nine",
+          "start": 3.159,
+          "end": 3.434
+        },
+        {
+          "w": "A.M.",
+          "start": 3.434,
+          "end": 3.809
+        },
+        {
+          "w": "me:",
+          "start": 3.809,
+          "end": 4.234
+        },
+        {
+          "w": "let's",
+          "start": 4.234,
+          "end": 4.509
+        },
+        {
+          "w": "be",
+          "start": 4.509,
+          "end": 4.659
+        },
+        {
+          "w": "productive.",
+          "start": 4.659,
+          "end": 5.333
+        }
+      ]
+    },
+    {
+      "id": "two",
+      "text": "Two A.M. brain: anyway, here's everything.",
+      "start": 6.533,
+      "end": 9.165,
+      "words": [
+        {
+          "w": "Two",
+          "start": 6.533,
+          "end": 6.749
+        },
+        {
+          "w": "A.M.",
+          "start": 6.749,
+          "end": 7.162
+        },
+        {
+          "w": "brain:",
+          "start": 7.162,
+          "end": 7.862
+        },
+        {
+          "w": "anyway,",
+          "start": 7.862,
+          "end": 8.337
+        },
+        {
+          "w": "here's",
+          "start": 8.337,
+          "end": 8.587
+        },
+        {
+          "w": "everything.",
+          "start": 8.587,
+          "end": 9.165
+        }
+      ]
+    },
+    {
+      "id": "ideas",
+      "text": "Forty-seven ideas. Zero of them useful.",
+      "start": 9.965,
+      "end": 12.607,
+      "words": [
+        {
+          "w": "Forty-seven",
+          "start": 9.965,
+          "end": 10.603
+        },
+        {
+          "w": "ideas.",
+          "start": 10.603,
+          "end": 11.44
+        },
+        {
+          "w": "Zero",
+          "start": 11.44,
+          "end": 11.778
+        },
+        {
+          "w": "of",
+          "start": 11.778,
+          "end": 11.853
+        },
+        {
+          "w": "them",
+          "start": 11.853,
+          "end": 12.053
+        },
+        {
+          "w": "useful.",
+          "start": 12.053,
+          "end": 12.607
+        }
+      ]
+    },
+    {
+      "id": "again",
+      "text": "And then it's nine A.M. again.",
+      "start": 13.407,
+      "end": 14.951,
+      "words": [
+        {
+          "w": "And",
+          "start": 13.407,
+          "end": 13.457
+        },
+        {
+          "w": "then",
+          "start": 13.457,
+          "end": 13.582
+        },
+        {
+          "w": "it's",
+          "start": 13.582,
+          "end": 13.782
+        },
+        {
+          "w": "nine",
+          "start": 13.782,
+          "end": 14.157
+        },
+        {
+          "w": "A.M.",
+          "start": 14.157,
+          "end": 14.545
+        },
+        {
+          "w": "again.",
+          "start": 14.545,
+          "end": 14.951
+        }
+      ]
+    },
+    {
+      "id": "headline",
+      "text": "Two people share your body. Only one of them has a bedtime.",
+      "start": 15.551,
+      "end": 18.785,
+      "words": [
+        {
+          "w": "Two",
+          "start": 15.551,
+          "end": 15.698
+        },
+        {
+          "w": "people",
+          "start": 15.698,
+          "end": 16.086
+        },
+        {
+          "w": "share",
+          "start": 16.086,
+          "end": 16.311
+        },
+        {
+          "w": "your",
+          "start": 16.311,
+          "end": 16.423
+        },
+        {
+          "w": "body.",
+          "start": 16.423,
+          "end": 17.161
+        },
+        {
+          "w": "Only",
+          "start": 17.161,
+          "end": 17.473
+        },
+        {
+          "w": "one",
+          "start": 17.473,
+          "end": 17.611
+        },
+        {
+          "w": "of",
+          "start": 17.611,
+          "end": 17.686
+        },
+        {
+          "w": "them",
+          "start": 17.686,
+          "end": 17.898
+        },
+        {
+          "w": "has",
+          "start": 17.898,
+          "end": 18.061
+        },
+        {
+          "w": "a",
+          "start": 18.061,
+          "end": 18.123
+        },
+        {
+          "w": "bedtime.",
+          "start": 18.123,
+          "end": 18.785
+        }
+      ]
+    }
+  ]
+}

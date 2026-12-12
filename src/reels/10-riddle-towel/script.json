@@ -1,0 +1,82 @@
+[
+  {
+    "id": "l01_rose",
+    "who": "ROSE",
+    "voice": "bf_alice",
+    "speed": 0.95,
+    "text": "What gets wetter the more it dries?",
+    "pauseAfter": 0.6
+  },
+  {
+    "id": "l02_dev",
+    "who": "DEV",
+    "voice": "am_adam",
+    "speed": 1.0,
+    "text": "Depends on the humidity.",
+    "pauseAfter": 0.6
+  },
+  {
+    "id": "l03_rose",
+    "who": "ROSE",
+    "voice": "bf_alice",
+    "speed": 0.95,
+    "text": "A towel, dear.",
+    "pauseAfter": 0.6
+  },
+  {
+    "id": "l04_dev",
+    "who": "DEV",
+    "voice": "am_adam",
+    "speed": 1.0,
+    "text": "Define dry.",
+    "pauseAfter": 0.7
+  },
+  {
+    "id": "l05_rose",
+    "who": "ROSE",
+    "voice": "bf_alice",
+    "speed": 0.95,
+    "text": "The towel is dry.",
+    "pauseAfter": 0.5
+  },
+  {
+    "id": "l06_dev",
+    "who": "DEV",
+    "voice": "am_adam",
+    "speed": 1.0,
+    "text": "Then it is not getting wetter.",
+    "pauseAfter": 0.6
+  },
+  {
+    "id": "l07_rose",
+    "who": "ROSE",
+    "voice": "bf_alice",
+    "speed": 0.95,
+    "text": "It is, dear.",
+    "pauseAfter": 0.8
+  },
+  {
+    "id": "l08_dev",
+    "who": "DEV",
+    "voice": "am_adam",
+    "speed": 1.0,
+    "text": "I'll need the towel's logs.",
+    "pauseAfter": 1.3
+  },
+  {
+    "id": "l09_rose",
+    "who": "ROSE",
+    "voice": "bf_alice",
+    "speed": 0.95,
+    "text": "It's a towel.",
+    "pauseAfter": 0.8
+  },
+  {
+    "id": "l10_dev",
+    "who": "DEV",
+    "voice": "am_adam",
+    "speed": 1.0,
+    "text": "Noted. Reopening the ticket.",
+    "pauseAfter": 0.5
+  }
+]

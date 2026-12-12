@@ -1,0 +1,98 @@
+[
+  {
+    "id": "l01_mia",
+    "who": "MIA",
+    "voice": "af_sky",
+    "speed": 1.05,
+    "text": "What has hands, but can't clap?",
+    "pauseAfter": 0.6
+  },
+  {
+    "id": "l02_sal",
+    "who": "SAL",
+    "voice": "am_echo",
+    "speed": 1.0,
+    "text": "Me. I'm holding cups.",
+    "pauseAfter": 0.6
+  },
+  {
+    "id": "l03_mia",
+    "who": "MIA",
+    "voice": "af_sky",
+    "speed": 1.05,
+    "text": "A clock.",
+    "pauseAfter": 0.6
+  },
+  {
+    "id": "l04_sal",
+    "who": "SAL",
+    "voice": "am_echo",
+    "speed": 1.0,
+    "text": "The clock has a cup?",
+    "pauseAfter": 0.5
+  },
+  {
+    "id": "l05_mia",
+    "who": "MIA",
+    "voice": "af_sky",
+    "speed": 1.05,
+    "text": "No.",
+    "pauseAfter": 0.6
+  },
+  {
+    "id": "l06_sal",
+    "who": "SAL",
+    "voice": "am_echo",
+    "speed": 1.0,
+    "text": "Then why can't it clap.",
+    "pauseAfter": 0.5
+  },
+  {
+    "id": "l07_mia",
+    "who": "MIA",
+    "voice": "af_sky",
+    "speed": 1.05,
+    "text": "It has hands.",
+    "pauseAfter": 0.5
+  },
+  {
+    "id": "l08_sal",
+    "who": "SAL",
+    "voice": "am_echo",
+    "speed": 1.0,
+    "text": "So do I.",
+    "pauseAfter": 0.5
+  },
+  {
+    "id": "l09_mia",
+    "who": "MIA",
+    "voice": "af_sky",
+    "speed": 1.05,
+    "text": "You have cups.",
+    "pauseAfter": 0.9
+  },
+  {
+    "id": "l10_sal",
+    "who": "SAL",
+    "voice": "am_echo",
+    "speed": 1.0,
+    "text": "Fair.",
+    "pauseAfter": 1.4
+  },
+  {
+    "id": "l11_mia",
+    "who": "MIA",
+    "voice": "af_sky",
+    "speed": 1.05,
+    "text": "The clock still can't.",
+    "pauseAfter": 0.7
+  },
+  {
+    "id": "l12_sal",
+    "who": "SAL",
+    "voice": "am_echo",
+    "speed": 1.0,
+    "text": "Then the clock has a problem.",
+    "pauseAfter": 0.5
+  }
+]

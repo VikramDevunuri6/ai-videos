@@ -1,0 +1,352 @@
+{
+  "voice": "kokoro:af_bella",
+  "speed": 1.0,
+  "duration": 22.447,
+  "lines": [
+    {
+      "id": "hook",
+      "text": "Meet Doug. Doug has a plan.",
+      "start": 0.25,
+      "end": 2.042,
+      "words": [
+        {
+          "w": "Meet",
+          "start": 0.25,
+          "end": 0.454
+        },
+        {
+          "w": "Doug.",
+          "start": 0.454,
+          "end": 1.092
+        },
+        {
+          "w": "Doug",
+          "start": 1.092,
+          "end": 1.342
+        },
+        {
+          "w": "has",
+          "start": 1.342,
+          "end": 1.492
+        },
+        {
+          "w": "a",
+          "start": 1.492,
+          "end": 1.554
+        },
+        {
+          "w": "plan.",
+          "start": 1.554,
+          "end": 2.042
+        }
+      ]
+    },
+    {
+      "id": "work",
+      "text": "Step one: leave work.",
+      "start": 2.492,
+      "end": 3.978,
+      "words": [
+        {
+          "w": "Step",
+          "start": 2.496,
+          "end": 2.771
+        },
+        {
+          "w": "one:",
+          "start": 2.771,
+          "end": 3.308
+        },
+        {
+          "w": "leave",
+          "start": 3.308,
+          "end": 3.621
+        },
+        {
+          "w": "work.",
+          "start": 3.621,
+          "end": 3.978
+        }
+      ]
+    },
+    {
+      "id": "dream",
+      "text": "Step two: chase the dream.",
+      "start": 4.378,
+      "end": 5.966,
+      "words": [
+        {
+          "w": "Step",
+          "start": 4.378,
+          "end": 4.624
+        },
+        {
+          "w": "two:",
+          "start": 4.624,
+          "end": 5.111
+        },
+        {
+          "w": "chase",
+          "start": 5.111,
+          "end": 5.424
+        },
+        {
+          "w": "the",
+          "start": 5.424,
+          "end": 5.524
+        },
+        {
+          "w": "dream.",
+          "start": 5.524,
+          "end": 5.966
+        }
+      ]
+    },
+    {
+      "id": "look",
+      "text": "Step three: look back down every four seconds.",
+      "start": 6.366,
+      "end": 9.027,
+      "words": [
+        {
+          "w": "Step",
+          "start": 6.366,
+          "end": 6.601
+        },
+        {
+          "w": "three:",
+          "start": 6.601,
+          "end": 7.239
+        },
+        {
+          "w": "look",
+          "start": 7.239,
+          "end": 7.451
+        },
+        {
+          "w": "back",
+          "start": 7.451,
+          "end": 7.726
+        },
+        {
+          "w": "down",
+          "start": 7.726,
+          "end": 7.976
+        },
+        {
+          "w": "every",
+          "start": 7.976,
+          "end": 8.239
+        },
+        {
+          "w": "four",
+          "start": 8.239,
+          "end": 8.489
+        },
+        {
+          "w": "seconds.",
+          "start": 8.489,
+          "end": 9.027
+        }
+      ]
+    },
+    {
+      "id": "business",
+      "text": "Step four: start a business.",
+      "start": 9.427,
+      "end": 11.022,
+      "words": [
+        {
+          "w": "Step",
+          "start": 9.427,
+          "end": 9.683
+        },
+        {
+          "w": "four:",
+          "start": 9.683,
+          "end": 10.208
+        },
+        {
+          "w": "start",
+          "start": 10.208,
+          "end": 10.42
+        },
+        {
+          "w": "a",
+          "start": 10.42,
+          "end": 10.483
+        },
+        {
+          "w": "business.",
+          "start": 10.483,
+          "end": 11.022
+        }
+      ]
+    },
+    {
+      "id": "slip",
+      "text": "Step four point five: slip.",
+      "start": 11.372,
+      "end": 13.115,
+      "words": [
+        {
+          "w": "Step",
+          "start": 11.372,
+          "end": 11.632
+        },
+        {
+          "w": "four",
+          "start": 11.632,
+          "end": 11.819
+        },
+        {
+          "w": "point",
+          "start": 11.819,
+          "end": 12.032
+        },
+        {
+          "w": "five:",
+          "start": 12.032,
+          "end": 12.707
+        },
+        {
+          "w": "slip.",
+          "start": 12.707,
+          "end": 13.115
+        }
+      ]
+    },
+    {
+      "id": "empire",
+      "text": "Step five: build an empire anyway.",
+      "start": 13.715,
+      "end": 15.894,
+      "words": [
+        {
+          "w": "Step",
+          "start": 13.715,
+          "end": 13.954
+        },
+        {
+          "w": "five:",
+          "start": 13.954,
+          "end": 14.604
+        },
+        {
+          "w": "build",
+          "start": 14.604,
+          "end": 14.842
+        },
+        {
+          "w": "an",
+          "start": 14.842,
+          "end": 14.929
+        },
+        {
+          "w": "empire",
+          "start": 14.929,
+          "end": 15.404
+        },
+        {
+          "w": "anyway.",
+          "start": 15.404,
+          "end": 15.894
+        }
+      ]
+    },
+    {
+      "id": "success",
+      "text": "And finally. Success.",
+      "start": 16.344,
+      "end": 17.797,
+      "words": [
+        {
+          "w": "And",
+          "start": 16.344,
+          "end": 16.437
+        },
+        {
+          "w": "finally.",
+          "start": 16.437,
+          "end": 17.162
+        },
+        {
+          "w": "Success.",
+          "start": 17.162,
+          "end": 17.797
+        }
+      ]
+    },
+    {
+      "id": "look2",
+      "text": "One last look back down.",
+      "start": 18.397,
+      "end": 19.762,
+      "words": [
+        {
+          "w": "One",
+          "start": 18.397,
+          "end": 18.597
+        },
+        {
+          "w": "last",
+          "start": 18.597,
+          "end": 18.91
+        },
+        {
+          "w": "look",
+          "start": 18.91,
+          "end": 19.097
+        },
+        {
+          "w": "back",
+          "start": 19.097,
+          "end": 19.372
+        },
+        {
+          "w": "down.",
+          "start": 19.372,
+          "end": 19.762
+        }
+      ]
+    },
+    {
+      "id": "punch",
+      "text": "He left his charger at work.",
+      "start": 20.462,
+      "end": 21.747,
+      "words": [
+        {
+          "w": "He",
+          "start": 20.462,
+          "end": 20.518
+        },
+        {
+          "w": "left",
+          "start": 20.518,
+          "end": 20.78
+        },
+        {
+          "w": "his",
+          "start": 20.78,
+          "end": 20.943
+        },
+        {
+          "w": "charger",
+          "start": 20.943,
+          "end": 21.305
+        },
+        {
+          "w": "at",
+          "start": 21.305,
+          "end": 21.393
+        },
+        {
+          "w": "work.",
+          "start": 21.393,
+          "end": 21.747
+        }
+      ]
+    }
+  ]
+}

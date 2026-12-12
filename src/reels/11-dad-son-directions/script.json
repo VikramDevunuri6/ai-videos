@@ -1,0 +1,14 @@
+[
+  { "id": "how",    "voice": "am_puck", "text": "Dad, how do I get to the station?", "pauseAfter": 0.6 },
+  { "id": "tree",   "voice": "am_michael", "text": "You know the big tree?", "pauseAfter": 0.6 },
+  { "id": "yes",    "voice": "am_puck", "text": "Yes.", "pauseAfter": 0.7 },
+  { "id": "dont",   "voice": "am_michael", "text": "Don't go that way.", "pauseAfter": 1.0 },
+  { "id": "which",  "voice": "am_puck", "text": "Okay. Which way then?", "pauseAfter": 0.6 },
+  { "id": "other",  "voice": "am_michael", "text": "The other way.", "pauseAfter": 0.9 },
+  { "id": "three",  "voice": "am_puck", "text": "There are three other ways.", "pauseAfter": 0.6 },
+  { "id": "pick",   "voice": "am_michael", "text": "Pick the one without the tree.", "pauseAfter": 0.8 },
+  { "id": "none",   "voice": "am_puck", "text": "None of them have the tree.", "pauseAfter": 0.8 },
+  { "id": "there",  "voice": "am_michael", "text": "Then you're already there.", "pauseAfter": 1.2 },
+  { "id": "kitchen","voice": "am_puck", "text": "I'm in the kitchen.", "pauseAfter": 0.9 },
+  { "id": "great",  "voice": "am_michael", "text": "Great station.", "pauseAfter": 0.5 }
+]

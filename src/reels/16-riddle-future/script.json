@@ -1,0 +1,82 @@
+[
+  {
+    "id": "l01_nora",
+    "who": "NORA",
+    "voice": "af_bella",
+    "speed": 1.0,
+    "text": "What is always in front of you, but can't be seen?",
+    "pauseAfter": 0.6
+  },
+  {
+    "id": "l02_dev",
+    "who": "DEV",
+    "voice": "am_adam",
+    "speed": 1.0,
+    "text": "A bug.",
+    "pauseAfter": 0.6
+  },
+  {
+    "id": "l03_nora",
+    "who": "NORA",
+    "voice": "af_bella",
+    "speed": 1.0,
+    "text": "The future.",
+    "pauseAfter": 0.6
+  },
+  {
+    "id": "l04_dev",
+    "who": "DEV",
+    "voice": "am_adam",
+    "speed": 1.0,
+    "text": "The future is a bug.",
+    "pauseAfter": 0.6
+  },
+  {
+    "id": "l05_nora",
+    "who": "NORA",
+    "voice": "af_bella",
+    "speed": 1.0,
+    "text": "You can't see it.",
+    "pauseAfter": 0.5
+  },
+  {
+    "id": "l06_dev",
+    "who": "DEV",
+    "voice": "am_adam",
+    "speed": 1.0,
+    "text": "I can't see most bugs.",
+    "pauseAfter": 0.7
+  },
+  {
+    "id": "l07_nora",
+    "who": "NORA",
+    "voice": "af_bella",
+    "speed": 1.0,
+    "text": "That's not the point.",
+    "pauseAfter": 0.5
+  },
+  {
+    "id": "l08_dev",
+    "who": "DEV",
+    "voice": "am_adam",
+    "speed": 1.0,
+    "text": "What's the point?",
+    "pauseAfter": 1.8
+  },
+  {
+    "id": "l09_nora",
+    "who": "NORA",
+    "voice": "af_bella",
+    "speed": 1.0,
+    "text": "I'll be in orbit.",
+    "pauseAfter": 0.7
+  },
+  {
+    "id": "l10_dev",
+    "who": "DEV",
+    "voice": "am_adam",
+    "speed": 1.0,
+    "text": "Can't see that either.",
+    "pauseAfter": 0.5
+  }
+]

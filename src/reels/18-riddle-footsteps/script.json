@@ -1,0 +1,90 @@
+[
+  {
+    "id": "l01_quill",
+    "who": "QUILL",
+    "voice": "bm_george",
+    "speed": 1.0,
+    "text": "The more you take, the more you leave behind. What am I?",
+    "pauseAfter": 0.4
+  },
+  {
+    "id": "l02_unit",
+    "who": "UNIT",
+    "voice": "bm_lewis",
+    "speed": 0.88,
+    "text": "Footsteps.",
+    "pauseAfter": 0.2
+  },
+  {
+    "id": "l03_mia",
+    "who": "MIA",
+    "voice": "af_sky",
+    "speed": 1.05,
+    "text": "Footsteps.",
+    "pauseAfter": 0.5
+  },
+  {
+    "id": "l04_quill",
+    "who": "QUILL",
+    "voice": "bm_george",
+    "speed": 1.0,
+    "text": "Correct. Lecture over.",
+    "pauseAfter": 0.8
+  },
+  {
+    "id": "l05_unit",
+    "who": "UNIT",
+    "voice": "bm_lewis",
+    "speed": 0.88,
+    "text": "That took four seconds.",
+    "pauseAfter": 0.6
+  },
+  {
+    "id": "l06_quill",
+    "who": "QUILL",
+    "voice": "bm_george",
+    "speed": 1.0,
+    "text": "Yes.",
+    "pauseAfter": 0.9
+  },
+  {
+    "id": "l07_mia",
+    "who": "MIA",
+    "voice": "af_sky",
+    "speed": 1.05,
+    "text": "So what do we do now?",
+    "pauseAfter": 0.6
+  },
+  {
+    "id": "l08_quill",
+    "who": "QUILL",
+    "voice": "bm_george",
+    "speed": 1.0,
+    "text": "We wait for the video to end.",
+    "pauseAfter": 4.0
+  },
+  {
+    "id": "l09_unit",
+    "who": "UNIT",
+    "voice": "bm_lewis",
+    "speed": 0.88,
+    "text": "It has not ended.",
+    "pauseAfter": 0.8
+  },
+  {
+    "id": "l10_quill",
+    "who": "QUILL",
+    "voice": "bm_george",
+    "speed": 1.0,
+    "text": "No.",
+    "pauseAfter": 2.0
+  },
+  {
+    "id": "l11_quill",
+    "who": "QUILL",
+    "voice": "bm_george",
+    "speed": 1.0,
+    "text": "Footsteps.",
+    "pauseAfter": 0.5
+  }
+]

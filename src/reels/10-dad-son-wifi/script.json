@@ -1,0 +1,12 @@
+[
+  { "id": "down",   "voice": "am_puck", "text": "Dad, the wifi is down.", "pauseAfter": 0.6 },
+  { "id": "offon",  "voice": "am_michael", "text": "Did you turn it off and on?", "pauseAfter": 0.6 },
+  { "id": "yes",    "voice": "am_puck", "text": "Yes.", "pauseAfter": 0.8 },
+  { "id": "again",  "voice": "am_michael", "text": "Turn it off again.", "pauseAfter": 0.8 },
+  { "id": "then",   "voice": "am_puck", "text": "And then?", "pauseAfter": 0.7 },
+  { "id": "leave",  "voice": "am_michael", "text": "Leave it off.", "pauseAfter": 1.2 },
+  { "id": "nowifi", "voice": "am_puck", "text": "Then there's no wifi.", "pauseAfter": 0.7 },
+  { "id": "solved", "voice": "am_michael", "text": "Exactly. Problem solved.", "pauseAfter": 1.6 },
+  { "id": "welcome","voice": "am_michael", "text": "You're welcome.", "pauseAfter": 1.0 },
+  { "id": "mom",    "voice": "af_sarah", "text": "It was unplugged.", "pauseAfter": 0.5 }
+]

@@ -1,0 +1,11 @@
+[
+  { "id": "hook", "text": "Biryani ordered. App says: twenty-eight minutes. You believe it.", "pauseAfter": 0.5 },
+  { "id": "question", "text": "So how does a food app know when your food will arrive?", "pauseAfter": 0.5 },
+  { "id": "wrong", "text": "You think there's a guy with a stopwatch. There is no guy.", "pauseAfter": 0.6 },
+  { "id": "s1", "text": "Step one: the restaurant's history. Eleven minutes for biryani. Nineteen on a Friday.", "pauseAfter": 0.5 },
+  { "id": "s2", "text": "Step two: the rider's live GPS, plus the map's traffic. Red road, slow rider.", "pauseAfter": 0.5 },
+  { "id": "s3", "text": "Step three: a model averages forty thousand past orders like yours. Same dish, same hour, same rain.", "pauseAfter": 0.5 },
+  { "id": "s4", "text": "Step four: the buffer. Promise thirty. Deliver twenty-six. Look like heroes.", "pauseAfter": 0.6 },
+  { "id": "twist", "text": "Twist: the E T A is not a promise. It gets re-promised every thirty seconds.", "pauseAfter": 0.6 },
+  { "id": "end", "text": "Which is why you refreshed fourteen times. And the rider was at the wrong gate.", "pauseAfter": 0.4 }
+]

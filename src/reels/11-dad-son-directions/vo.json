@@ -1,0 +1,363 @@
+{
+  "voice": "kokoro:am_michael",
+  "speed": 1.0,
+  "duration": 22.282,
+  "lines": [
+    {
+      "id": "how",
+      "text": "Dad, how do I get to the station?",
+      "start": 0.25,
+      "end": 1.683,
+      "words": [
+        {
+          "w": "Dad,",
+          "start": 0.25,
+          "end": 0.443
+        },
+        {
+          "w": "how",
+          "start": 0.443,
+          "end": 0.593
+        },
+        {
+          "w": "do",
+          "start": 0.593,
+          "end": 0.706
+        },
+        {
+          "w": "I",
+          "start": 0.706,
+          "end": 0.781
+        },
+        {
+          "w": "get",
+          "start": 0.781,
+          "end": 0.906
+        },
+        {
+          "w": "to",
+          "start": 0.906,
+          "end": 0.981
+        },
+        {
+          "w": "the",
+          "start": 0.981,
+          "end": 1.068
+        },
+        {
+          "w": "station?",
+          "start": 1.068,
+          "end": 1.683
+        }
+      ]
+    },
+    {
+      "id": "tree",
+      "text": "You know the big tree?",
+      "start": 2.283,
+      "end": 3.475,
+      "words": [
+        {
+          "w": "You",
+          "start": 2.283,
+          "end": 2.408
+        },
+        {
+          "w": "know",
+          "start": 2.408,
+          "end": 2.658
+        },
+        {
+          "w": "the",
+          "start": 2.658,
+          "end": 2.783
+        },
+        {
+          "w": "big",
+          "start": 2.783,
+          "end": 3.045
+        },
+        {
+          "w": "tree?",
+          "start": 3.045,
+          "end": 3.475
+        }
+      ]
+    },
+    {
+      "id": "yes",
+      "text": "Yes.",
+      "start": 4.075,
+      "end": 4.499,
+      "words": [
+        {
+          "w": "Yes.",
+          "start": 4.075,
+          "end": 4.499
+        }
+      ]
+    },
+    {
+      "id": "dont",
+      "text": "Don't go that way.",
+      "start": 5.199,
+      "end": 6.267,
+      "words": [
+        {
+          "w": "Don't",
+          "start": 5.199,
+          "end": 5.437
+        },
+        {
+          "w": "go",
+          "start": 5.437,
+          "end": 5.637
+        },
+        {
+          "w": "that",
+          "start": 5.637,
+          "end": 5.912
+        },
+        {
+          "w": "way.",
+          "start": 5.912,
+          "end": 6.267
+        }
+      ]
+    },
+    {
+      "id": "which",
+      "text": "Okay. Which way then?",
+      "start": 7.267,
+      "end": 8.281,
+      "words": [
+        {
+          "w": "Okay.",
+          "start": 7.267,
+          "end": 7.551
+        },
+        {
+          "w": "Which",
+          "start": 7.551,
+          "end": 7.739
+        },
+        {
+          "w": "way",
+          "start": 7.739,
+          "end": 7.939
+        },
+        {
+          "w": "then?",
+          "start": 7.939,
+          "end": 8.281
+        }
+      ]
+    },
+    {
+      "id": "other",
+      "text": "The other way.",
+      "start": 8.881,
+      "end": 9.675,
+      "words": [
+        {
+          "w": "The",
+          "start": 8.881,
+          "end": 8.98
+        },
+        {
+          "w": "other",
+          "start": 8.98,
+          "end": 9.28
+        },
+        {
+          "w": "way.",
+          "start": 9.28,
+          "end": 9.675
+        }
+      ]
+    },
+    {
+      "id": "three",
+      "text": "There are three other ways.",
+      "start": 10.575,
+      "end": 11.689,
+      "words": [
+        {
+          "w": "There",
+          "start": 10.575,
+          "end": 10.615
+        },
+        {
+          "w": "are",
+          "start": 10.615,
+          "end": 10.74
+        },
+        {
+          "w": "three",
+          "start": 10.74,
+          "end": 10.99
+        },
+        {
+          "w": "other",
+          "start": 10.99,
+          "end": 11.227
+        },
+        {
+          "w": "ways.",
+          "start": 11.227,
+          "end": 11.689
+        }
+      ]
+    },
+    {
+      "id": "pick",
+      "text": "Pick the one without the tree.",
+      "start": 12.289,
+      "end": 13.724,
+      "words": [
+        {
+          "w": "Pick",
+          "start": 12.289,
+          "end": 12.458
+        },
+        {
+          "w": "the",
+          "start": 12.458,
+          "end": 12.583
+        },
+        {
+          "w": "one",
+          "start": 12.583,
+          "end": 12.833
+        },
+        {
+          "w": "without",
+          "start": 12.833,
+          "end": 13.183
+        },
+        {
+          "w": "the",
+          "start": 13.183,
+          "end": 13.295
+        },
+        {
+          "w": "tree.",
+          "start": 13.295,
+          "end": 13.724
+        }
+      ]
+    },
+    {
+      "id": "none",
+      "text": "None of them have the tree.",
+      "start": 14.524,
+      "end": 15.59,
+      "words": [
+        {
+          "w": "None",
+          "start": 14.524,
+          "end": 14.611
+        },
+        {
+          "w": "of",
+          "start": 14.611,
+          "end": 14.686
+        },
+        {
+          "w": "them",
+          "start": 14.686,
+          "end": 14.824
+        },
+        {
+          "w": "have",
+          "start": 14.824,
+          "end": 14.986
+        },
+        {
+          "w": "the",
+          "start": 14.986,
+          "end": 15.086
+        },
+        {
+          "w": "tree.",
+          "start": 15.086,
+          "end": 15.59
+        }
+      ]
+    },
+    {
+      "id": "there",
+      "text": "Then you're already there.",
+      "start": 16.39,
+      "end": 17.667,
+      "words": [
+        {
+          "w": "Then",
+          "start": 16.39,
+          "end": 16.599
+        },
+        {
+          "w": "you're",
+          "start": 16.599,
+          "end": 16.812
+        },
+        {
+          "w": "already",
+          "start": 16.812,
+          "end": 17.287
+        },
+        {
+          "w": "there.",
+          "start": 17.287,
+          "end": 17.667
+        }
+      ]
+    },
+    {
+      "id": "kitchen",
+      "text": "I'm in the kitchen.",
+      "start": 18.867,
+      "end": 19.686,
+      "words": [
+        {
+          "w": "I'm",
+          "start": 18.867,
+          "end": 18.976
+        },
+        {
+          "w": "in",
+          "start": 18.976,
+          "end": 19.051
+        },
+        {
+          "w": "the",
+          "start": 19.051,
+          "end": 19.138
+        },
+        {
+          "w": "kitchen.",
+          "start": 19.138,
+          "end": 19.686
+        }
+      ]
+    },
+    {
+      "id": "great",
+      "text": "Great station.",
+      "start": 20.586,
+      "end": 21.482,
+      "words": [
+        {
+          "w": "Great",
+          "start": 20.605,
+          "end": 20.88
+        },
+        {
+          "w": "station.",
+          "start": 20.88,
+          "end": 21.482
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,82 @@
+[
+  {
+    "id": "l01_quill",
+    "who": "QUILL",
+    "voice": "bm_george",
+    "speed": 1.0,
+    "text": "I have keys, but open no locks.",
+    "pauseAfter": 0.5
+  },
+  {
+    "id": "l02_benny",
+    "who": "BENNY",
+    "voice": "am_puck",
+    "speed": 1.05,
+    "text": "Piano.",
+    "pauseAfter": 0.5
+  },
+  {
+    "id": "l03_quill",
+    "who": "QUILL",
+    "voice": "bm_george",
+    "speed": 1.0,
+    "text": "Let me finish.",
+    "pauseAfter": 0.5
+  },
+  {
+    "id": "l04_benny",
+    "who": "BENNY",
+    "voice": "am_puck",
+    "speed": 1.05,
+    "text": "Keyboard.",
+    "pauseAfter": 0.6
+  },
+  {
+    "id": "l05_quill",
+    "who": "QUILL",
+    "voice": "bm_george",
+    "speed": 1.0,
+    "text": "I have space, but no room.",
+    "pauseAfter": 0.4
+  },
+  {
+    "id": "l06_benny",
+    "who": "BENNY",
+    "voice": "am_puck",
+    "speed": 1.05,
+    "text": "Still keyboard.",
+    "pauseAfter": 0.7
+  },
+  {
+    "id": "l07_quill",
+    "who": "QUILL",
+    "voice": "bm_george",
+    "speed": 1.0,
+    "text": "You can enter, but you cannot go in.",
+    "pauseAfter": 0.4
+  },
+  {
+    "id": "l08_benny",
+    "who": "BENNY",
+    "voice": "am_puck",
+    "speed": 1.05,
+    "text": "Keyboard. Sign here.",
+    "pauseAfter": 1.2
+  },
+  {
+    "id": "l09_quill",
+    "who": "QUILL",
+    "voice": "bm_george",
+    "speed": 1.0,
+    "text": "It was a keyboard.",
+    "pauseAfter": 0.8
+  },
+  {
+    "id": "l10_benny",
+    "who": "BENNY",
+    "voice": "am_puck",
+    "speed": 1.05,
+    "text": "I know. I delivered it.",
+    "pauseAfter": 0.5
+  }
+]

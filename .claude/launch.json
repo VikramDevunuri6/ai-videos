@@ -1,0 +1,35 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "remotion-studio",
+      "runtimeExecutable": "npx",
+      "runtimeArgs": [
+        "remotion",
+        "studio",
+        "--port",
+        "3000",
+        "--no-open"
+      ],
+      "port": 3000
+    },
+    {
+      "name": "resume-files",
+      "runtimeExecutable": "/usr/bin/python3",
+      "runtimeArgs": [
+        "/private/tmp/claude-501/s/107780018112/scratchpad/wf/serve.py",
+        "/private/tmp/claude-501/s/107780018112/scratchpad/wf/files"
+      ],
+      "port": 8765
+    },
+    {
+      "name": "resume-b8",
+      "runtimeExecutable": "/usr/bin/python3",
+      "runtimeArgs": [
+        "/private/tmp/claude-501/s/107780018112/scratchpad/serve_any.py",
+        "/private/tmp/claude-501/s/107780018112/scratchpad/b8"
+      ],
+      "port": 8766
+    }
+  ]
+}

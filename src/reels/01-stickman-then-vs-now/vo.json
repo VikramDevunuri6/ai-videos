@@ -1,0 +1,451 @@
+{
+  "voice": "kokoro:bm_george",
+  "speed": 1.0,
+  "duration": 37.02,
+  "lines": [
+    {
+      "id": "hook",
+      "text": "Going to sleep. Seventeen sixty, versus now.",
+      "start": 0.25,
+      "end": 3.544,
+      "words": [
+        {
+          "w": "Going",
+          "start": 0.25,
+          "end": 0.616
+        },
+        {
+          "w": "to",
+          "start": 0.616,
+          "end": 0.754
+        },
+        {
+          "w": "sleep.",
+          "start": 0.754,
+          "end": 1.429
+        },
+        {
+          "w": "Seventeen",
+          "start": 1.429,
+          "end": 2.004
+        },
+        {
+          "w": "sixty,",
+          "start": 2.004,
+          "end": 2.654
+        },
+        {
+          "w": "versus",
+          "start": 2.654,
+          "end": 3.141
+        },
+        {
+          "w": "now.",
+          "start": 3.141,
+          "end": 3.544
+        }
+      ]
+    },
+    {
+      "id": "candle",
+      "text": "Blow out the candle. Asleep in two seconds. No thoughts. Not one.",
+      "start": 4.044,
+      "end": 8.309,
+      "words": [
+        {
+          "w": "Blow",
+          "start": 4.044,
+          "end": 4.219
+        },
+        {
+          "w": "out",
+          "start": 4.219,
+          "end": 4.369
+        },
+        {
+          "w": "the",
+          "start": 4.369,
+          "end": 4.469
+        },
+        {
+          "w": "candle.",
+          "start": 4.469,
+          "end": 5.194
+        },
+        {
+          "w": "Asleep",
+          "start": 5.194,
+          "end": 5.631
+        },
+        {
+          "w": "in",
+          "start": 5.631,
+          "end": 5.794
+        },
+        {
+          "w": "two",
+          "start": 5.794,
+          "end": 6.044
+        },
+        {
+          "w": "seconds.",
+          "start": 6.044,
+          "end": 6.869
+        },
+        {
+          "w": "No",
+          "start": 6.869,
+          "end": 7.156
+        },
+        {
+          "w": "thoughts.",
+          "start": 7.156,
+          "end": 7.656
+        },
+        {
+          "w": "Not",
+          "start": 7.656,
+          "end": 7.881
+        },
+        {
+          "w": "one.",
+          "start": 7.881,
+          "end": 8.309
+        }
+      ]
+    },
+    {
+      "id": "phone",
+      "text": "Lie down. The phone lights up your face like a crime scene.",
+      "start": 9.009,
+      "end": 12.535,
+      "words": [
+        {
+          "w": "Lie",
+          "start": 9.009,
+          "end": 9.217
+        },
+        {
+          "w": "down.",
+          "start": 9.217,
+          "end": 9.904
+        },
+        {
+          "w": "The",
+          "start": 9.904,
+          "end": 10.042
+        },
+        {
+          "w": "phone",
+          "start": 10.042,
+          "end": 10.429
+        },
+        {
+          "w": "lights",
+          "start": 10.429,
+          "end": 10.667
+        },
+        {
+          "w": "up",
+          "start": 10.667,
+          "end": 10.817
+        },
+        {
+          "w": "your",
+          "start": 10.817,
+          "end": 10.992
+        },
+        {
+          "w": "face",
+          "start": 10.992,
+          "end": 11.379
+        },
+        {
+          "w": "like",
+          "start": 11.379,
+          "end": 11.542
+        },
+        {
+          "w": "a",
+          "start": 11.542,
+          "end": 11.642
+        },
+        {
+          "w": "crime",
+          "start": 11.642,
+          "end": 12.029
+        },
+        {
+          "w": "scene.",
+          "start": 12.029,
+          "end": 12.535
+        }
+      ]
+    },
+    {
+      "id": "rooster",
+      "text": "Only notification? A rooster. At dawn. No unsubscribe button.",
+      "start": 13.235,
+      "end": 17.917,
+      "words": [
+        {
+          "w": "Only",
+          "start": 13.235,
+          "end": 13.463
+        },
+        {
+          "w": "notification?",
+          "start": 13.463,
+          "end": 14.576
+        },
+        {
+          "w": "A",
+          "start": 14.576,
+          "end": 14.688
+        },
+        {
+          "w": "rooster.",
+          "start": 14.688,
+          "end": 15.438
+        },
+        {
+          "w": "At",
+          "start": 15.438,
+          "end": 15.651
+        },
+        {
+          "w": "dawn.",
+          "start": 15.651,
+          "end": 16.326
+        },
+        {
+          "w": "No",
+          "start": 16.326,
+          "end": 16.601
+        },
+        {
+          "w": "unsubscribe",
+          "start": 16.601,
+          "end": 17.463
+        },
+        {
+          "w": "button.",
+          "start": 17.463,
+          "end": 17.917
+        }
+      ]
+    },
+    {
+      "id": "scroll",
+      "text": "Two A.M. One more video. The thumb has its own plans now.",
+      "start": 18.617,
+      "end": 22.793,
+      "words": [
+        {
+          "w": "Two",
+          "start": 18.617,
+          "end": 18.807
+        },
+        {
+          "w": "A.M.",
+          "start": 18.807,
+          "end": 19.369
+        },
+        {
+          "w": "One",
+          "start": 19.369,
+          "end": 19.632
+        },
+        {
+          "w": "more",
+          "start": 19.632,
+          "end": 19.857
+        },
+        {
+          "w": "video.",
+          "start": 19.857,
+          "end": 20.657
+        },
+        {
+          "w": "The",
+          "start": 20.657,
+          "end": 20.794
+        },
+        {
+          "w": "thumb",
+          "start": 20.794,
+          "end": 21.294
+        },
+        {
+          "w": "has",
+          "start": 21.294,
+          "end": 21.507
+        },
+        {
+          "w": "its",
+          "start": 21.507,
+          "end": 21.707
+        },
+        {
+          "w": "own",
+          "start": 21.707,
+          "end": 21.982
+        },
+        {
+          "w": "plans",
+          "start": 21.982,
+          "end": 22.432
+        },
+        {
+          "w": "now.",
+          "start": 22.432,
+          "end": 22.793
+        }
+      ]
+    },
+    {
+      "id": "sun",
+      "text": "Wake with the sun. Stretch. Feel fantastic. Disgusting.",
+      "start": 23.493,
+      "end": 27.327,
+      "words": [
+        {
+          "w": "Wake",
+          "start": 23.493,
+          "end": 23.687
+        },
+        {
+          "w": "with",
+          "start": 23.687,
+          "end": 23.812
+        },
+        {
+          "w": "the",
+          "start": 23.812,
+          "end": 23.937
+        },
+        {
+          "w": "sun.",
+          "start": 23.937,
+          "end": 24.612
+        },
+        {
+          "w": "Stretch.",
+          "start": 24.612,
+          "end": 25.237
+        },
+        {
+          "w": "Feel",
+          "start": 25.237,
+          "end": 25.512
+        },
+        {
+          "w": "fantastic.",
+          "start": 25.512,
+          "end": 26.475
+        },
+        {
+          "w": "Disgusting.",
+          "start": 26.475,
+          "end": 27.327
+        }
+      ]
+    },
+    {
+      "id": "alarm",
+      "text": "Alarm. Snooze. Snooze. Snooze. Nine snoozes later...",
+      "start": 28.027,
+      "end": 31.741,
+      "words": [
+        {
+          "w": "Alarm.",
+          "start": 28.027,
+          "end": 28.463
+        },
+        {
+          "w": "Snooze.",
+          "start": 28.463,
+          "end": 29.013
+        },
+        {
+          "w": "Snooze.",
+          "start": 29.013,
+          "end": 29.576
+        },
+        {
+          "w": "Snooze.",
+          "start": 29.576,
+          "end": 30.388
+        },
+        {
+          "w": "Nine",
+          "start": 30.388,
+          "end": 30.713
+        },
+        {
+          "w": "snoozes",
+          "start": 30.713,
+          "end": 31.226
+        },
+        {
+          "w": "later...",
+          "start": 31.226,
+          "end": 31.741
+        }
+      ]
+    },
+    {
+      "id": "punch",
+      "text": "Three centuries of progress. The rooster is still undefeated.",
+      "start": 32.341,
+      "end": 36.32,
+      "words": [
+        {
+          "w": "Three",
+          "start": 32.341,
+          "end": 32.6
+        },
+        {
+          "w": "centuries",
+          "start": 32.6,
+          "end": 33.263
+        },
+        {
+          "w": "of",
+          "start": 33.263,
+          "end": 33.388
+        },
+        {
+          "w": "progress.",
+          "start": 33.388,
+          "end": 34.338
+        },
+        {
+          "w": "The",
+          "start": 34.338,
+          "end": 34.463
+        },
+        {
+          "w": "rooster",
+          "start": 34.463,
+          "end": 35.0
+        },
+        {
+          "w": "is",
+          "start": 35.0,
+          "end": 35.15
+        },
+        {
+          "w": "still",
+          "start": 35.15,
+          "end": 35.538
+        },
+        {
+          "w": "undefeated.",
+          "start": 35.538,
+          "end": 36.32
+        }
+      ]
+    }
+  ]
+}

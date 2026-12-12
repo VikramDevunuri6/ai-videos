@@ -1,0 +1,419 @@
+{
+  "voice": "kokoro:bm_lewis",
+  "speed": 1.0,
+  "duration": 34.026,
+  "lines": [
+    {
+      "id": "hook",
+      "text": "Two blocks. One wall. How many times do they collide?",
+      "start": 0.25,
+      "end": 3.687,
+      "words": [
+        {
+          "w": "Two",
+          "start": 0.25,
+          "end": 0.426
+        },
+        {
+          "w": "blocks.",
+          "start": 0.426,
+          "end": 1.051
+        },
+        {
+          "w": "One",
+          "start": 1.051,
+          "end": 1.351
+        },
+        {
+          "w": "wall.",
+          "start": 1.351,
+          "end": 2.038
+        },
+        {
+          "w": "How",
+          "start": 2.038,
+          "end": 2.176
+        },
+        {
+          "w": "many",
+          "start": 2.176,
+          "end": 2.401
+        },
+        {
+          "w": "times",
+          "start": 2.401,
+          "end": 2.863
+        },
+        {
+          "w": "do",
+          "start": 2.863,
+          "end": 3.001
+        },
+        {
+          "w": "they",
+          "start": 3.001,
+          "end": 3.151
+        },
+        {
+          "w": "collide?",
+          "start": 3.151,
+          "end": 3.687
+        }
+      ]
+    },
+    {
+      "id": "setup",
+      "text": "Small block, mass one, at rest. Big block slides in.",
+      "start": 4.187,
+      "end": 7.672,
+      "words": [
+        {
+          "w": "Small",
+          "start": 4.199,
+          "end": 4.524
+        },
+        {
+          "w": "block,",
+          "start": 4.524,
+          "end": 4.899
+        },
+        {
+          "w": "mass",
+          "start": 4.899,
+          "end": 5.174
+        },
+        {
+          "w": "one,",
+          "start": 5.174,
+          "end": 5.399
+        },
+        {
+          "w": "at",
+          "start": 5.399,
+          "end": 5.524
+        },
+        {
+          "w": "rest.",
+          "start": 5.524,
+          "end": 6.262
+        },
+        {
+          "w": "Big",
+          "start": 6.262,
+          "end": 6.537
+        },
+        {
+          "w": "block",
+          "start": 6.537,
+          "end": 6.924
+        },
+        {
+          "w": "slides",
+          "start": 6.924,
+          "end": 7.399
+        },
+        {
+          "w": "in.",
+          "start": 7.399,
+          "end": 7.672
+        }
+      ]
+    },
+    {
+      "id": "one",
+      "text": "Same mass? Three collisions. Fine. Normal.",
+      "start": 7.972,
+      "end": 10.908,
+      "words": [
+        {
+          "w": "Same",
+          "start": 7.977,
+          "end": 8.227
+        },
+        {
+          "w": "mass?",
+          "start": 8.227,
+          "end": 8.79
+        },
+        {
+          "w": "Three",
+          "start": 8.79,
+          "end": 9.027
+        },
+        {
+          "w": "collisions.",
+          "start": 9.027,
+          "end": 9.852
+        },
+        {
+          "w": "Fine.",
+          "start": 9.852,
+          "end": 10.44
+        },
+        {
+          "w": "Normal.",
+          "start": 10.44,
+          "end": 10.908
+        }
+      ]
+    },
+    {
+      "id": "hundred",
+      "text": "A hundred times heavier. Thirty-one.",
+      "start": 11.708,
+      "end": 13.978,
+      "words": [
+        {
+          "w": "A",
+          "start": 11.708,
+          "end": 11.77
+        },
+        {
+          "w": "hundred",
+          "start": 11.77,
+          "end": 12.208
+        },
+        {
+          "w": "times",
+          "start": 12.208,
+          "end": 12.645
+        },
+        {
+          "w": "heavier.",
+          "start": 12.645,
+          "end": 13.32
+        },
+        {
+          "w": "Thirty-one.",
+          "start": 13.32,
+          "end": 13.978
+        }
+      ]
+    },
+    {
+      "id": "hmm",
+      "text": "Thirty-one. Huh. Oddly specific.",
+      "start": 15.278,
+      "end": 17.725,
+      "words": [
+        {
+          "w": "Thirty-one.",
+          "start": 15.28,
+          "end": 16.08
+        },
+        {
+          "w": "Huh.",
+          "start": 16.08,
+          "end": 16.642
+        },
+        {
+          "w": "Oddly",
+          "start": 16.642,
+          "end": 17.092
+        },
+        {
+          "w": "specific.",
+          "start": 17.092,
+          "end": 17.725
+        }
+      ]
+    },
+    {
+      "id": "tenk",
+      "text": "Ten thousand times heavier. Three hundred and fourteen.",
+      "start": 18.125,
+      "end": 21.667,
+      "words": [
+        {
+          "w": "Ten",
+          "start": 18.125,
+          "end": 18.309
+        },
+        {
+          "w": "thousand",
+          "start": 18.309,
+          "end": 18.734
+        },
+        {
+          "w": "times",
+          "start": 18.734,
+          "end": 19.134
+        },
+        {
+          "w": "heavier.",
+          "start": 19.134,
+          "end": 19.884
+        },
+        {
+          "w": "Three",
+          "start": 19.884,
+          "end": 20.184
+        },
+        {
+          "w": "hundred",
+          "start": 20.184,
+          "end": 20.784
+        },
+        {
+          "w": "and",
+          "start": 20.784,
+          "end": 21.009
+        },
+        {
+          "w": "fourteen.",
+          "start": 21.009,
+          "end": 21.667
+        }
+      ]
+    },
+    {
+      "id": "suspicious",
+      "text": "Three. Thirty-one. Three fourteen. No. No way.",
+      "start": 23.167,
+      "end": 26.503,
+      "words": [
+        {
+          "w": "Three.",
+          "start": 23.167,
+          "end": 23.49
+        },
+        {
+          "w": "Thirty-one.",
+          "start": 23.49,
+          "end": 24.202
+        },
+        {
+          "w": "Three",
+          "start": 24.202,
+          "end": 24.477
+        },
+        {
+          "w": "fourteen.",
+          "start": 24.477,
+          "end": 25.377
+        },
+        {
+          "w": "No.",
+          "start": 25.377,
+          "end": 25.902
+        },
+        {
+          "w": "No",
+          "start": 25.902,
+          "end": 26.165
+        },
+        {
+          "w": "way.",
+          "start": 26.165,
+          "end": 26.503
+        }
+      ]
+    },
+    {
+      "id": "reveal",
+      "text": "The blocks are counting pi. And nobody asked them to.",
+      "start": 27.003,
+      "end": 30.189,
+      "words": [
+        {
+          "w": "The",
+          "start": 27.003,
+          "end": 27.053
+        },
+        {
+          "w": "blocks",
+          "start": 27.053,
+          "end": 27.478
+        },
+        {
+          "w": "are",
+          "start": 27.478,
+          "end": 27.616
+        },
+        {
+          "w": "counting",
+          "start": 27.616,
+          "end": 28.091
+        },
+        {
+          "w": "pi.",
+          "start": 28.091,
+          "end": 28.803
+        },
+        {
+          "w": "And",
+          "start": 28.803,
+          "end": 28.953
+        },
+        {
+          "w": "nobody",
+          "start": 28.953,
+          "end": 29.428
+        },
+        {
+          "w": "asked",
+          "start": 29.428,
+          "end": 29.791
+        },
+        {
+          "w": "them",
+          "start": 29.791,
+          "end": 29.978
+        },
+        {
+          "w": "to.",
+          "start": 29.978,
+          "end": 30.189
+        }
+      ]
+    },
+    {
+      "id": "punch",
+      "text": "Somewhere, a circle is filing a copyright claim.",
+      "start": 30.789,
+      "end": 33.426,
+      "words": [
+        {
+          "w": "Somewhere,",
+          "start": 30.79,
+          "end": 31.29
+        },
+        {
+          "w": "a",
+          "start": 31.29,
+          "end": 31.402
+        },
+        {
+          "w": "circle",
+          "start": 31.402,
+          "end": 31.815
+        },
+        {
+          "w": "is",
+          "start": 31.815,
+          "end": 31.977
+        },
+        {
+          "w": "filing",
+          "start": 31.977,
+          "end": 32.44
+        },
+        {
+          "w": "a",
+          "start": 32.44,
+          "end": 32.552
+        },
+        {
+          "w": "copyright",
+          "start": 32.552,
+          "end": 33.077
+        },
+        {
+          "w": "claim.",
+          "start": 33.077,
+          "end": 33.426
+        }
+      ]
+    }
+  ]
+}

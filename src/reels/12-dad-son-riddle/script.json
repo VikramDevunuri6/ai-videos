@@ -1,0 +1,14 @@
+[
+  { "id": "riddle", "voice": "am_michael", "text": "Riddle. What has four legs in the morning,", "pauseAfter": 0.3 },
+  { "id": "table",  "voice": "am_puck", "text": "A table.", "pauseAfter": 0.6 },
+  { "id": "finish", "voice": "am_michael", "text": "Let me finish.", "pauseAfter": 0.5 },
+  { "id": "table2", "voice": "am_puck", "text": "It's a table.", "pauseAfter": 0.8 },
+  { "id": "noon",   "voice": "am_michael", "text": "Two legs at noon,", "pauseAfter": 0.3 },
+  { "id": "half",   "voice": "am_puck", "text": "Half a table.", "pauseAfter": 0.8 },
+  { "id": "evening","voice": "am_michael", "text": "And three legs in the evening?", "pauseAfter": 0.5 },
+  { "id": "broken", "voice": "am_puck", "text": "A broken table.", "pauseAfter": 1.0 },
+  { "id": "man",    "voice": "am_michael", "text": "It's a man.", "pauseAfter": 1.2 },
+  { "id": "why",    "voice": "am_puck", "text": "Why does the man have four legs?", "pauseAfter": 1.4 },
+  { "id": "ask",    "voice": "am_michael", "text": "Go ask your mother.", "pauseAfter": 0.8 },
+  { "id": "mom",    "voice": "af_sarah", "text": "It's a table.", "pauseAfter": 0.5 }
+]

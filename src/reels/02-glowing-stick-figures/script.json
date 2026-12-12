@@ -1,0 +1,8 @@
+[
+  { "id": "hook", "text": "Same person. Seventeen hours apart.", "pauseAfter": 0.6 },
+  { "id": "nine", "text": "Nine A.M. me: let's be productive.", "pauseAfter": 1.2 },
+  { "id": "two", "text": "Two A.M. brain: anyway, here's everything.", "pauseAfter": 0.8 },
+  { "id": "ideas", "text": "Forty-seven ideas. Zero of them useful.", "pauseAfter": 0.8 },
+  { "id": "again", "text": "And then it's nine A.M. again.", "pauseAfter": 0.6 },
+  { "id": "headline", "text": "Two people share your body. Only one of them has a bedtime.", "pauseAfter": 0.3 }
+]

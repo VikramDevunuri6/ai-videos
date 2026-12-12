@@ -1,0 +1,292 @@
+{
+  "voice": "kokoro:am_michael",
+  "speed": 1.0,
+  "duration": 22.752,
+  "lines": [
+    {
+      "id": "l01_rose",
+      "text": "What gets wetter the more it dries?",
+      "start": 1.8,
+      "end": 3.756,
+      "words": [
+        {
+          "w": "What",
+          "start": 1.802,
+          "end": 1.978
+        },
+        {
+          "w": "gets",
+          "start": 1.978,
+          "end": 2.24
+        },
+        {
+          "w": "wetter",
+          "start": 2.24,
+          "end": 2.603
+        },
+        {
+          "w": "the",
+          "start": 2.603,
+          "end": 2.728
+        },
+        {
+          "w": "more",
+          "start": 2.728,
+          "end": 2.952
+        },
+        {
+          "w": "it",
+          "start": 2.952,
+          "end": 3.077
+        },
+        {
+          "w": "dries?",
+          "start": 3.077,
+          "end": 3.756
+        }
+      ]
+    },
+    {
+      "id": "l02_dev",
+      "text": "Depends on the humidity.",
+      "start": 4.356,
+      "end": 5.655,
+      "words": [
+        {
+          "w": "Depends",
+          "start": 4.356,
+          "end": 4.766
+        },
+        {
+          "w": "on",
+          "start": 4.766,
+          "end": 4.891
+        },
+        {
+          "w": "the",
+          "start": 4.891,
+          "end": 4.979
+        },
+        {
+          "w": "humidity.",
+          "start": 4.979,
+          "end": 5.655
+        }
+      ]
+    },
+    {
+      "id": "l03_rose",
+      "text": "A towel, dear.",
+      "start": 6.255,
+      "end": 7.573,
+      "words": [
+        {
+          "w": "A",
+          "start": 6.301,
+          "end": 6.426
+        },
+        {
+          "w": "towel,",
+          "start": 6.426,
+          "end": 6.976
+        },
+        {
+          "w": "dear.",
+          "start": 6.976,
+          "end": 7.573
+        }
+      ]
+    },
+    {
+      "id": "l04_dev",
+      "text": "Define dry.",
+      "start": 8.173,
+      "end": 9.086,
+      "words": [
+        {
+          "w": "Define",
+          "start": 8.173,
+          "end": 8.62
+        },
+        {
+          "w": "dry.",
+          "start": 8.62,
+          "end": 9.086
+        }
+      ]
+    },
+    {
+      "id": "l05_rose",
+      "text": "The towel is dry.",
+      "start": 9.786,
+      "end": 11.253,
+      "words": [
+        {
+          "w": "The",
+          "start": 9.81,
+          "end": 9.948
+        },
+        {
+          "w": "towel",
+          "start": 9.948,
+          "end": 10.398
+        },
+        {
+          "w": "is",
+          "start": 10.398,
+          "end": 10.598
+        },
+        {
+          "w": "dry.",
+          "start": 10.598,
+          "end": 11.253
+        }
+      ]
+    },
+    {
+      "id": "l06_dev",
+      "text": "Then it is not getting wetter.",
+      "start": 11.753,
+      "end": 13.2,
+      "words": [
+        {
+          "w": "Then",
+          "start": 11.753,
+          "end": 11.907
+        },
+        {
+          "w": "it",
+          "start": 11.907,
+          "end": 12.007
+        },
+        {
+          "w": "is",
+          "start": 12.007,
+          "end": 12.157
+        },
+        {
+          "w": "not",
+          "start": 12.157,
+          "end": 12.432
+        },
+        {
+          "w": "getting",
+          "start": 12.432,
+          "end": 12.782
+        },
+        {
+          "w": "wetter.",
+          "start": 12.782,
+          "end": 13.2
+        }
+      ]
+    },
+    {
+      "id": "l07_rose",
+      "text": "It is, dear.",
+      "start": 13.8,
+      "end": 14.977,
+      "words": [
+        {
+          "w": "It",
+          "start": 13.814,
+          "end": 14.064
+        },
+        {
+          "w": "is,",
+          "start": 14.064,
+          "end": 14.364
+        },
+        {
+          "w": "dear.",
+          "start": 14.364,
+          "end": 14.977
+        }
+      ]
+    },
+    {
+      "id": "l08_dev",
+      "text": "I'll need the towel's logs.",
+      "start": 15.777,
+      "end": 17.161,
+      "words": [
+        {
+          "w": "I'll",
+          "start": 15.777,
+          "end": 15.873
+        },
+        {
+          "w": "need",
+          "start": 15.873,
+          "end": 16.085
+        },
+        {
+          "w": "the",
+          "start": 16.085,
+          "end": 16.173
+        },
+        {
+          "w": "towel's",
+          "start": 16.173,
+          "end": 16.61
+        },
+        {
+          "w": "logs.",
+          "start": 16.61,
+          "end": 17.161
+        }
+      ]
+    },
+    {
+      "id": "l09_rose",
+      "text": "It's a towel.",
+      "start": 18.461,
+      "end": 19.636,
+      "words": [
+        {
+          "w": "It's",
+          "start": 18.478,
+          "end": 18.703
+        },
+        {
+          "w": "a",
+          "start": 18.703,
+          "end": 18.828
+        },
+        {
+          "w": "towel.",
+          "start": 18.828,
+          "end": 19.636
+        }
+      ]
+    },
+    {
+      "id": "l10_dev",
+      "text": "Noted. Reopening the ticket.",
+      "start": 20.436,
+      "end": 21.952,
+      "words": [
+        {
+          "w": "Noted.",
+          "start": 20.436,
+          "end": 20.856
+        },
+        {
+          "w": "Reopening",
+          "start": 20.856,
+          "end": 21.393
+        },
+        {
+          "w": "the",
+          "start": 21.393,
+          "end": 21.493
+        },
+        {
+          "w": "ticket.",
+          "start": 21.493,
+          "end": 21.952
+        }
+      ]
+    }
+  ]
+}

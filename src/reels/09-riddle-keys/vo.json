@@ -1,0 +1,287 @@
+{
+  "voice": "kokoro:am_michael",
+  "speed": 1.0,
+  "duration": 20.757,
+  "lines": [
+    {
+      "id": "l01_quill",
+      "text": "I have keys, but open no locks.",
+      "start": 1.8,
+      "end": 4.026,
+      "words": [
+        {
+          "w": "I",
+          "start": 1.8,
+          "end": 1.872
+        },
+        {
+          "w": "have",
+          "start": 1.872,
+          "end": 2.072
+        },
+        {
+          "w": "keys,",
+          "start": 2.072,
+          "end": 2.709
+        },
+        {
+          "w": "but",
+          "start": 2.709,
+          "end": 2.897
+        },
+        {
+          "w": "open",
+          "start": 2.897,
+          "end": 3.259
+        },
+        {
+          "w": "no",
+          "start": 3.259,
+          "end": 3.509
+        },
+        {
+          "w": "locks.",
+          "start": 3.509,
+          "end": 4.026
+        }
+      ]
+    },
+    {
+      "id": "l02_benny",
+      "text": "Piano.",
+      "start": 4.526,
+      "end": 5.061,
+      "words": [
+        {
+          "w": "Piano.",
+          "start": 4.526,
+          "end": 5.061
+        }
+      ]
+    },
+    {
+      "id": "l03_quill",
+      "text": "Let me finish.",
+      "start": 5.561,
+      "end": 6.573,
+      "words": [
+        {
+          "w": "Let",
+          "start": 5.566,
+          "end": 5.729
+        },
+        {
+          "w": "me",
+          "start": 5.729,
+          "end": 5.891
+        },
+        {
+          "w": "finish.",
+          "start": 5.891,
+          "end": 6.573
+        }
+      ]
+    },
+    {
+      "id": "l04_benny",
+      "text": "Keyboard.",
+      "start": 7.073,
+      "end": 7.62,
+      "words": [
+        {
+          "w": "Keyboard.",
+          "start": 7.073,
+          "end": 7.62
+        }
+      ]
+    },
+    {
+      "id": "l05_quill",
+      "text": "I have space, but no room.",
+      "start": 8.22,
+      "end": 10.16,
+      "words": [
+        {
+          "w": "I",
+          "start": 8.22,
+          "end": 8.331
+        },
+        {
+          "w": "have",
+          "start": 8.331,
+          "end": 8.544
+        },
+        {
+          "w": "space,",
+          "start": 8.544,
+          "end": 9.231
+        },
+        {
+          "w": "but",
+          "start": 9.231,
+          "end": 9.419
+        },
+        {
+          "w": "no",
+          "start": 9.419,
+          "end": 9.694
+        },
+        {
+          "w": "room.",
+          "start": 9.694,
+          "end": 10.16
+        }
+      ]
+    },
+    {
+      "id": "l06_benny",
+      "text": "Still keyboard.",
+      "start": 10.56,
+      "end": 11.327,
+      "words": [
+        {
+          "w": "Still",
+          "start": 10.56,
+          "end": 10.728
+        },
+        {
+          "w": "keyboard.",
+          "start": 10.728,
+          "end": 11.327
+        }
+      ]
+    },
+    {
+      "id": "l07_quill",
+      "text": "You can enter, but you cannot go in.",
+      "start": 12.027,
+      "end": 14.4,
+      "words": [
+        {
+          "w": "You",
+          "start": 12.027,
+          "end": 12.118
+        },
+        {
+          "w": "can",
+          "start": 12.118,
+          "end": 12.33
+        },
+        {
+          "w": "enter,",
+          "start": 12.33,
+          "end": 13.068
+        },
+        {
+          "w": "but",
+          "start": 13.068,
+          "end": 13.218
+        },
+        {
+          "w": "you",
+          "start": 13.218,
+          "end": 13.355
+        },
+        {
+          "w": "cannot",
+          "start": 13.355,
+          "end": 13.743
+        },
+        {
+          "w": "go",
+          "start": 13.743,
+          "end": 13.993
+        },
+        {
+          "w": "in.",
+          "start": 13.993,
+          "end": 14.4
+        }
+      ]
+    },
+    {
+      "id": "l08_benny",
+      "text": "Keyboard. Sign here.",
+      "start": 14.8,
+      "end": 15.699,
+      "words": [
+        {
+          "w": "Keyboard.",
+          "start": 14.8,
+          "end": 15.153
+        },
+        {
+          "w": "Sign",
+          "start": 15.153,
+          "end": 15.403
+        },
+        {
+          "w": "here.",
+          "start": 15.403,
+          "end": 15.699
+        }
+      ]
+    },
+    {
+      "id": "l09_quill",
+      "text": "It was a keyboard.",
+      "start": 16.899,
+      "end": 18.125,
+      "words": [
+        {
+          "w": "It",
+          "start": 16.899,
+          "end": 16.992
+        },
+        {
+          "w": "was",
+          "start": 16.992,
+          "end": 17.192
+        },
+        {
+          "w": "a",
+          "start": 17.192,
+          "end": 17.317
+        },
+        {
+          "w": "keyboard.",
+          "start": 17.317,
+          "end": 18.125
+        }
+      ]
+    },
+    {
+      "id": "l10_benny",
+      "text": "I know. I delivered it.",
+      "start": 18.925,
+      "end": 19.957,
+      "words": [
+        {
+          "w": "I",
+          "start": 18.925,
+          "end": 18.94
+        },
+        {
+          "w": "know.",
+          "start": 18.94,
+          "end": 19.165
+        },
+        {
+          "w": "I",
+          "start": 19.165,
+          "end": 19.278
+        },
+        {
+          "w": "delivered",
+          "start": 19.278,
+          "end": 19.715
+        },
+        {
+          "w": "it.",
+          "start": 19.715,
+          "end": 19.957
+        }
+      ]
+    }
+  ]
+}

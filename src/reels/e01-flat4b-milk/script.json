@@ -1,0 +1,442 @@
+[
+  {
+    "id": "l01_rohan",
+    "who": "ROHAN",
+    "voice": "am_adam",
+    "speed": 1.0,
+    "text": "Someone drank my milk. Nobody leaves this flat.",
+    "pauseAfter": 0.7
+  },
+  {
+    "id": "l02_tia",
+    "who": "TIA",
+    "voice": "af_sky",
+    "speed": 1.08,
+    "text": "Was it the one with your name on it?",
+    "pauseAfter": 0.4
+  },
+  {
+    "id": "l03_rohan",
+    "who": "ROHAN",
+    "voice": "am_adam",
+    "speed": 1.0,
+    "text": "It had my name on it four times.",
+    "pauseAfter": 0.5
+  },
+  {
+    "id": "l04_priya",
+    "who": "PRIYA",
+    "voice": "bf_emma",
+    "speed": 0.98,
+    "text": "Three. One of them was mine.",
+    "pauseAfter": 0.5
+  },
+  {
+    "id": "l05_rohan",
+    "who": "ROHAN",
+    "voice": "am_adam",
+    "speed": 1.0,
+    "text": "You wrote your name on my milk?",
+    "pauseAfter": 0.4
+  },
+  {
+    "id": "l06_priya",
+    "who": "PRIYA",
+    "voice": "bf_emma",
+    "speed": 0.98,
+    "text": "I wrote: not Rohan's.",
+    "pauseAfter": 0.9
+  },
+  {
+    "id": "l07_rohan",
+    "who": "ROHAN",
+    "voice": "am_adam",
+    "speed": 1.0,
+    "text": "Fine. Spreadsheet. Milk incident, version one.",
+    "pauseAfter": 0.5
+  },
+  {
+    "id": "l08_rohan",
+    "who": "ROHAN",
+    "voice": "am_adam",
+    "speed": 1.0,
+    "text": "Timeline. Last seen eleven p.m. Full.",
+    "pauseAfter": 0.5
+  },
+  {
+    "id": "l09_max",
+    "who": "MAX",
+    "voice": "am_puck",
+    "speed": 0.95,
+    "text": "I was asleep.",
+    "pauseAfter": 0.4
+  },
+  {
+    "id": "l10_rohan",
+    "who": "ROHAN",
+    "voice": "am_adam",
+    "speed": 1.0,
+    "text": "You're asleep now.",
+    "pauseAfter": 0.4
+  },
+  {
+    "id": "l11_max",
+    "who": "MAX",
+    "voice": "am_puck",
+    "speed": 0.95,
+    "text": "Exactly. Consistent.",
+    "pauseAfter": 0.8
+  },
+  {
+    "id": "l12_tia",
+    "who": "TIA",
+    "voice": "af_sky",
+    "speed": 1.08,
+    "text": "I was live-streaming. Four people saw me not drink milk.",
+    "pauseAfter": 0.5
+  },
+  {
+    "id": "l13_priya",
+    "who": "PRIYA",
+    "voice": "bf_emma",
+    "speed": 0.98,
+    "text": "Four people watched you not drink milk?",
+    "pauseAfter": 0.4
+  },
+  {
+    "id": "l14_tia",
+    "who": "TIA",
+    "voice": "af_sky",
+    "speed": 1.08,
+    "text": "It was a slow night.",
+    "pauseAfter": 0.9
+  },
+  {
+    "id": "l15_rohan",
+    "who": "ROHAN",
+    "voice": "am_adam",
+    "speed": 1.0,
+    "text": "Jarvo. Who opened the fridge last night?",
+    "pauseAfter": 0.6
+  },
+  {
+    "id": "l16_jarvo",
+    "who": "JARVO",
+    "voice": "bm_lewis",
+    "speed": 0.88,
+    "text": "Did you say: order fridge? Ordering fridge.",
+    "pauseAfter": 0.4
+  },
+  {
+    "id": "l17_rohan",
+    "who": "ROHAN",
+    "voice": "am_adam",
+    "speed": 1.0,
+    "text": "No! Jarvo, no!",
+    "pauseAfter": 0.4
+  },
+  {
+    "id": "l18_jarvo",
+    "who": "JARVO",
+    "voice": "bm_lewis",
+    "speed": 0.88,
+    "text": "Fridge ordered. Arriving in nine minutes.",
+    "pauseAfter": 0.6
+  },
+  {
+    "id": "l19_priya",
+    "who": "PRIYA",
+    "voice": "bf_emma",
+    "speed": 0.98,
+    "text": "Adding one fridge to the bill.",
+    "pauseAfter": 0.9
+  },
+  {
+    "id": "l20_kapoor",
+    "who": "KAPOOR",
+    "voice": "bf_alice",
+    "speed": 0.95,
+    "text": "I heard shouting about milk.",
+    "pauseAfter": 0.5
+  },
+  {
+    "id": "l21_rohan",
+    "who": "ROHAN",
+    "voice": "am_adam",
+    "speed": 1.0,
+    "text": "Through the wall?",
+    "pauseAfter": 0.3
+  },
+  {
+    "id": "l22_kapoor",
+    "who": "KAPOOR",
+    "voice": "bf_alice",
+    "speed": 0.95,
+    "text": "Through the door, dear. It's open.",
+    "pauseAfter": 0.7
+  },
+  {
+    "id": "l23_kapoor",
+    "who": "KAPOOR",
+    "voice": "bf_alice",
+    "speed": 0.95,
+    "text": "Also. At two a.m., someone in this flat said: the milk is mine now. Very loudly.",
+    "pauseAfter": 0.8
+  },
+  {
+    "id": "l24_max",
+    "who": "MAX",
+    "voice": "am_puck",
+    "speed": 0.95,
+    "text": "I say many things asleep.",
+    "pauseAfter": 0.5
+  },
+  {
+    "id": "l25_kapoor",
+    "who": "KAPOOR",
+    "voice": "bf_alice",
+    "speed": 0.95,
+    "text": "Then they said: and the biscuits.",
+    "pauseAfter": 0.5
+  },
+  {
+    "id": "l26_tia",
+    "who": "TIA",
+    "voice": "af_sky",
+    "speed": 1.08,
+    "text": "My biscuits?",
+    "pauseAfter": 0.9
+  },
+  {
+    "id": "l27_rohan",
+    "who": "ROHAN",
+    "voice": "am_adam",
+    "speed": 1.0,
+    "text": "Okay. We re-enact the crime. Jarvo, lights.",
+    "pauseAfter": 0.5
+  },
+  {
+    "id": "l28_jarvo",
+    "who": "JARVO",
+    "voice": "bm_lewis",
+    "speed": 0.88,
+    "text": "Did you say: flights? Searching flights to Goa.",
+    "pauseAfter": 0.5
+  },
+  {
+    "id": "l29_rohan",
+    "who": "ROHAN",
+    "voice": "am_adam",
+    "speed": 1.0,
+    "text": "Lights!",
+    "pauseAfter": 0.4
+  },
+  {
+    "id": "l30_jarvo",
+    "who": "JARVO",
+    "voice": "bm_lewis",
+    "speed": 0.88,
+    "text": "Lights off.",
+    "pauseAfter": 1.0
+  },
+  {
+    "id": "l31_max",
+    "who": "MAX",
+    "voice": "am_puck",
+    "speed": 0.95,
+    "text": "Oh, nice.",
+    "pauseAfter": 0.8
+  },
+  {
+    "id": "l32_tia",
+    "who": "TIA",
+    "voice": "af_sky",
+    "speed": 1.08,
+    "text": "I'm manifesting the milk back.",
+    "pauseAfter": 0.5
+  },
+  {
+    "id": "l33_priya",
+    "who": "PRIYA",
+    "voice": "bf_emma",
+    "speed": 0.98,
+    "text": "Manifest the lights first.",
+    "pauseAfter": 0.7
+  },
+  {
+    "id": "l34_jarvo",
+    "who": "JARVO",
+    "voice": "bm_lewis",
+    "speed": 0.88,
+    "text": "Flights booked. Two tickets. Goa.",
+    "pauseAfter": 0.6
+  },
+  {
+    "id": "l35_priya",
+    "who": "PRIYA",
+    "voice": "bf_emma",
+    "speed": 0.98,
+    "text": "Adding Goa to the bill.",
+    "pauseAfter": 0.6
+  },
+  {
+    "id": "l36_rohan",
+    "who": "ROHAN",
+    "voice": "am_adam",
+    "speed": 1.0,
+    "text": "I just wanted milk.",
+    "pauseAfter": 1.0
+  },
+  {
+    "id": "l37_batra",
+    "who": "BATRA",
+    "voice": "am_onyx",
+    "speed": 0.92,
+    "text": "I heard the word fridge. New appliance means new rent.",
+    "pauseAfter": 0.6
+  },
+  {
+    "id": "l38_rohan",
+    "who": "ROHAN",
+    "voice": "am_adam",
+    "speed": 1.0,
+    "text": "We didn't order a\u2014",
+    "pauseAfter": 0.2
+  },
+  {
+    "id": "l39_jarvo",
+    "who": "JARVO",
+    "voice": "bm_lewis",
+    "speed": 0.88,
+    "text": "Did you say: two fridges?",
+    "pauseAfter": 0.4
+  },
+  {
+    "id": "l40_batra",
+    "who": "BATRA",
+    "voice": "am_onyx",
+    "speed": 0.92,
+    "text": "Two fridges. Plus one thousand.",
+    "pauseAfter": 0.6
+  },
+  {
+    "id": "l41_priya",
+    "who": "PRIYA",
+    "voice": "bf_emma",
+    "speed": 0.98,
+    "text": "Nobody say anything.",
+    "pauseAfter": 0.5
+  },
+  {
+    "id": "l42_jarvo",
+    "who": "JARVO",
+    "voice": "bm_lewis",
+    "speed": 0.88,
+    "text": "Did you say: anything? Ordering anything.",
+    "pauseAfter": 0.9
+  },
+  {
+    "id": "l43_benny",
+    "who": "BENNY",
+    "voice": "am_echo",
+    "speed": 1.05,
+    "text": "Fridge for... Tia.",
+    "pauseAfter": 0.5
+  },
+  {
+    "id": "l44_tia",
+    "who": "TIA",
+    "voice": "af_sky",
+    "speed": 1.08,
+    "text": "I didn't order a fridge.",
+    "pauseAfter": 0.4
+  },
+  {
+    "id": "l45_benny",
+    "who": "BENNY",
+    "voice": "am_echo",
+    "speed": 1.05,
+    "text": "It says Tia.",
+    "pauseAfter": 0.4
+  },
+  {
+    "id": "l46_tia",
+    "who": "TIA",
+    "voice": "af_sky",
+    "speed": 1.08,
+    "text": "Everything says Tia.",
+    "pauseAfter": 0.4
+  },
+  {
+    "id": "l47_benny",
+    "who": "BENNY",
+    "voice": "am_echo",
+    "speed": 1.05,
+    "text": "Sign here.",
+    "pauseAfter": 3.2
+  },
+  {
+    "id": "l48_rohan",
+    "who": "ROHAN",
+    "voice": "am_adam",
+    "speed": 1.0,
+    "text": "That's... that's the milk.",
+    "pauseAfter": 0.8
+  },
+  {
+    "id": "l49_max",
+    "who": "MAX",
+    "voice": "am_puck",
+    "speed": 0.95,
+    "text": "I'll go to the gym tomorrow.",
+    "pauseAfter": 0.9
+  },
+  {
+    "id": "l50_priya",
+    "who": "PRIYA",
+    "voice": "bf_emma",
+    "speed": 0.98,
+    "text": "Milk: solved. Cost: one fridge.",
+    "pauseAfter": 0.6
+  },
+  {
+    "id": "l51_kapoor",
+    "who": "KAPOOR",
+    "voice": "bf_alice",
+    "speed": 0.95,
+    "text": "I'll tell everyone.",
+    "pauseAfter": 0.5
+  },
+  {
+    "id": "l52_batra",
+    "who": "BATRA",
+    "voice": "am_onyx",
+    "speed": 0.92,
+    "text": "Plus two hundred for the drama.",
+    "pauseAfter": 0.5
+  },
+  {
+    "id": "l53_jarvo",
+    "who": "JARVO",
+    "voice": "bm_lewis",
+    "speed": 0.88,
+    "text": "Did you say: drama? Playing drama.",
+    "pauseAfter": 1.0
+  },
+  {
+    "id": "l54_priya",
+    "who": "PRIYA",
+    "voice": "bf_emma",
+    "speed": 0.98,
+    "text": "I hate it here.",
+    "pauseAfter": 0.6
+  },
+  {
+    "id": "l55_tia",
+    "who": "TIA",
+    "voice": "af_sky",
+    "speed": 1.08,
+    "text": "Already posted.",
+    "pauseAfter": 0.5
+  }
+]

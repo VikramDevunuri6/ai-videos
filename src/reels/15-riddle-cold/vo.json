@@ -1,0 +1,272 @@
+{
+  "voice": "kokoro:am_michael",
+  "speed": 1.0,
+  "duration": 20.094,
+  "lines": [
+    {
+      "id": "l01_pat",
+      "text": "What can you catch, but never throw?",
+      "start": 1.8,
+      "end": 3.713,
+      "words": [
+        {
+          "w": "What",
+          "start": 1.8,
+          "end": 1.907
+        },
+        {
+          "w": "can",
+          "start": 1.907,
+          "end": 2.032
+        },
+        {
+          "w": "you",
+          "start": 2.032,
+          "end": 2.195
+        },
+        {
+          "w": "catch,",
+          "start": 2.195,
+          "end": 2.62
+        },
+        {
+          "w": "but",
+          "start": 2.62,
+          "end": 2.782
+        },
+        {
+          "w": "never",
+          "start": 2.782,
+          "end": 3.157
+        },
+        {
+          "w": "throw?",
+          "start": 3.157,
+          "end": 3.713
+        }
+      ]
+    },
+    {
+      "id": "l02_benny",
+      "text": "This box.",
+      "start": 4.313,
+      "end": 4.939,
+      "words": [
+        {
+          "w": "This",
+          "start": 4.313,
+          "end": 4.426
+        },
+        {
+          "w": "box.",
+          "start": 4.426,
+          "end": 4.939
+        }
+      ]
+    },
+    {
+      "id": "l03_pat",
+      "text": "A cold.",
+      "start": 5.539,
+      "end": 6.342,
+      "words": [
+        {
+          "w": "A",
+          "start": 5.55,
+          "end": 5.675
+        },
+        {
+          "w": "cold.",
+          "start": 5.675,
+          "end": 6.342
+        }
+      ]
+    },
+    {
+      "id": "l04_benny",
+      "text": "The box is cold.",
+      "start": 6.942,
+      "end": 7.846,
+      "words": [
+        {
+          "w": "The",
+          "start": 6.942,
+          "end": 6.948
+        },
+        {
+          "w": "box",
+          "start": 6.948,
+          "end": 7.236
+        },
+        {
+          "w": "is",
+          "start": 7.236,
+          "end": 7.373
+        },
+        {
+          "w": "cold.",
+          "start": 7.373,
+          "end": 7.846
+        }
+      ]
+    },
+    {
+      "id": "l05_pat",
+      "text": "What's in the box.",
+      "start": 8.446,
+      "end": 9.566,
+      "words": [
+        {
+          "w": "What's",
+          "start": 8.456,
+          "end": 8.731
+        },
+        {
+          "w": "in",
+          "start": 8.731,
+          "end": 8.844
+        },
+        {
+          "w": "the",
+          "start": 8.844,
+          "end": 8.969
+        },
+        {
+          "w": "box.",
+          "start": 8.969,
+          "end": 9.566
+        }
+      ]
+    },
+    {
+      "id": "l06_benny",
+      "text": "A cold.",
+      "start": 10.166,
+      "end": 10.71,
+      "words": [
+        {
+          "w": "A",
+          "start": 10.166,
+          "end": 10.194
+        },
+        {
+          "w": "cold.",
+          "start": 10.194,
+          "end": 10.71
+        }
+      ]
+    },
+    {
+      "id": "l07_pat",
+      "text": "Open it.",
+      "start": 11.61,
+      "end": 12.292,
+      "words": [
+        {
+          "w": "Open",
+          "start": 11.623,
+          "end": 12.135
+        },
+        {
+          "w": "it.",
+          "start": 12.135,
+          "end": 12.292
+        }
+      ]
+    },
+    {
+      "id": "l08_pat",
+      "text": "It's empty.",
+      "start": 13.692,
+      "end": 14.495,
+      "words": [
+        {
+          "w": "It's",
+          "start": 13.692,
+          "end": 13.894
+        },
+        {
+          "w": "empty.",
+          "start": 13.894,
+          "end": 14.495
+        }
+      ]
+    },
+    {
+      "id": "l09_benny",
+      "text": "It was a cold. It's gone now.",
+      "start": 15.095,
+      "end": 16.384,
+      "words": [
+        {
+          "w": "It",
+          "start": 15.095,
+          "end": 15.108
+        },
+        {
+          "w": "was",
+          "start": 15.108,
+          "end": 15.208
+        },
+        {
+          "w": "a",
+          "start": 15.208,
+          "end": 15.27
+        },
+        {
+          "w": "cold.",
+          "start": 15.27,
+          "end": 15.658
+        },
+        {
+          "w": "It's",
+          "start": 15.658,
+          "end": 15.795
+        },
+        {
+          "w": "gone",
+          "start": 15.795,
+          "end": 16.045
+        },
+        {
+          "w": "now.",
+          "start": 16.045,
+          "end": 16.384
+        }
+      ]
+    },
+    {
+      "id": "l10_pat",
+      "text": "Dispatch. The cold has escaped.",
+      "start": 17.284,
+      "end": 19.294,
+      "words": [
+        {
+          "w": "Dispatch.",
+          "start": 17.284,
+          "end": 17.889
+        },
+        {
+          "w": "The",
+          "start": 17.889,
+          "end": 18.002
+        },
+        {
+          "w": "cold",
+          "start": 18.002,
+          "end": 18.364
+        },
+        {
+          "w": "has",
+          "start": 18.364,
+          "end": 18.552
+        },
+        {
+          "w": "escaped.",
+          "start": 18.552,
+          "end": 19.294
+        }
+      ]
+    }
+  ]
+}

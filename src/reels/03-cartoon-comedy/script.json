@@ -1,0 +1,10 @@
+[
+  { "id": "hook",   "voice": "am_puck",    "text": "Dad, I need a new phone. Mine is ancient.", "pauseAfter": 0.5 },
+  { "id": "drawer", "voice": "am_michael", "text": "Ancient? Hold on.", "pauseAfter": 0.9 },
+  { "id": "brick",  "voice": "am_michael", "text": "Two thousand nine. Eleven percent battery. Still works.", "pauseAfter": 0.5 },
+  { "id": "drop",   "voice": "am_michael", "text": "Watch this.", "pauseAfter": 0.9 },
+  { "id": "fine",   "voice": "am_michael", "text": "Not a scratch.", "pauseAfter": 0.5 },
+  { "id": "sneeze", "voice": "am_puck",    "text": "Ah... ah... ACHOO!", "pauseAfter": 0.7 },
+  { "id": "price",  "voice": "am_michael", "text": "Eleven hundred dollars. Bless you.", "pauseAfter": 0.6 },
+  { "id": "mom",    "voice": "af_sarah",   "text": "Both of you. Dinner. And bring the brick.", "pauseAfter": 0.4 }
+]

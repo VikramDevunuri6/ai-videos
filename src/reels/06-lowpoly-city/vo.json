@@ -1,0 +1,626 @@
+{
+  "voice": "kokoro:bf_emma",
+  "speed": 1.0,
+  "duration": 34.548,
+  "lines": [
+    {
+      "id": "hook",
+      "text": "You ordered it at midnight. It's at your door by nine. Here's how.",
+      "start": 0.25,
+      "end": 3.319,
+      "words": [
+        {
+          "w": "You",
+          "start": 0.25,
+          "end": 0.337
+        },
+        {
+          "w": "ordered",
+          "start": 0.337,
+          "end": 0.625
+        },
+        {
+          "w": "it",
+          "start": 0.625,
+          "end": 0.724
+        },
+        {
+          "w": "at",
+          "start": 0.724,
+          "end": 0.812
+        },
+        {
+          "w": "midnight.",
+          "start": 0.812,
+          "end": 1.512
+        },
+        {
+          "w": "It's",
+          "start": 1.512,
+          "end": 1.649
+        },
+        {
+          "w": "at",
+          "start": 1.649,
+          "end": 1.737
+        },
+        {
+          "w": "your",
+          "start": 1.737,
+          "end": 1.912
+        },
+        {
+          "w": "door",
+          "start": 1.912,
+          "end": 2.112
+        },
+        {
+          "w": "by",
+          "start": 2.112,
+          "end": 2.287
+        },
+        {
+          "w": "nine.",
+          "start": 2.287,
+          "end": 2.662
+        },
+        {
+          "w": "Here's",
+          "start": 2.662,
+          "end": 2.962
+        },
+        {
+          "w": "how.",
+          "start": 2.962,
+          "end": 3.319
+        }
+      ]
+    },
+    {
+      "id": "order",
+      "text": "Eleven fifty-nine. Your thumb hits buy. The order leaves your phone before you leave your bed.",
+      "start": 3.819,
+      "end": 8.698,
+      "words": [
+        {
+          "w": "Eleven",
+          "start": 3.819,
+          "end": 4.203
+        },
+        {
+          "w": "fifty-nine.",
+          "start": 4.203,
+          "end": 5.053
+        },
+        {
+          "w": "Your",
+          "start": 5.053,
+          "end": 5.24
+        },
+        {
+          "w": "thumb",
+          "start": 5.24,
+          "end": 5.478
+        },
+        {
+          "w": "hits",
+          "start": 5.478,
+          "end": 5.753
+        },
+        {
+          "w": "buy.",
+          "start": 5.753,
+          "end": 6.378
+        },
+        {
+          "w": "The",
+          "start": 6.378,
+          "end": 6.528
+        },
+        {
+          "w": "order",
+          "start": 6.528,
+          "end": 6.803
+        },
+        {
+          "w": "leaves",
+          "start": 6.803,
+          "end": 7.065
+        },
+        {
+          "w": "your",
+          "start": 7.065,
+          "end": 7.203
+        },
+        {
+          "w": "phone",
+          "start": 7.203,
+          "end": 7.528
+        },
+        {
+          "w": "before",
+          "start": 7.528,
+          "end": 7.853
+        },
+        {
+          "w": "you",
+          "start": 7.853,
+          "end": 7.978
+        },
+        {
+          "w": "leave",
+          "start": 7.978,
+          "end": 8.19
+        },
+        {
+          "w": "your",
+          "start": 8.19,
+          "end": 8.303
+        },
+        {
+          "w": "bed.",
+          "start": 8.303,
+          "end": 8.698
+        }
+      ]
+    },
+    {
+      "id": "warehouse",
+      "text": "On the edge of town, a warehouse robot picks your package.",
+      "start": 9.198,
+      "end": 12.144,
+      "words": [
+        {
+          "w": "On",
+          "start": 9.198,
+          "end": 9.258
+        },
+        {
+          "w": "the",
+          "start": 9.258,
+          "end": 9.395
+        },
+        {
+          "w": "edge",
+          "start": 9.395,
+          "end": 9.608
+        },
+        {
+          "w": "of",
+          "start": 9.608,
+          "end": 9.695
+        },
+        {
+          "w": "town,",
+          "start": 9.695,
+          "end": 10.195
+        },
+        {
+          "w": "a",
+          "start": 10.195,
+          "end": 10.295
+        },
+        {
+          "w": "warehouse",
+          "start": 10.295,
+          "end": 10.795
+        },
+        {
+          "w": "robot",
+          "start": 10.795,
+          "end": 11.22
+        },
+        {
+          "w": "picks",
+          "start": 11.22,
+          "end": 11.458
+        },
+        {
+          "w": "your",
+          "start": 11.458,
+          "end": 11.57
+        },
+        {
+          "w": "package.",
+          "start": 11.57,
+          "end": 12.144
+        }
+      ]
+    },
+    {
+      "id": "oops",
+      "text": "Wrong one. Puts it back. Grabs the right one. Nobody saw.",
+      "start": 12.444,
+      "end": 15.531,
+      "words": [
+        {
+          "w": "Wrong",
+          "start": 12.444,
+          "end": 12.688
+        },
+        {
+          "w": "one.",
+          "start": 12.688,
+          "end": 12.938
+        },
+        {
+          "w": "Puts",
+          "start": 12.938,
+          "end": 13.15
+        },
+        {
+          "w": "it",
+          "start": 13.15,
+          "end": 13.238
+        },
+        {
+          "w": "back.",
+          "start": 13.238,
+          "end": 13.863
+        },
+        {
+          "w": "Grabs",
+          "start": 13.863,
+          "end": 14.175
+        },
+        {
+          "w": "the",
+          "start": 14.175,
+          "end": 14.263
+        },
+        {
+          "w": "right",
+          "start": 14.263,
+          "end": 14.538
+        },
+        {
+          "w": "one.",
+          "start": 14.538,
+          "end": 14.788
+        },
+        {
+          "w": "Nobody",
+          "start": 14.788,
+          "end": 15.125
+        },
+        {
+          "w": "saw.",
+          "start": 15.125,
+          "end": 15.531
+        }
+      ]
+    },
+    {
+      "id": "hub",
+      "text": "At the sorting hub, parcels race down conveyors like a highway with no speed limit.",
+      "start": 16.031,
+      "end": 20.481,
+      "words": [
+        {
+          "w": "At",
+          "start": 16.031,
+          "end": 16.086
+        },
+        {
+          "w": "the",
+          "start": 16.086,
+          "end": 16.174
+        },
+        {
+          "w": "sorting",
+          "start": 16.174,
+          "end": 16.574
+        },
+        {
+          "w": "hub,",
+          "start": 16.574,
+          "end": 17.074
+        },
+        {
+          "w": "parcels",
+          "start": 17.074,
+          "end": 17.549
+        },
+        {
+          "w": "race",
+          "start": 17.549,
+          "end": 17.849
+        },
+        {
+          "w": "down",
+          "start": 17.849,
+          "end": 18.124
+        },
+        {
+          "w": "conveyors",
+          "start": 18.124,
+          "end": 18.686
+        },
+        {
+          "w": "like",
+          "start": 18.686,
+          "end": 18.836
+        },
+        {
+          "w": "a",
+          "start": 18.836,
+          "end": 18.899
+        },
+        {
+          "w": "highway",
+          "start": 18.899,
+          "end": 19.324
+        },
+        {
+          "w": "with",
+          "start": 19.324,
+          "end": 19.499
+        },
+        {
+          "w": "no",
+          "start": 19.499,
+          "end": 19.699
+        },
+        {
+          "w": "speed",
+          "start": 19.699,
+          "end": 20.074
+        },
+        {
+          "w": "limit.",
+          "start": 20.074,
+          "end": 20.481
+        }
+      ]
+    },
+    {
+      "id": "van",
+      "text": "Your van takes the one road into town. So does every other van.",
+      "start": 20.981,
+      "end": 24.501,
+      "words": [
+        {
+          "w": "Your",
+          "start": 20.981,
+          "end": 21.119
+        },
+        {
+          "w": "van",
+          "start": 21.119,
+          "end": 21.394
+        },
+        {
+          "w": "takes",
+          "start": 21.394,
+          "end": 21.694
+        },
+        {
+          "w": "the",
+          "start": 21.694,
+          "end": 21.794
+        },
+        {
+          "w": "one",
+          "start": 21.794,
+          "end": 22.019
+        },
+        {
+          "w": "road",
+          "start": 22.019,
+          "end": 22.256
+        },
+        {
+          "w": "into",
+          "start": 22.256,
+          "end": 22.469
+        },
+        {
+          "w": "town.",
+          "start": 22.469,
+          "end": 23.181
+        },
+        {
+          "w": "So",
+          "start": 23.181,
+          "end": 23.394
+        },
+        {
+          "w": "does",
+          "start": 23.394,
+          "end": 23.594
+        },
+        {
+          "w": "every",
+          "start": 23.594,
+          "end": 23.856
+        },
+        {
+          "w": "other",
+          "start": 23.856,
+          "end": 24.094
+        },
+        {
+          "w": "van.",
+          "start": 24.094,
+          "end": 24.501
+        }
+      ]
+    },
+    {
+      "id": "door",
+      "text": "Nine A.M. The rider rings your bell at the exact second you step into the shower.",
+      "start": 25.001,
+      "end": 29.022,
+      "words": [
+        {
+          "w": "Nine",
+          "start": 25.001,
+          "end": 25.297
+        },
+        {
+          "w": "A.M.",
+          "start": 25.297,
+          "end": 25.922
+        },
+        {
+          "w": "The",
+          "start": 25.922,
+          "end": 26.022
+        },
+        {
+          "w": "rider",
+          "start": 26.022,
+          "end": 26.347
+        },
+        {
+          "w": "rings",
+          "start": 26.347,
+          "end": 26.61
+        },
+        {
+          "w": "your",
+          "start": 26.61,
+          "end": 26.722
+        },
+        {
+          "w": "bell",
+          "start": 26.722,
+          "end": 26.985
+        },
+        {
+          "w": "at",
+          "start": 26.985,
+          "end": 27.06
+        },
+        {
+          "w": "the",
+          "start": 27.06,
+          "end": 27.172
+        },
+        {
+          "w": "exact",
+          "start": 27.172,
+          "end": 27.572
+        },
+        {
+          "w": "second",
+          "start": 27.572,
+          "end": 27.935
+        },
+        {
+          "w": "you",
+          "start": 27.935,
+          "end": 28.047
+        },
+        {
+          "w": "step",
+          "start": 28.047,
+          "end": 28.31
+        },
+        {
+          "w": "into",
+          "start": 28.31,
+          "end": 28.51
+        },
+        {
+          "w": "the",
+          "start": 28.51,
+          "end": 28.61
+        },
+        {
+          "w": "shower.",
+          "start": 28.61,
+          "end": 29.022
+        }
+      ]
+    },
+    {
+      "id": "punch",
+      "text": "It crossed the whole city in nine hours. You couldn't cross the bathroom in nine seconds.",
+      "start": 29.622,
+      "end": 33.948,
+      "words": [
+        {
+          "w": "It",
+          "start": 29.622,
+          "end": 29.693
+        },
+        {
+          "w": "crossed",
+          "start": 29.693,
+          "end": 29.981
+        },
+        {
+          "w": "the",
+          "start": 29.981,
+          "end": 30.068
+        },
+        {
+          "w": "whole",
+          "start": 30.068,
+          "end": 30.318
+        },
+        {
+          "w": "city",
+          "start": 30.318,
+          "end": 30.593
+        },
+        {
+          "w": "in",
+          "start": 30.593,
+          "end": 30.718
+        },
+        {
+          "w": "nine",
+          "start": 30.718,
+          "end": 30.993
+        },
+        {
+          "w": "hours.",
+          "start": 30.993,
+          "end": 31.793
+        },
+        {
+          "w": "You",
+          "start": 31.793,
+          "end": 31.943
+        },
+        {
+          "w": "couldn't",
+          "start": 31.943,
+          "end": 32.168
+        },
+        {
+          "w": "cross",
+          "start": 32.168,
+          "end": 32.443
+        },
+        {
+          "w": "the",
+          "start": 32.443,
+          "end": 32.543
+        },
+        {
+          "w": "bathroom",
+          "start": 32.543,
+          "end": 33.031
+        },
+        {
+          "w": "in",
+          "start": 33.031,
+          "end": 33.118
+        },
+        {
+          "w": "nine",
+          "start": 33.118,
+          "end": 33.368
+        },
+        {
+          "w": "seconds.",
+          "start": 33.368,
+          "end": 33.948
+        }
+      ]
+    }
+  ]
+}

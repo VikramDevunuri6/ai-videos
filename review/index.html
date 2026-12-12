@@ -1,0 +1,214 @@
+<title>Reel Review</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&display=swap">
+<style>
+/* Layout: a 9:16 player on the left, a note rail on the right; stacks on phones. */
+:root {
+  --bg: #f6f4ef; --panel: #ffffff; --fg: #17161a; --muted: #6d6a66; --line: #e3dfd6;
+  --accent: #c7791a; --accent-fg: #ffffff; --accent-soft: #f6e8d3; --danger: #b4443a;
+  --display: "Space Grotesk", "Helvetica Neue", Arial, sans-serif;
+  --body: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #121214; --panel: #1b1b1f; --fg: #f1efea; --muted: #9b978f; --line: #2c2c32;
+  --accent: #ffb347; --accent-fg: #1a1206; --accent-soft: #2b2316; --danger: #ff7b6e; color-scheme: dark;
+} }
+:root[data-theme="dark"] {
+  --bg: #121214; --panel: #1b1b1f; --fg: #f1efea; --muted: #9b978f; --line: #2c2c32;
+  --accent: #ffb347; --accent-fg: #1a1206; --accent-soft: #2b2316; --danger: #ff7b6e; color-scheme: dark;
+}
+html, body { height: 100%; }
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 15px; line-height: 1.45; }
+.app { max-width: 1180px; margin: 0 auto; padding-block: 20px 40px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); }
+header { display: flex; flex-wrap: wrap; align-items: baseline; gap: 10px 20px; margin-bottom: 18px; }
+h1 { font-family: var(--display); font-size: 26px; font-weight: 700; margin: 0; letter-spacing: -0.01em; }
+.sub { color: var(--muted); font-size: 14px; }
+.versions { display: flex; gap: 8px; flex-wrap: wrap; margin-left: auto; }
+.vtab { font: 500 13px var(--body); border: 1px solid var(--line); background: var(--panel); color: var(--fg);
+  border-radius: 999px; padding: 6px 12px; cursor: pointer; display: inline-flex; gap: 8px; align-items: center; }
+.vtab[aria-pressed="true"] { border-color: var(--accent); background: var(--accent-soft); }
+.vtab .n { font-variant-numeric: tabular-nums; color: var(--muted); }
+main { display: grid; grid-template-columns: minmax(260px, 420px) minmax(0, 1fr); gap: 24px; align-items: start; }
+@media (max-width: 760px) { main { grid-template-columns: 1fr; } }
+.frame { aspect-ratio: 9 / 16; max-width: 100%; max-height: 82vh; margin: 0 auto; background: #000; border-radius: 14px; overflow: hidden;
+  box-shadow: 0 20px 50px rgba(0,0,0,0.25); position: relative; }
+.frame video { width: 100%; height: 100%; display: block; object-fit: contain; background: #000; }
+.frame .empty { position: absolute; inset: 0; display: grid; place-items: center; color: #bbb; font-size: 14px; padding: 24px; text-align: center; }
+.scrub { display: flex; align-items: center; gap: 10px; margin-top: 10px; font-variant-numeric: tabular-nums; font-size: 13px; color: var(--muted); }
+.scrub input[type=range] { flex: 1; accent-color: var(--accent); }
+.rail { display: flex; flex-direction: column; gap: 16px; min-width: 0; }
+.composer { background: var(--panel); border: 1px solid var(--line); border-radius: 12px; padding: 14px; display: grid; gap: 10px; }
+.composer .row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+.at { font-family: var(--display); font-weight: 700; font-size: 20px; font-variant-numeric: tabular-nums; }
+.hint { color: var(--muted); font-size: 13px; }
+textarea { width: 100%; box-sizing: border-box; min-height: 74px; resize: vertical; border: 1px solid var(--line); border-radius: 8px;
+  padding: 10px; font: 400 15px var(--body); background: var(--bg); color: var(--fg); }
+textarea:focus, button:focus-visible, input:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.btn { font: 600 14px var(--body); border-radius: 8px; padding: 9px 14px; border: 1px solid var(--line); background: var(--panel); color: var(--fg); cursor: pointer; }
+.btn.primary { background: var(--accent); color: var(--accent-fg); border-color: var(--accent); }
+.btn:disabled { opacity: 0.5; cursor: default; }
+.list { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; }
+.note { background: var(--panel); border: 1px solid var(--line); border-radius: 10px; padding: 10px 12px; display: grid;
+  grid-template-columns: auto 1fr auto; gap: 10px; align-items: start; }
+.note.done { opacity: 0.55; }
+.note .t { font-family: var(--display); font-weight: 700; font-variant-numeric: tabular-nums; color: var(--accent); background: none;
+  border: 0; padding: 2px 0; cursor: pointer; font-size: 15px; }
+.note .text { white-space: pre-wrap; overflow-wrap: anywhere; min-width: 0; }
+.note .meta { color: var(--muted); font-size: 12px; margin-top: 4px; }
+.note .acts { display: flex; gap: 6px; }
+.icon { border: 0; background: none; color: var(--muted); cursor: pointer; font-size: 14px; padding: 2px 6px; border-radius: 6px; }
+.icon:hover { background: var(--accent-soft); color: var(--fg); }
+.icon.del:hover { color: var(--danger); }
+.status { color: var(--muted); font-size: 13px; min-height: 1.4em; }
+.count { font-family: var(--display); font-weight: 500; color: var(--muted); font-size: 14px; }
+@media (prefers-reduced-motion: no-preference) { .note { transition: opacity .2s; } }
+</style>
+
+<div class="app">
+  <header>
+    <h1>Reel Review</h1>
+    <span class="sub">Pick a reel, pause on a moment, write the note; it pins to that second.</span>
+    <nav class="versions" id="versions" aria-label="Reels and versions"></nav>
+  </header>
+  <main>
+    <section>
+      <div class="frame">
+        <video id="video" playsinline preload="metadata" controls></video>
+        <div class="empty" id="empty">Loading the reel…</div>
+      </div>
+      <div class="scrub">
+        <span id="cur">0:00.0</span>
+        <input type="range" id="scrubber" min="0" max="15" step="0.033" value="0" aria-label="Scrub">
+        <span id="dur">0:00.0</span>
+      </div>
+    </section>
+    <aside class="rail">
+      <form class="composer" id="composer">
+        <div class="row">
+          <span class="hint">Note at</span>
+          <span class="at" id="at">0:00.0</span>
+          <button type="button" class="btn" id="pause">Pause here</button>
+        </div>
+        <textarea id="text" placeholder="e.g. make the lamp warmer here, hold the headline longer"></textarea>
+        <div class="row">
+          <button type="submit" class="btn primary" id="add">Add note</button>
+          <span class="hint">Enter adds, Shift+Enter for a new line.</span>
+        </div>
+      </form>
+      <div class="row" style="display:flex;justify-content:space-between;align-items:baseline">
+        <span class="count" id="count">No notes yet</span>
+        <span class="hint">Click a time to jump back to it.</span>
+      </div>
+      <ol class="list" id="list"></ol>
+      <p class="status" id="status"></p>
+    </aside>
+  </main>
+</div>
+
+<script>
+(function () {
+  const $ = (id) => document.getElementById(id);
+  const video = $("video"), scrubber = $("scrubber"), list = $("list"), status = $("status");
+  const fmt = (s) => { s = Math.max(0, s || 0); const m = Math.floor(s / 60), r = s - m * 60; return m + ":" + (r < 10 ? "0" : "") + r.toFixed(1); };
+  const setStatus = (t) => { status.textContent = t || ""; };
+
+  let versions = [], notes = [], current = null, db = null;
+  try { current = localStorage.getItem("reel-review:version"); } catch (e) {}
+
+  // ---- player wiring ----
+  video.addEventListener("loadedmetadata", () => { scrubber.max = video.duration || 15; $("dur").textContent = fmt(video.duration); $("empty").hidden = true; });
+  video.addEventListener("timeupdate", () => { if (!scrubbing) scrubber.value = video.currentTime; $("cur").textContent = fmt(video.currentTime); $("at").textContent = fmt(video.currentTime); });
+  video.addEventListener("error", () => { $("empty").hidden = false; $("empty").textContent = "The video for this version did not load."; });
+  let scrubbing = false;
+  scrubber.addEventListener("input", () => { scrubbing = true; video.pause(); video.currentTime = +scrubber.value; $("cur").textContent = fmt(+scrubber.value); $("at").textContent = fmt(+scrubber.value); });
+  scrubber.addEventListener("change", () => { scrubbing = false; });
+  $("pause").addEventListener("click", () => { video.pause(); $("text").focus(); });
+  const seek = (t) => { video.pause(); video.currentTime = t; $("at").textContent = fmt(t); };
+
+  // ---- versions ----
+  function renderVersions() {
+    const nav = $("versions"); nav.textContent = "";
+    if (!versions.length) { $("empty").textContent = db ? "No version uploaded yet." : "Sign in to claude.ai to load the reel."; return; }
+    if (!current || !versions.some(v => v.id === current)) current = versions[versions.length - 1].id;
+    versions.forEach(v => {
+      const b = document.createElement("button"); b.className = "vtab"; b.type = "button";
+      b.setAttribute("aria-pressed", String(v.id === current));
+      const n = notes.filter(x => x.version === v.id).length;
+      b.textContent = v.label || v.id;
+      const c = document.createElement("span"); c.className = "n"; c.textContent = n ? n + (n === 1 ? " note" : " notes") : "";
+      b.appendChild(c);
+      b.addEventListener("click", () => { current = v.id; try { localStorage.setItem("reel-review:version", current); } catch (e) {} renderVersions(); renderNotes(); });
+      nav.appendChild(b);
+    });
+    const v = versions.find(x => x.id === current);
+    const src = v && v.assetId ? "/_blob/" + v.assetId : "";
+    if (video.getAttribute("data-src") !== src) { video.setAttribute("data-src", src); video.src = src; $("empty").hidden = false; $("empty").textContent = "Loading " + (v.label || v.id) + "…"; }
+  }
+
+  // ---- notes ----
+  function renderNotes() {
+    const mine = notes.filter(n => n.version === current).sort((a, b) => a.t - b.t);
+    list.textContent = "";
+    const open = mine.filter(n => !n.done).length;
+    $("count").textContent = mine.length ? (mine.length + (mine.length === 1 ? " note" : " notes") + (open !== mine.length ? ", " + open + " open" : "")) : "No notes yet";
+    mine.forEach(n => {
+      const li = document.createElement("li"); li.className = "note" + (n.done ? " done" : "");
+      const t = document.createElement("button"); t.className = "t"; t.type = "button"; t.textContent = fmt(n.t); t.title = "Jump to this moment";
+      t.addEventListener("click", () => seek(n.t));
+      const body = document.createElement("div"); body.className = "text"; body.textContent = n.text;
+      const meta = document.createElement("div"); meta.className = "meta"; meta.textContent = n.done ? "done" : "";
+      body.appendChild(meta);
+      const acts = document.createElement("div"); acts.className = "acts";
+      const dn = document.createElement("button"); dn.className = "icon"; dn.type = "button"; dn.textContent = n.done ? "↺" : "✓"; dn.title = n.done ? "Reopen" : "Mark done";
+      dn.addEventListener("click", () => db && db.doc("notes/" + n.id).update({ done: !n.done }).catch(e => setStatus("Could not update: " + e.code)));
+      const del = document.createElement("button"); del.className = "icon del"; del.type = "button"; del.textContent = "×"; del.title = "Delete note";
+      del.addEventListener("click", () => {
+        if (del.dataset.armed) { db && db.doc("notes/" + n.id).delete().catch(e => setStatus("Could not delete: " + e.code)); }
+        else { del.dataset.armed = "1"; del.textContent = "delete?"; setTimeout(() => { delete del.dataset.armed; del.textContent = "×"; }, 2500); }
+      });
+      acts.append(dn, del);
+      li.append(t, body, acts); list.appendChild(li);
+    });
+    renderVersionCounts();
+  }
+  function renderVersionCounts() {
+    document.querySelectorAll(".vtab").forEach((b, i) => { const v = versions[i]; if (!v) return; const n = notes.filter(x => x.version === v.id).length; b.querySelector(".n").textContent = n ? n + (n === 1 ? " note" : " notes") : ""; });
+  }
+
+  const ta = $("text");
+  ta.addEventListener("keydown", (e) => { if (e.key === "Enter" && !e.shiftKey) { e.preventDefault(); $("composer").requestSubmit(); } });
+  $("composer").addEventListener("submit", async (e) => {
+    e.preventDefault();
+    const text = ta.value.trim(); if (!text) { ta.focus(); return; }
+    if (!db) { setStatus("Sign in to claude.ai to save notes."); return; }
+    if (!current) { setStatus("No version to attach the note to."); return; }
+    video.pause();
+    const t = Math.round(video.currentTime * 10) / 10;
+    $("add").disabled = true;
+    try {
+      await db.collection("notes").add({ version: current, t, text, done: false, createdAt: new Date().toISOString() });
+      ta.value = ""; setStatus("Pinned at " + fmt(t) + ".");
+    } catch (err) { setStatus("Could not save: " + (err && err.code || "error")); }
+    $("add").disabled = false;
+  });
+
+  // ---- boot ----
+  async function start() {
+    const timer = setTimeout(() => { if (!versions.length) $("empty").textContent = "Still loading… if this stays, reload once."; }, 10000);
+    db = await window.claude.use("db");
+    if (!db) { clearTimeout(timer); renderVersions(); setStatus("Notes need a claude.ai sign-in."); return; }
+    db.collection("versions").orderBy("createdAt", "asc").onSnapshot((snap) => {
+      clearTimeout(timer);
+      versions = snap.docs.filter(d => d.exists).map(d => Object.assign({ id: d.id }, d.data()));
+      renderVersions(); renderNotes();
+    }, (err) => { clearTimeout(timer); setStatus("Could not load versions: " + err.code); });
+    db.collection("notes").orderBy("t", "asc").onSnapshot((snap) => {
+      notes = snap.docs.filter(d => d.exists).map(d => Object.assign({ id: d.id }, d.data()));
+      renderNotes();
+    }, (err) => setStatus("Could not load notes: " + err.code));
+  }
+  renderVersions();
+  if (window.claude && window.claude.use) start(); else { $("empty").textContent = "Open this page on claude.ai to load the reel."; }
+})();
+</script>

@@ -1,0 +1,90 @@
+[
+  {
+    "id": "l01_mia",
+    "who": "MIA",
+    "voice": "af_sky",
+    "speed": 1.05,
+    "text": "What has a neck, but no head?",
+    "pauseAfter": 0.6
+  },
+  {
+    "id": "l02_pat",
+    "who": "PAT",
+    "voice": "am_onyx",
+    "speed": 0.95,
+    "text": "That's a report, not a riddle.",
+    "pauseAfter": 0.6
+  },
+  {
+    "id": "l03_mia",
+    "who": "MIA",
+    "voice": "af_sky",
+    "speed": 1.05,
+    "text": "A bottle.",
+    "pauseAfter": 0.6
+  },
+  {
+    "id": "l04_pat",
+    "who": "PAT",
+    "voice": "am_onyx",
+    "speed": 0.95,
+    "text": "Where is the bottle.",
+    "pauseAfter": 0.6
+  },
+  {
+    "id": "l05_mia",
+    "who": "MIA",
+    "voice": "af_sky",
+    "speed": 1.05,
+    "text": "It's a riddle.",
+    "pauseAfter": 0.6
+  },
+  {
+    "id": "l06_pat",
+    "who": "PAT",
+    "voice": "am_onyx",
+    "speed": 0.95,
+    "text": "Where is the head.",
+    "pauseAfter": 0.6
+  },
+  {
+    "id": "l07_mia",
+    "who": "MIA",
+    "voice": "af_sky",
+    "speed": 1.05,
+    "text": "There is no head.",
+    "pauseAfter": 0.9
+  },
+  {
+    "id": "l08_pat",
+    "who": "PAT",
+    "voice": "am_onyx",
+    "speed": 0.95,
+    "text": "Then we have a situation.",
+    "pauseAfter": 0.9
+  },
+  {
+    "id": "l09_pat",
+    "who": "PAT",
+    "voice": "am_onyx",
+    "speed": 0.95,
+    "text": "Dispatch. Headless neck. Bottle involved.",
+    "pauseAfter": 0.9
+  },
+  {
+    "id": "l10_mia",
+    "who": "MIA",
+    "voice": "af_sky",
+    "speed": 1.05,
+    "text": "I'm eight.",
+    "pauseAfter": 0.8
+  },
+  {
+    "id": "l11_pat",
+    "who": "PAT",
+    "voice": "am_onyx",
+    "speed": 0.95,
+    "text": "Noted. Stay with the bottle.",
+    "pauseAfter": 0.5
+  }
+]

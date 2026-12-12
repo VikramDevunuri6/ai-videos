@@ -1,0 +1,257 @@
+{
+  "voice": "kokoro:am_michael",
+  "speed": 1.0,
+  "duration": 18.57,
+  "lines": [
+    {
+      "id": "down",
+      "text": "Dad, the wifi is down.",
+      "start": 0.25,
+      "end": 1.38,
+      "words": [
+        {
+          "w": "Dad,",
+          "start": 0.25,
+          "end": 0.43
+        },
+        {
+          "w": "the",
+          "start": 0.43,
+          "end": 0.505
+        },
+        {
+          "w": "wifi",
+          "start": 0.505,
+          "end": 0.792
+        },
+        {
+          "w": "is",
+          "start": 0.792,
+          "end": 0.942
+        },
+        {
+          "w": "down.",
+          "start": 0.942,
+          "end": 1.38
+        }
+      ]
+    },
+    {
+      "id": "offon",
+      "text": "Did you turn it off and on?",
+      "start": 1.98,
+      "end": 3.271,
+      "words": [
+        {
+          "w": "Did",
+          "start": 1.98,
+          "end": 2.06
+        },
+        {
+          "w": "you",
+          "start": 2.06,
+          "end": 2.222
+        },
+        {
+          "w": "turn",
+          "start": 2.222,
+          "end": 2.472
+        },
+        {
+          "w": "it",
+          "start": 2.472,
+          "end": 2.56
+        },
+        {
+          "w": "off",
+          "start": 2.56,
+          "end": 2.822
+        },
+        {
+          "w": "and",
+          "start": 2.822,
+          "end": 2.935
+        },
+        {
+          "w": "on?",
+          "start": 2.935,
+          "end": 3.271
+        }
+      ]
+    },
+    {
+      "id": "yes",
+      "text": "Yes.",
+      "start": 3.871,
+      "end": 4.312,
+      "words": [
+        {
+          "w": "Yes.",
+          "start": 3.871,
+          "end": 4.312
+        }
+      ]
+    },
+    {
+      "id": "again",
+      "text": "Turn it off again.",
+      "start": 5.112,
+      "end": 6.105,
+      "words": [
+        {
+          "w": "Turn",
+          "start": 5.112,
+          "end": 5.324
+        },
+        {
+          "w": "it",
+          "start": 5.324,
+          "end": 5.412
+        },
+        {
+          "w": "off",
+          "start": 5.412,
+          "end": 5.637
+        },
+        {
+          "w": "again.",
+          "start": 5.637,
+          "end": 6.105
+        }
+      ]
+    },
+    {
+      "id": "then",
+      "text": "And then?",
+      "start": 6.905,
+      "end": 7.464,
+      "words": [
+        {
+          "w": "And",
+          "start": 6.905,
+          "end": 7.001
+        },
+        {
+          "w": "then?",
+          "start": 7.001,
+          "end": 7.464
+        }
+      ]
+    },
+    {
+      "id": "leave",
+      "text": "Leave it off.",
+      "start": 8.164,
+      "end": 8.934,
+      "words": [
+        {
+          "w": "Leave",
+          "start": 8.181,
+          "end": 8.394
+        },
+        {
+          "w": "it",
+          "start": 8.394,
+          "end": 8.506
+        },
+        {
+          "w": "off.",
+          "start": 8.506,
+          "end": 8.934
+        }
+      ]
+    },
+    {
+      "id": "nowifi",
+      "text": "Then there's no wifi.",
+      "start": 10.134,
+      "end": 11.076,
+      "words": [
+        {
+          "w": "Then",
+          "start": 10.134,
+          "end": 10.19
+        },
+        {
+          "w": "there's",
+          "start": 10.19,
+          "end": 10.365
+        },
+        {
+          "w": "no",
+          "start": 10.365,
+          "end": 10.527
+        },
+        {
+          "w": "wifi.",
+          "start": 10.527,
+          "end": 11.076
+        }
+      ]
+    },
+    {
+      "id": "solved",
+      "text": "Exactly. Problem solved.",
+      "start": 11.776,
+      "end": 13.441,
+      "words": [
+        {
+          "w": "Exactly.",
+          "start": 11.776,
+          "end": 12.436
+        },
+        {
+          "w": "Problem",
+          "start": 12.436,
+          "end": 12.911
+        },
+        {
+          "w": "solved.",
+          "start": 12.911,
+          "end": 13.441
+        }
+      ]
+    },
+    {
+      "id": "welcome",
+      "text": "You're welcome.",
+      "start": 15.041,
+      "end": 15.822,
+      "words": [
+        {
+          "w": "You're",
+          "start": 15.041,
+          "end": 15.241
+        },
+        {
+          "w": "welcome.",
+          "start": 15.241,
+          "end": 15.822
+        }
+      ]
+    },
+    {
+      "id": "mom",
+      "text": "It was unplugged.",
+      "start": 16.822,
+      "end": 17.77,
+      "words": [
+        {
+          "w": "It",
+          "start": 16.822,
+          "end": 16.879
+        },
+        {
+          "w": "was",
+          "start": 16.879,
+          "end": 17.054
+        },
+        {
+          "w": "unplugged.",
+          "start": 17.054,
+          "end": 17.77
+        }
+      ]
+    }
+  ]
+}

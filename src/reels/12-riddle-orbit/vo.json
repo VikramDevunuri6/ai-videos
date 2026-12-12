@@ -1,0 +1,325 @@
+{
+  "voice": "kokoro:am_michael",
+  "speed": 1.0,
+  "duration": 22.591,
+  "lines": [
+    {
+      "id": "l01_sal",
+      "text": "What goes up and never comes down?",
+      "start": 1.8,
+      "end": 3.947,
+      "words": [
+        {
+          "w": "What",
+          "start": 1.8,
+          "end": 1.98
+        },
+        {
+          "w": "goes",
+          "start": 1.98,
+          "end": 2.292
+        },
+        {
+          "w": "up",
+          "start": 2.292,
+          "end": 2.567
+        },
+        {
+          "w": "and",
+          "start": 2.567,
+          "end": 2.755
+        },
+        {
+          "w": "never",
+          "start": 2.755,
+          "end": 3.13
+        },
+        {
+          "w": "comes",
+          "start": 3.13,
+          "end": 3.48
+        },
+        {
+          "w": "down?",
+          "start": 3.48,
+          "end": 3.947
+        }
+      ]
+    },
+    {
+      "id": "l02_nora",
+      "text": "Me.",
+      "start": 4.547,
+      "end": 4.866,
+      "words": [
+        {
+          "w": "Me.",
+          "start": 4.551,
+          "end": 4.866
+        }
+      ]
+    },
+    {
+      "id": "l03_sal",
+      "text": "Your age.",
+      "start": 5.566,
+      "end": 6.385,
+      "words": [
+        {
+          "w": "Your",
+          "start": 5.57,
+          "end": 5.832
+        },
+        {
+          "w": "age.",
+          "start": 5.832,
+          "end": 6.385
+        }
+      ]
+    },
+    {
+      "id": "l04_nora",
+      "text": "I'm in orbit, Sal.",
+      "start": 6.985,
+      "end": 7.94,
+      "words": [
+        {
+          "w": "I'm",
+          "start": 6.985,
+          "end": 7.09
+        },
+        {
+          "w": "in",
+          "start": 7.09,
+          "end": 7.202
+        },
+        {
+          "w": "orbit,",
+          "start": 7.202,
+          "end": 7.577
+        },
+        {
+          "w": "Sal.",
+          "start": 7.577,
+          "end": 7.94
+        }
+      ]
+    },
+    {
+      "id": "l05_sal",
+      "text": "Do you want the latte or not.",
+      "start": 8.64,
+      "end": 10.502,
+      "words": [
+        {
+          "w": "Do",
+          "start": 8.64,
+          "end": 8.696
+        },
+        {
+          "w": "you",
+          "start": 8.696,
+          "end": 8.821
+        },
+        {
+          "w": "want",
+          "start": 8.821,
+          "end": 9.071
+        },
+        {
+          "w": "the",
+          "start": 9.071,
+          "end": 9.208
+        },
+        {
+          "w": "latte",
+          "start": 9.208,
+          "end": 9.858
+        },
+        {
+          "w": "or",
+          "start": 9.858,
+          "end": 10.021
+        },
+        {
+          "w": "not.",
+          "start": 10.021,
+          "end": 10.502
+        }
+      ]
+    },
+    {
+      "id": "l06_nora",
+      "text": "Does it come down?",
+      "start": 11.102,
+      "end": 11.936,
+      "words": [
+        {
+          "w": "Does",
+          "start": 11.102,
+          "end": 11.188
+        },
+        {
+          "w": "it",
+          "start": 11.188,
+          "end": 11.275
+        },
+        {
+          "w": "come",
+          "start": 11.275,
+          "end": 11.525
+        },
+        {
+          "w": "down?",
+          "start": 11.525,
+          "end": 11.936
+        }
+      ]
+    },
+    {
+      "id": "l07_sal",
+      "text": "It's a latte.",
+      "start": 12.836,
+      "end": 13.947,
+      "words": [
+        {
+          "w": "It's",
+          "start": 12.836,
+          "end": 13.023
+        },
+        {
+          "w": "a",
+          "start": 13.023,
+          "end": 13.136
+        },
+        {
+          "w": "latte.",
+          "start": 13.136,
+          "end": 13.947
+        }
+      ]
+    },
+    {
+      "id": "l08_nora",
+      "text": "Then it's not the answer.",
+      "start": 14.547,
+      "end": 15.682,
+      "words": [
+        {
+          "w": "Then",
+          "start": 14.547,
+          "end": 14.737
+        },
+        {
+          "w": "it's",
+          "start": 14.737,
+          "end": 14.924
+        },
+        {
+          "w": "not",
+          "start": 14.924,
+          "end": 15.074
+        },
+        {
+          "w": "the",
+          "start": 15.074,
+          "end": 15.187
+        },
+        {
+          "w": "answer.",
+          "start": 15.187,
+          "end": 15.682
+        }
+      ]
+    },
+    {
+      "id": "l09_sal",
+      "text": "The answer was your age.",
+      "start": 16.282,
+      "end": 17.901,
+      "words": [
+        {
+          "w": "The",
+          "start": 16.282,
+          "end": 16.42
+        },
+        {
+          "w": "answer",
+          "start": 16.42,
+          "end": 16.957
+        },
+        {
+          "w": "was",
+          "start": 16.957,
+          "end": 17.17
+        },
+        {
+          "w": "your",
+          "start": 17.17,
+          "end": 17.382
+        },
+        {
+          "w": "age.",
+          "start": 17.382,
+          "end": 17.901
+        }
+      ]
+    },
+    {
+      "id": "l10_nora",
+      "text": "My age is in orbit too.",
+      "start": 18.501,
+      "end": 19.714,
+      "words": [
+        {
+          "w": "My",
+          "start": 18.501,
+          "end": 18.647
+        },
+        {
+          "w": "age",
+          "start": 18.647,
+          "end": 18.909
+        },
+        {
+          "w": "is",
+          "start": 18.909,
+          "end": 19.009
+        },
+        {
+          "w": "in",
+          "start": 19.009,
+          "end": 19.084
+        },
+        {
+          "w": "orbit",
+          "start": 19.084,
+          "end": 19.359
+        },
+        {
+          "w": "too.",
+          "start": 19.359,
+          "end": 19.714
+        }
+      ]
+    },
+    {
+      "id": "l11_sal",
+      "text": "Next customer.",
+      "start": 20.614,
+      "end": 21.791,
+      "words": [
+        {
+          "w": "Next",
+          "start": 20.648,
+          "end": 21.061
+        },
+        {
+          "w": "customer.",
+          "start": 21.061,
+          "end": 21.791
+        }
+      ]
+    }
+  ]
+}

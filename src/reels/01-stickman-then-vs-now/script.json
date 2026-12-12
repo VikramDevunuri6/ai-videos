@@ -1,0 +1,10 @@
+[
+  { "id": "hook", "text": "Going to sleep. Seventeen sixty, versus now.", "pauseAfter": 0.5 },
+  { "id": "candle", "text": "Blow out the candle. Asleep in two seconds. No thoughts. Not one.", "pauseAfter": 0.7 },
+  { "id": "phone", "text": "Lie down. The phone lights up your face like a crime scene.", "pauseAfter": 0.7 },
+  { "id": "rooster", "text": "Only notification? A rooster. At dawn. No unsubscribe button.", "pauseAfter": 0.7 },
+  { "id": "scroll", "text": "Two A.M. One more video. The thumb has its own plans now.", "pauseAfter": 0.7 },
+  { "id": "sun", "text": "Wake with the sun. Stretch. Feel fantastic. Disgusting.", "pauseAfter": 0.7 },
+  { "id": "alarm", "text": "Alarm. Snooze. Snooze. Snooze. Nine snoozes later...", "pauseAfter": 0.6 },
+  { "id": "punch", "text": "Three centuries of progress. The rooster is still undefeated.", "pauseAfter": 0.4 }
+]

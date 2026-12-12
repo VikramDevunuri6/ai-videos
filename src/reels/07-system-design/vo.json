@@ -1,0 +1,669 @@
+{
+  "voice": "kokoro:am_fenrir",
+  "speed": 1.0,
+  "duration": 43.793,
+  "lines": [
+    {
+      "id": "hook",
+      "text": "Biryani ordered. App says: twenty-eight minutes. You believe it.",
+      "start": 0.25,
+      "end": 3.416,
+      "words": [
+        {
+          "w": "Biryani",
+          "start": 0.25,
+          "end": 0.713
+        },
+        {
+          "w": "ordered.",
+          "start": 0.713,
+          "end": 1.2
+        },
+        {
+          "w": "App",
+          "start": 1.2,
+          "end": 1.438
+        },
+        {
+          "w": "says:",
+          "start": 1.438,
+          "end": 1.863
+        },
+        {
+          "w": "twenty-eight",
+          "start": 1.863,
+          "end": 2.363
+        },
+        {
+          "w": "minutes.",
+          "start": 2.363,
+          "end": 2.713
+        },
+        {
+          "w": "You",
+          "start": 2.713,
+          "end": 2.838
+        },
+        {
+          "w": "believe",
+          "start": 2.838,
+          "end": 3.238
+        },
+        {
+          "w": "it.",
+          "start": 3.238,
+          "end": 3.416
+        }
+      ]
+    },
+    {
+      "id": "question",
+      "text": "So how does a food app know when your food will arrive?",
+      "start": 3.916,
+      "end": 6.278,
+      "words": [
+        {
+          "w": "So",
+          "start": 3.916,
+          "end": 4.013
+        },
+        {
+          "w": "how",
+          "start": 4.013,
+          "end": 4.151
+        },
+        {
+          "w": "does",
+          "start": 4.151,
+          "end": 4.276
+        },
+        {
+          "w": "a",
+          "start": 4.276,
+          "end": 4.376
+        },
+        {
+          "w": "food",
+          "start": 4.376,
+          "end": 4.613
+        },
+        {
+          "w": "app",
+          "start": 4.613,
+          "end": 4.838
+        },
+        {
+          "w": "know",
+          "start": 4.838,
+          "end": 5.076
+        },
+        {
+          "w": "when",
+          "start": 5.076,
+          "end": 5.201
+        },
+        {
+          "w": "your",
+          "start": 5.201,
+          "end": 5.351
+        },
+        {
+          "w": "food",
+          "start": 5.351,
+          "end": 5.626
+        },
+        {
+          "w": "will",
+          "start": 5.626,
+          "end": 5.763
+        },
+        {
+          "w": "arrive?",
+          "start": 5.763,
+          "end": 6.278
+        }
+      ]
+    },
+    {
+      "id": "wrong",
+      "text": "You think there's a guy with a stopwatch. There is no guy.",
+      "start": 6.778,
+      "end": 9.514,
+      "words": [
+        {
+          "w": "You",
+          "start": 6.778,
+          "end": 6.864
+        },
+        {
+          "w": "think",
+          "start": 6.864,
+          "end": 7.051
+        },
+        {
+          "w": "there's",
+          "start": 7.051,
+          "end": 7.239
+        },
+        {
+          "w": "a",
+          "start": 7.239,
+          "end": 7.339
+        },
+        {
+          "w": "guy",
+          "start": 7.339,
+          "end": 7.614
+        },
+        {
+          "w": "with",
+          "start": 7.614,
+          "end": 7.714
+        },
+        {
+          "w": "a",
+          "start": 7.714,
+          "end": 7.776
+        },
+        {
+          "w": "stopwatch.",
+          "start": 7.776,
+          "end": 8.601
+        },
+        {
+          "w": "There",
+          "start": 8.601,
+          "end": 8.751
+        },
+        {
+          "w": "is",
+          "start": 8.751,
+          "end": 8.901
+        },
+        {
+          "w": "no",
+          "start": 8.901,
+          "end": 9.126
+        },
+        {
+          "w": "guy.",
+          "start": 9.126,
+          "end": 9.514
+        }
+      ]
+    },
+    {
+      "id": "s1",
+      "text": "Step one: the restaurant's history. Eleven minutes for biryani. Nineteen on a Friday.",
+      "start": 10.114,
+      "end": 15.183,
+      "words": [
+        {
+          "w": "Step",
+          "start": 10.114,
+          "end": 10.392
+        },
+        {
+          "w": "one:",
+          "start": 10.392,
+          "end": 10.755
+        },
+        {
+          "w": "the",
+          "start": 10.755,
+          "end": 10.88
+        },
+        {
+          "w": "restaurant's",
+          "start": 10.88,
+          "end": 11.38
+        },
+        {
+          "w": "history.",
+          "start": 11.38,
+          "end": 12.067
+        },
+        {
+          "w": "Eleven",
+          "start": 12.067,
+          "end": 12.505
+        },
+        {
+          "w": "minutes",
+          "start": 12.505,
+          "end": 12.83
+        },
+        {
+          "w": "for",
+          "start": 12.83,
+          "end": 12.98
+        },
+        {
+          "w": "biryani.",
+          "start": 12.98,
+          "end": 13.792
+        },
+        {
+          "w": "Nineteen",
+          "start": 13.792,
+          "end": 14.43
+        },
+        {
+          "w": "on",
+          "start": 14.43,
+          "end": 14.567
+        },
+        {
+          "w": "a",
+          "start": 14.567,
+          "end": 14.642
+        },
+        {
+          "w": "Friday.",
+          "start": 14.642,
+          "end": 15.183
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "text": "Step two: the rider's live GPS, plus the map's traffic. Red road, slow rider.",
+      "start": 15.683,
+      "end": 20.812,
+      "words": [
+        {
+          "w": "Step",
+          "start": 15.683,
+          "end": 15.958
+        },
+        {
+          "w": "two:",
+          "start": 15.958,
+          "end": 16.22
+        },
+        {
+          "w": "the",
+          "start": 16.22,
+          "end": 16.345
+        },
+        {
+          "w": "rider's",
+          "start": 16.345,
+          "end": 16.77
+        },
+        {
+          "w": "live",
+          "start": 16.77,
+          "end": 17.083
+        },
+        {
+          "w": "GPS,",
+          "start": 17.083,
+          "end": 17.795
+        },
+        {
+          "w": "plus",
+          "start": 17.795,
+          "end": 18.07
+        },
+        {
+          "w": "the",
+          "start": 18.07,
+          "end": 18.17
+        },
+        {
+          "w": "map's",
+          "start": 18.17,
+          "end": 18.495
+        },
+        {
+          "w": "traffic.",
+          "start": 18.495,
+          "end": 19.308
+        },
+        {
+          "w": "Red",
+          "start": 19.308,
+          "end": 19.57
+        },
+        {
+          "w": "road,",
+          "start": 19.57,
+          "end": 20.008
+        },
+        {
+          "w": "slow",
+          "start": 20.008,
+          "end": 20.37
+        },
+        {
+          "w": "rider.",
+          "start": 20.37,
+          "end": 20.812
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "text": "Step three: a model averages forty thousand past orders like yours. Same dish, same hour, same rain.",
+      "start": 21.312,
+      "end": 27.896,
+      "words": [
+        {
+          "w": "Step",
+          "start": 21.312,
+          "end": 21.581
+        },
+        {
+          "w": "three:",
+          "start": 21.581,
+          "end": 21.918
+        },
+        {
+          "w": "a",
+          "start": 21.918,
+          "end": 22.018
+        },
+        {
+          "w": "model",
+          "start": 22.018,
+          "end": 22.393
+        },
+        {
+          "w": "averages",
+          "start": 22.393,
+          "end": 22.943
+        },
+        {
+          "w": "forty",
+          "start": 22.943,
+          "end": 23.331
+        },
+        {
+          "w": "thousand",
+          "start": 23.331,
+          "end": 23.781
+        },
+        {
+          "w": "past",
+          "start": 23.781,
+          "end": 24.193
+        },
+        {
+          "w": "orders",
+          "start": 24.193,
+          "end": 24.618
+        },
+        {
+          "w": "like",
+          "start": 24.618,
+          "end": 24.843
+        },
+        {
+          "w": "yours.",
+          "start": 24.843,
+          "end": 25.643
+        },
+        {
+          "w": "Same",
+          "start": 25.643,
+          "end": 26.006
+        },
+        {
+          "w": "dish,",
+          "start": 26.006,
+          "end": 26.456
+        },
+        {
+          "w": "same",
+          "start": 26.456,
+          "end": 26.781
+        },
+        {
+          "w": "hour,",
+          "start": 26.781,
+          "end": 27.193
+        },
+        {
+          "w": "same",
+          "start": 27.193,
+          "end": 27.468
+        },
+        {
+          "w": "rain.",
+          "start": 27.468,
+          "end": 27.896
+        }
+      ]
+    },
+    {
+      "id": "s4",
+      "text": "Step four: the buffer. Promise thirty. Deliver twenty-six. Look like heroes.",
+      "start": 28.396,
+      "end": 32.631,
+      "words": [
+        {
+          "w": "Step",
+          "start": 28.396,
+          "end": 28.67
+        },
+        {
+          "w": "four:",
+          "start": 28.67,
+          "end": 29.033
+        },
+        {
+          "w": "the",
+          "start": 29.033,
+          "end": 29.158
+        },
+        {
+          "w": "buffer.",
+          "start": 29.158,
+          "end": 29.583
+        },
+        {
+          "w": "Promise",
+          "start": 29.583,
+          "end": 30.02
+        },
+        {
+          "w": "thirty.",
+          "start": 30.02,
+          "end": 30.558
+        },
+        {
+          "w": "Deliver",
+          "start": 30.558,
+          "end": 30.958
+        },
+        {
+          "w": "twenty-six.",
+          "start": 30.958,
+          "end": 31.633
+        },
+        {
+          "w": "Look",
+          "start": 31.633,
+          "end": 31.82
+        },
+        {
+          "w": "like",
+          "start": 31.82,
+          "end": 32.033
+        },
+        {
+          "w": "heroes.",
+          "start": 32.033,
+          "end": 32.631
+        }
+      ]
+    },
+    {
+      "id": "twist",
+      "text": "Twist: the E T A is not a promise. It gets re-promised every thirty seconds.",
+      "start": 33.231,
+      "end": 38.142,
+      "words": [
+        {
+          "w": "Twist:",
+          "start": 33.231,
+          "end": 33.622
+        },
+        {
+          "w": "the",
+          "start": 33.622,
+          "end": 33.797
+        },
+        {
+          "w": "E",
+          "start": 33.797,
+          "end": 34.022
+        },
+        {
+          "w": "T",
+          "start": 34.022,
+          "end": 34.297
+        },
+        {
+          "w": "A",
+          "start": 34.297,
+          "end": 34.622
+        },
+        {
+          "w": "is",
+          "start": 34.622,
+          "end": 34.785
+        },
+        {
+          "w": "not",
+          "start": 34.785,
+          "end": 34.997
+        },
+        {
+          "w": "a",
+          "start": 34.997,
+          "end": 35.06
+        },
+        {
+          "w": "promise.",
+          "start": 35.06,
+          "end": 35.785
+        },
+        {
+          "w": "It",
+          "start": 35.785,
+          "end": 35.935
+        },
+        {
+          "w": "gets",
+          "start": 35.935,
+          "end": 36.185
+        },
+        {
+          "w": "re-promised",
+          "start": 36.185,
+          "end": 36.872
+        },
+        {
+          "w": "every",
+          "start": 36.872,
+          "end": 37.222
+        },
+        {
+          "w": "thirty",
+          "start": 37.222,
+          "end": 37.572
+        },
+        {
+          "w": "seconds.",
+          "start": 37.572,
+          "end": 38.142
+        }
+      ]
+    },
+    {
+      "id": "end",
+      "text": "Which is why you refreshed fourteen times. And the rider was at the wrong gate.",
+      "start": 38.742,
+      "end": 43.093,
+      "words": [
+        {
+          "w": "Which",
+          "start": 38.742,
+          "end": 38.939
+        },
+        {
+          "w": "is",
+          "start": 38.939,
+          "end": 39.089
+        },
+        {
+          "w": "why",
+          "start": 39.089,
+          "end": 39.314
+        },
+        {
+          "w": "you",
+          "start": 39.314,
+          "end": 39.464
+        },
+        {
+          "w": "refreshed",
+          "start": 39.464,
+          "end": 40.002
+        },
+        {
+          "w": "fourteen",
+          "start": 40.002,
+          "end": 40.539
+        },
+        {
+          "w": "times.",
+          "start": 40.539,
+          "end": 41.289
+        },
+        {
+          "w": "And",
+          "start": 41.289,
+          "end": 41.427
+        },
+        {
+          "w": "the",
+          "start": 41.427,
+          "end": 41.527
+        },
+        {
+          "w": "rider",
+          "start": 41.527,
+          "end": 41.914
+        },
+        {
+          "w": "was",
+          "start": 41.914,
+          "end": 42.114
+        },
+        {
+          "w": "at",
+          "start": 42.114,
+          "end": 42.227
+        },
+        {
+          "w": "the",
+          "start": 42.227,
+          "end": 42.352
+        },
+        {
+          "w": "wrong",
+          "start": 42.352,
+          "end": 42.689
+        },
+        {
+          "w": "gate.",
+          "start": 42.689,
+          "end": 43.093
+        }
+      ]
+    }
+  ]
+}

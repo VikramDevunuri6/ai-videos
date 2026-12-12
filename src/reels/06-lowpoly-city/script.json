@@ -1,0 +1,10 @@
+[
+  { "id": "hook", "text": "You ordered it at midnight. It's at your door by nine. Here's how.", "pauseAfter": 0.5 },
+  { "id": "order", "text": "Eleven fifty-nine. Your thumb hits buy. The order leaves your phone before you leave your bed.", "pauseAfter": 0.5 },
+  { "id": "warehouse", "text": "On the edge of town, a warehouse robot picks your package.", "pauseAfter": 0.3 },
+  { "id": "oops", "text": "Wrong one. Puts it back. Grabs the right one. Nobody saw.", "pauseAfter": 0.5 },
+  { "id": "hub", "text": "At the sorting hub, parcels race down conveyors like a highway with no speed limit.", "pauseAfter": 0.5 },
+  { "id": "van", "text": "Your van takes the one road into town. So does every other van.", "pauseAfter": 0.5 },
+  { "id": "door", "text": "Nine A.M. The rider rings your bell at the exact second you step into the shower.", "pauseAfter": 0.6 },
+  { "id": "punch", "text": "It crossed the whole city in nine hours. You couldn't cross the bathroom in nine seconds.", "pauseAfter": 0.3 }
+]

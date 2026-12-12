@@ -1,0 +1,90 @@
+[
+  {
+    "id": "l01_sal",
+    "who": "SAL",
+    "voice": "am_echo",
+    "speed": 1.0,
+    "text": "What goes up and never comes down?",
+    "pauseAfter": 0.6
+  },
+  {
+    "id": "l02_nora",
+    "who": "NORA",
+    "voice": "af_bella",
+    "speed": 1.0,
+    "text": "Me.",
+    "pauseAfter": 0.7
+  },
+  {
+    "id": "l03_sal",
+    "who": "SAL",
+    "voice": "am_echo",
+    "speed": 1.0,
+    "text": "Your age.",
+    "pauseAfter": 0.6
+  },
+  {
+    "id": "l04_nora",
+    "who": "NORA",
+    "voice": "af_bella",
+    "speed": 1.0,
+    "text": "I'm in orbit, Sal.",
+    "pauseAfter": 0.7
+  },
+  {
+    "id": "l05_sal",
+    "who": "SAL",
+    "voice": "am_echo",
+    "speed": 1.0,
+    "text": "Do you want the latte or not.",
+    "pauseAfter": 0.6
+  },
+  {
+    "id": "l06_nora",
+    "who": "NORA",
+    "voice": "af_bella",
+    "speed": 1.0,
+    "text": "Does it come down?",
+    "pauseAfter": 0.9
+  },
+  {
+    "id": "l07_sal",
+    "who": "SAL",
+    "voice": "am_echo",
+    "speed": 1.0,
+    "text": "It's a latte.",
+    "pauseAfter": 0.6
+  },
+  {
+    "id": "l08_nora",
+    "who": "NORA",
+    "voice": "af_bella",
+    "speed": 1.0,
+    "text": "Then it's not the answer.",
+    "pauseAfter": 0.6
+  },
+  {
+    "id": "l09_sal",
+    "who": "SAL",
+    "voice": "am_echo",
+    "speed": 1.0,
+    "text": "The answer was your age.",
+    "pauseAfter": 0.6
+  },
+  {
+    "id": "l10_nora",
+    "who": "NORA",
+    "voice": "af_bella",
+    "speed": 1.0,
+    "text": "My age is in orbit too.",
+    "pauseAfter": 0.9
+  },
+  {
+    "id": "l11_sal",
+    "who": "SAL",
+    "voice": "am_echo",
+    "speed": 1.0,
+    "text": "Next customer.",
+    "pauseAfter": 0.5
+  }
+]

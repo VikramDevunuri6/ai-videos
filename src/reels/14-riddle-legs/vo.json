@@ -1,0 +1,341 @@
+{
+  "voice": "kokoro:am_michael",
+  "speed": 1.0,
+  "duration": 29.848,
+  "lines": [
+    {
+      "id": "l01_rose",
+      "text": "What has four legs and can't walk?",
+      "start": 1.8,
+      "end": 3.941,
+      "words": [
+        {
+          "w": "What",
+          "start": 1.8,
+          "end": 1.927
+        },
+        {
+          "w": "has",
+          "start": 1.927,
+          "end": 2.152
+        },
+        {
+          "w": "four",
+          "start": 2.152,
+          "end": 2.415
+        },
+        {
+          "w": "legs",
+          "start": 2.415,
+          "end": 2.815
+        },
+        {
+          "w": "and",
+          "start": 2.815,
+          "end": 2.952
+        },
+        {
+          "w": "can't",
+          "start": 2.952,
+          "end": 3.352
+        },
+        {
+          "w": "walk?",
+          "start": 3.352,
+          "end": 3.941
+        }
+      ]
+    },
+    {
+      "id": "l02_unit",
+      "text": "Computing.",
+      "start": 4.541,
+      "end": 5.429,
+      "words": [
+        {
+          "w": "Computing.",
+          "start": 4.541,
+          "end": 5.429
+        }
+      ]
+    },
+    {
+      "id": "l03_unit",
+      "text": "Four legs. Zero walking. Result: a table.",
+      "start": 6.629,
+      "end": 10.303,
+      "words": [
+        {
+          "w": "Four",
+          "start": 6.665,
+          "end": 6.915
+        },
+        {
+          "w": "legs.",
+          "start": 6.915,
+          "end": 7.477
+        },
+        {
+          "w": "Zero",
+          "start": 7.477,
+          "end": 7.902
+        },
+        {
+          "w": "walking.",
+          "start": 7.902,
+          "end": 8.827
+        },
+        {
+          "w": "Result:",
+          "start": 8.827,
+          "end": 9.677
+        },
+        {
+          "w": "a",
+          "start": 9.677,
+          "end": 9.802
+        },
+        {
+          "w": "table.",
+          "start": 9.802,
+          "end": 10.303
+        }
+      ]
+    },
+    {
+      "id": "l04_rose",
+      "text": "A chair, dear.",
+      "start": 10.903,
+      "end": 12.041,
+      "words": [
+        {
+          "w": "A",
+          "start": 10.948,
+          "end": 11.073
+        },
+        {
+          "w": "chair,",
+          "start": 11.073,
+          "end": 11.473
+        },
+        {
+          "w": "dear.",
+          "start": 11.473,
+          "end": 12.041
+        }
+      ]
+    },
+    {
+      "id": "l05_unit",
+      "text": "A chair has four legs.",
+      "start": 12.641,
+      "end": 14.137,
+      "words": [
+        {
+          "w": "A",
+          "start": 12.651,
+          "end": 12.751
+        },
+        {
+          "w": "chair",
+          "start": 12.751,
+          "end": 13.076
+        },
+        {
+          "w": "has",
+          "start": 13.076,
+          "end": 13.351
+        },
+        {
+          "w": "four",
+          "start": 13.351,
+          "end": 13.676
+        },
+        {
+          "w": "legs.",
+          "start": 13.676,
+          "end": 14.137
+        }
+      ]
+    },
+    {
+      "id": "l06_rose",
+      "text": "Yes.",
+      "start": 14.537,
+      "end": 15.155,
+      "words": [
+        {
+          "w": "Yes.",
+          "start": 14.603,
+          "end": 15.155
+        }
+      ]
+    },
+    {
+      "id": "l07_unit",
+      "text": "A table has four legs.",
+      "start": 15.655,
+      "end": 17.378,
+      "words": [
+        {
+          "w": "A",
+          "start": 15.667,
+          "end": 15.755
+        },
+        {
+          "w": "table",
+          "start": 15.755,
+          "end": 16.267
+        },
+        {
+          "w": "has",
+          "start": 16.267,
+          "end": 16.592
+        },
+        {
+          "w": "four",
+          "start": 16.592,
+          "end": 16.917
+        },
+        {
+          "w": "legs.",
+          "start": 16.917,
+          "end": 17.378
+        }
+      ]
+    },
+    {
+      "id": "l08_rose",
+      "text": "Yes.",
+      "start": 17.779,
+      "end": 18.398,
+      "words": [
+        {
+          "w": "Yes.",
+          "start": 17.844,
+          "end": 18.398
+        }
+      ]
+    },
+    {
+      "id": "l09_unit",
+      "text": "Then both are correct.",
+      "start": 18.898,
+      "end": 20.51,
+      "words": [
+        {
+          "w": "Then",
+          "start": 18.934,
+          "end": 19.209
+        },
+        {
+          "w": "both",
+          "start": 19.209,
+          "end": 19.759
+        },
+        {
+          "w": "are",
+          "start": 19.759,
+          "end": 19.947
+        },
+        {
+          "w": "correct.",
+          "start": 19.947,
+          "end": 20.51
+        }
+      ]
+    },
+    {
+      "id": "l10_rose",
+      "text": "Only the chair.",
+      "start": 21.11,
+      "end": 22.246,
+      "words": [
+        {
+          "w": "Only",
+          "start": 21.11,
+          "end": 21.448
+        },
+        {
+          "w": "the",
+          "start": 21.448,
+          "end": 21.598
+        },
+        {
+          "w": "chair.",
+          "start": 21.598,
+          "end": 22.246
+        }
+      ]
+    },
+    {
+      "id": "l11_unit",
+      "text": "Why.",
+      "start": 22.846,
+      "end": 23.382,
+      "words": [
+        {
+          "w": "Why.",
+          "start": 22.894,
+          "end": 23.382
+        }
+      ]
+    },
+    {
+      "id": "l12_rose",
+      "text": "Because I said chair.",
+      "start": 24.182,
+      "end": 25.679,
+      "words": [
+        {
+          "w": "Because",
+          "start": 24.203,
+          "end": 24.553
+        },
+        {
+          "w": "I",
+          "start": 24.553,
+          "end": 24.753
+        },
+        {
+          "w": "said",
+          "start": 24.753,
+          "end": 25.053
+        },
+        {
+          "w": "chair.",
+          "start": 25.053,
+          "end": 25.679
+        }
+      ]
+    },
+    {
+      "id": "l13_unit",
+      "text": "Updating my entire understanding.",
+      "start": 26.579,
+      "end": 29.048,
+      "words": [
+        {
+          "w": "Updating",
+          "start": 26.579,
+          "end": 27.191
+        },
+        {
+          "w": "my",
+          "start": 27.191,
+          "end": 27.404
+        },
+        {
+          "w": "entire",
+          "start": 27.404,
+          "end": 28.166
+        },
+        {
+          "w": "understanding.",
+          "start": 28.166,
+          "end": 29.048
+        }
+      ]
+    }
+  ]
+}

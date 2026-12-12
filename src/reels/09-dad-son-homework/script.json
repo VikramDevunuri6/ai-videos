@@ -1,0 +1,13 @@
+[
+  { "id": "q",      "voice": "am_puck", "text": "Dad, what's seven times eight?", "pauseAfter": 0.6 },
+  { "id": "a",      "voice": "am_michael", "text": "Fifty-six.", "pauseAfter": 0.8 },
+  { "id": "sure",   "voice": "am_puck", "text": "Are you sure?", "pauseAfter": 0.7 },
+  { "id": "no",     "voice": "am_michael", "text": "No.", "pauseAfter": 1.6 },
+  { "id": "mother", "voice": "am_michael", "text": "Check with your mother.", "pauseAfter": 0.8 },
+  { "id": "mom",    "voice": "af_sarah", "text": "Fifty-six.", "pauseAfter": 0.7 },
+  { "id": "see",    "voice": "am_michael", "text": "See.", "pauseAfter": 0.9 },
+  { "id": "butyou", "voice": "am_puck", "text": "But are you sure?", "pauseAfter": 0.7 },
+  { "id": "shesure","voice": "am_michael", "text": "I'm sure she's sure.", "pauseAfter": 1.2 },
+  { "id": "write",  "voice": "am_puck", "text": "I'll write: ask mom.", "pauseAfter": 0.8 },
+  { "id": "passed", "voice": "am_michael", "text": "That's how I passed.", "pauseAfter": 0.5 }
+]
